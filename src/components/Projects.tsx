@@ -86,9 +86,9 @@ export function Projects() {
       id="proyectos"
       className="brand-section-glow relative scroll-mt-[76px] border-t border-[#B98AC4]/[0.12] py-16 lg:py-20"
     >
-      <div className="mx-auto max-w-[1240px] px-6 lg:px-10">
+      <div className="mx-auto max-w-[1120px] px-6 lg:px-10">
         {/* Refined Split Header */}
-        <Reveal className="mb-10 flex flex-col justify-between gap-5 md:flex-row md:items-end lg:mb-12">
+        <Reveal className="mb-9 flex flex-col justify-between gap-5 md:flex-row md:items-end lg:mb-10">
           <div>
             <BracketEyebrow label={portfolio.eyebrow} />
             <h2 className="mt-3 text-[32px] leading-[1.1] font-medium tracking-[-0.025em] sm:text-[38px] lg:text-[42px]">
@@ -104,8 +104,8 @@ export function Projects() {
           </p>
         </Reveal>
 
-        {/* 3-Column Compact Grid: all 3 cards + header fit comfortably in one viewport */}
-        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {/* 3-Column Exact 3:4 Grid: preserves full cover margins with zero top/bottom cropping */}
+        <div className="grid grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-3">
           {portfolio.projects.map((project: ProjectItem, idx: number) => {
             const collageBg = collageBackgrounds[project.id] ?? "#381343";
 
@@ -115,17 +115,17 @@ export function Projects() {
                   href={project.demoUrl}
                   target="_blank"
                   rel="noreferrer"
-                  className="work-card group block transition-transform duration-150 active:scale-[0.99]"
+                  className="work-card group mx-auto block w-full max-w-[360px] transition-transform duration-150 active:scale-[0.99] lg:max-w-none"
                 >
-                  {/* Compact Portrait Cover Container sized to fit full viewport height */}
-                  <div className="relative aspect-[4/4.6] max-h-[58vh] w-full overflow-hidden rounded-[18px] border border-[#B98AC4]/25 bg-[#1D1423]">
+                  {/* Exact 3:4 Cover Container matching generated artwork ratio */}
+                  <div className="relative aspect-[3/4] w-full overflow-hidden rounded-[18px] border border-[#B98AC4]/25 bg-[#1D1423]">
                     <Image
                       src={project.coverImage}
                       alt={`Portada del proyecto ${project.title}`}
                       fill
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                       priority={idx < 3}
-                      className="work-mockup object-cover object-center transition-transform duration-300 ease-[cubic-bezier(0.23,1,0.32,1)]"
+                      className="work-mockup object-contain object-center transition-transform duration-300 ease-[cubic-bezier(0.23,1,0.32,1)]"
                     />
 
                     <ProjectHoverCollage
