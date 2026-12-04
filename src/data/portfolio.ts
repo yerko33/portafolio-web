@@ -28,6 +28,7 @@ export interface ProjectItem {
   badges: [string, string];
   description: string;
   demoUrl: string;
+  coverImage: string;
   accent: string;
   previewEyebrow: string;
   previewTitle: string;
@@ -232,6 +233,7 @@ export const portfolioData = {
         description:
           "Plataforma intuitiva de señales de inversión y análisis para Criptomonedas, Acciones (S&P 500, Nasdaq y Chile Top 50) y Divisas, con modo simple para principiantes, vista técnica avanzada y simulador.",
         demoUrl: "https://signalpulse-trading.vercel.app/",
+        coverImage: "/projects/pulso-inversor.jpg",
         accent: "from-[#1d3142] via-[#17212b] to-[#111318]",
         previewEyebrow: "Cripto · Acciones · Forex",
         previewTitle: "Señales claras de inversión y simulador en tiempo real",
@@ -249,6 +251,7 @@ export const portfolioData = {
         description:
           "Recomendador multi-tienda en Chile que compara opciones en vivo en Falabella, Ripley, Paris, Abcdin, Jumbo y Santa Isabel, generando un Top 3 personalizado según intereses, ocasión y presupuesto en CLP.",
         demoUrl: "https://recomendador-de-regalos.vercel.app/",
+        coverImage: "/projects/regala-cl.jpg",
         accent: "from-[#3c2724] via-[#251b1b] to-[#141215]",
         previewEyebrow: "Buscador Multi-tienda CL",
         previewTitle: "Encuentra el regalo perfecto en minutos",
@@ -266,6 +269,7 @@ export const portfolioData = {
         description:
           "Planificador de rutas por carretera en Chile con mapa interactivo, cálculo de peajes en horario normal y punta, cruce Canal de Chacao, paradas óptimas con precios oficiales de la CNE y división por pasajero.",
         demoUrl: "https://planificador-mu-pied.vercel.app/",
+        coverImage: "/projects/calculador-viajes.jpg",
         accent: "from-[#222d47] via-[#191f2e] to-[#12141a]",
         previewEyebrow: "Peajes + Combustible CNE",
         previewTitle: "Calcula el costo real de viajar por carretera en Chile",
