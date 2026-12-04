@@ -1,7 +1,15 @@
 "use client";
 
 import { useState } from "react";
-import { ArrowUpRight, Check, Copy, Github, Globe, Linkedin, Mail } from "lucide-react";
+import {
+  ArrowUpRight,
+  Check,
+  Copy,
+  Github,
+  Globe,
+  Linkedin,
+  Mail,
+} from "lucide-react";
 import { portfolioData } from "@/data/portfolio";
 import { CrosshairBox, StarburstLogo } from "@/components/SemssyPrimitives";
 
@@ -21,44 +29,43 @@ export function Footer() {
   }
 
   return (
-    <footer className="semssy-section-glow border-t border-[#FFF9F2]/[0.08] pt-20 pb-12">
-      <div className="mx-auto max-w-[1296px] px-6 lg:px-10">
+    <footer className="border-t border-[#B98AC4]/[0.14] bg-[#140E18] pt-16 pb-10">
+      <div className="mx-auto max-w-[1240px] px-6 lg:px-10">
         {/* Top Split Row */}
-        <div className="grid gap-12 pb-16 lg:grid-cols-12 lg:gap-0">
-          {/* Left: Brand + Tagline + Quick Email Copy Bar */}
-          <div className="lg:col-span-6 lg:border-r lg:border-[#FFF9F2]/[0.1] lg:pr-14">
+        <div className="grid gap-12 pb-14 lg:grid-cols-12 lg:gap-0">
+          <div className="lg:col-span-6 lg:border-r lg:border-[#B98AC4]/[0.14] lg:pr-14">
             <a
               href="#inicio"
-              className="inline-flex items-center gap-3 text-2xl font-medium tracking-[-0.03em] text-[#FFF9F2]"
+              className="inline-flex items-center gap-2.5 text-xl font-medium tracking-[-0.025em] text-[#FAF8FB]"
             >
-              <StarburstLogo className="h-8 w-8" />
+              <StarburstLogo className="h-7 w-7" />
               <span>{personal.brand}</span>
             </a>
 
-            <p className="mt-5 max-w-md text-sm leading-relaxed text-[#FFF9F2]/60">
+            <p className="mt-4 max-w-[44ch] text-sm leading-relaxed text-[#F1E8F4]/65">
               Analista Programador. Sitios web en WordPress y sistemas a medida
               diseñados para cuidar tu marca y fortalecer tu presencia en
               internet.
             </p>
 
-            {/* Quick Copy Email Row matching Semssy inline subscribe bar */}
-            <div className="mt-8 flex max-w-md flex-col gap-3 sm:flex-row">
-              <div className="flex h-[56px] flex-1 items-center border border-[#FFF9F2]/[0.12] bg-[#FFF9F2]/[0.04] px-4 text-sm text-[#FFF9F2]/80">
+            {/* Quick Copy Email Row */}
+            <div className="mt-7 flex max-w-md flex-col gap-2.5 sm:flex-row">
+              <div className="flex h-[48px] flex-1 items-center rounded-[4px] border border-[#B98AC4]/20 bg-[#1D1423]/80 px-4 text-sm text-[#F1E8F4]/85">
                 <span className="truncate">{personal.email}</span>
               </div>
               <button
                 type="button"
                 onClick={handleCopy}
-                className="inline-flex h-[56px] shrink-0 items-center justify-center gap-2.5 rounded-[2px] border border-[#FFF9F2]/25 bg-[#15141A]/60 px-6 text-sm font-semibold text-[#FFF9F2] transition-colors hover:border-[#FFF9F2]/55 hover:bg-[#FFF9F2]/[0.06]"
+                className="inline-flex h-[48px] shrink-0 items-center justify-center gap-2 rounded-[4px] border border-[#B98AC4]/30 bg-[#381343]/40 px-5 text-sm font-semibold text-[#FAF8FB] transition-[border-color,background-color,transform] duration-200 hover:border-[#B98AC4]/65 hover:bg-[#601E6E]/55 active:scale-[0.97]"
               >
                 {copied ? (
                   <>
-                    <Check className="h-4 w-4" />
+                    <Check className="h-4 w-4 text-[#B98AC4]" />
                     Copiado
                   </>
                 ) : (
                   <>
-                    <Copy className="h-4 w-4" />
+                    <Copy className="h-4 w-4 text-[#B98AC4]" />
                     Copiar
                   </>
                 )}
@@ -66,82 +73,82 @@ export function Footer() {
             </div>
           </div>
 
-          {/* Right: Follow / Links 2x2 Italic Serif Grid */}
+          {/* Right: 2x2 Italic Serif Social Links */}
           <div className="lg:col-span-6 lg:pl-14">
-            <h3 className="text-3xl font-medium tracking-[-0.03em] text-[#FFF9F2]/85">
+            <h3 className="text-2xl font-medium tracking-[-0.02em] text-[#FAF8FB]">
               Encuéntrame en ...
             </h3>
 
-            <div className="mt-8 grid gap-x-8 gap-y-6 sm:grid-cols-2">
+            <div className="mt-7 grid gap-x-8 gap-y-5 sm:grid-cols-2">
               <a
                 href={personal.socials.github}
                 target="_blank"
                 rel="noreferrer"
-                className="group flex items-center justify-between border-b border-[#FFF9F2]/[0.12] pb-3.5 text-[#FFF9F2]/80 transition-colors hover:border-[#FFF9F2]/45 hover:text-[#FFF9F2]"
+                className="group flex items-center justify-between border-b border-[#B98AC4]/20 pb-3 text-[#F1E8F4]/80 transition-colors duration-200 hover:border-[#B98AC4]/60 hover:text-[#FAF8FB]"
               >
                 <span className="font-serif text-2xl italic">GitHub</span>
-                <Github className="h-4 w-4 text-[#FFF9F2]/60 transition-transform group-hover:translate-x-0.5 group-hover:text-[#FFF9F2]" />
+                <Github className="h-4 w-4 text-[#B98AC4] transition-transform duration-200 group-hover:translate-x-0.5" />
               </a>
 
               <a
                 href={personal.socials.linkedin}
                 target="_blank"
                 rel="noreferrer"
-                className="group flex items-center justify-between border-b border-[#FFF9F2]/[0.12] pb-3.5 text-[#FFF9F2]/80 transition-colors hover:border-[#FFF9F2]/45 hover:text-[#FFF9F2]"
+                className="group flex items-center justify-between border-b border-[#B98AC4]/20 pb-3 text-[#F1E8F4]/80 transition-colors duration-200 hover:border-[#B98AC4]/60 hover:text-[#FAF8FB]"
               >
                 <span className="font-serif text-2xl italic">LinkedIn</span>
-                <Linkedin className="h-4 w-4 text-[#FFF9F2]/60 transition-transform group-hover:translate-x-0.5 group-hover:text-[#FFF9F2]" />
+                <Linkedin className="h-4 w-4 text-[#B98AC4] transition-transform duration-200 group-hover:translate-x-0.5" />
               </a>
 
               <a
                 href={`mailto:${personal.email}`}
-                className="group flex items-center justify-between border-b border-[#FFF9F2]/[0.12] pb-3.5 text-[#FFF9F2]/80 transition-colors hover:border-[#FFF9F2]/45 hover:text-[#FFF9F2]"
+                className="group flex items-center justify-between border-b border-[#B98AC4]/20 pb-3 text-[#F1E8F4]/80 transition-colors duration-200 hover:border-[#B98AC4]/60 hover:text-[#FAF8FB]"
               >
                 <span className="font-serif text-2xl italic">Correo</span>
-                <Mail className="h-4 w-4 text-[#FFF9F2]/60 transition-transform group-hover:translate-x-0.5 group-hover:text-[#FFF9F2]" />
+                <Mail className="h-4 w-4 text-[#B98AC4] transition-transform duration-200 group-hover:translate-x-0.5" />
               </a>
 
               <a
                 href="#proyectos"
-                className="group flex items-center justify-between border-b border-[#FFF9F2]/[0.12] pb-3.5 text-[#FFF9F2]/80 transition-colors hover:border-[#FFF9F2]/45 hover:text-[#FFF9F2]"
+                className="group flex items-center justify-between border-b border-[#B98AC4]/20 pb-3 text-[#F1E8F4]/80 transition-colors duration-200 hover:border-[#B98AC4]/60 hover:text-[#FAF8FB]"
               >
                 <span className="font-serif text-2xl italic">Portafolio</span>
-                <Globe className="h-4 w-4 text-[#FFF9F2]/60 transition-transform group-hover:translate-x-0.5 group-hover:text-[#FFF9F2]" />
+                <Globe className="h-4 w-4 text-[#B98AC4] transition-transform duration-200 group-hover:translate-x-0.5" />
               </a>
             </div>
           </div>
         </div>
 
         {/* Middle Row: 3 Crosshair-Bordered Info Boxes */}
-        <div className="grid gap-8 py-8 md:grid-cols-3">
-          <CrosshairBox className="bg-[#15141A]/50 p-7">
-            <h4 className="text-base font-medium text-[#FFF9F2]/90">
+        <div className="grid gap-6 py-6 md:grid-cols-3">
+          <CrosshairBox className="bg-[#1D1423]/60 p-6">
+            <h4 className="text-sm font-medium uppercase tracking-[0.12em] text-[#B98AC4]">
               Secciones
             </h4>
-            <div className="mt-4 grid grid-cols-2 gap-y-2.5 text-sm text-[#FFF9F2]/60">
-              <a href="#sobre-mi" className="hover:text-[#FFF9F2]">
-                Sobre mí
+            <div className="mt-3.5 grid grid-cols-2 gap-y-2 text-sm text-[#F1E8F4]/70">
+              <a href="#proyectos" className="hover:text-[#FAF8FB]">
+                Proyectos
               </a>
-              <a href="#servicios" className="hover:text-[#FFF9F2]">
+              <a href="#servicios" className="hover:text-[#FAF8FB]">
                 Servicios
               </a>
-              <a href="#proyectos" className="hover:text-[#FFF9F2]">
-                Portafolio
+              <a href="#sobre-mi" className="hover:text-[#FAF8FB]">
+                Sobre mí
               </a>
-              <a href="#proceso" className="hover:text-[#FFF9F2]">
+              <a href="#proceso" className="hover:text-[#FAF8FB]">
                 Proceso
               </a>
             </div>
           </CrosshairBox>
 
-          <CrosshairBox className="bg-[#15141A]/50 p-7">
-            <h4 className="text-base font-medium text-[#FFF9F2]/90">
+          <CrosshairBox className="bg-[#1D1423]/60 p-6">
+            <h4 className="text-sm font-medium uppercase tracking-[0.12em] text-[#B98AC4]">
               Contacto
             </h4>
-            <div className="mt-4 space-y-2 text-sm text-[#FFF9F2]/60">
+            <div className="mt-3.5 space-y-2 text-sm text-[#F1E8F4]/70">
               <a
                 href={`mailto:${personal.email}`}
-                className="block hover:text-[#FFF9F2]"
+                className="block hover:text-[#FAF8FB]"
               >
                 {personal.email}
               </a>
@@ -149,42 +156,42 @@ export function Footer() {
                 href={personal.socials.github}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-1 hover:text-[#FFF9F2]"
+                className="inline-flex items-center gap-1 hover:text-[#FAF8FB]"
               >
                 github.com/yerko33
-                <ArrowUpRight className="h-3.5 w-3.5" />
+                <ArrowUpRight className="h-3.5 w-3.5 text-[#B98AC4]" />
               </a>
             </div>
           </CrosshairBox>
 
-          <CrosshairBox className="bg-[#15141A]/50 p-7">
-            <h4 className="text-base font-medium text-[#FFF9F2]/90">
+          <CrosshairBox className="bg-[#1D1423]/60 p-6">
+            <h4 className="text-sm font-medium uppercase tracking-[0.12em] text-[#B98AC4]">
               Ubicación
             </h4>
-            <div className="mt-4 space-y-1.5 text-sm text-[#FFF9F2]/60">
+            <div className="mt-3.5 space-y-1.5 text-sm text-[#F1E8F4]/70">
               <p>{personal.location}</p>
-              <p>Proyectos para clientes en todo Chile y Latinoamérica</p>
+              <p>Proyectos para clientes en Chile y Latinoamérica</p>
             </div>
           </CrosshairBox>
         </div>
 
         {/* Bottom Legal Bar */}
-        <div className="mt-10 flex flex-col items-center justify-between gap-4 border-t border-[#FFF9F2]/[0.08] pt-7 text-xs text-[#FFF9F2]/55 sm:flex-row">
+        <div className="mt-8 flex flex-col items-center justify-between gap-4 border-t border-[#B98AC4]/[0.12] pt-6 text-xs text-[#F1E8F4]/55 sm:flex-row">
           <p>
-            © {year} <span className="text-[#FFF9F2]">{personal.name}</span> ·
+            © {year} <span className="text-[#FAF8FB]">{personal.name}</span> ·
             Analista Programador &amp; Desarrollo Web a Medida.
           </p>
 
           <div className="flex items-center gap-4">
-            <a href="#inicio" className="hover:text-[#FFF9F2]">
+            <a href="#inicio" className="hover:text-[#FAF8FB]">
               Inicio
             </a>
             <span aria-hidden="true">•</span>
-            <a href="#proyectos" className="hover:text-[#FFF9F2]">
+            <a href="#proyectos" className="hover:text-[#FAF8FB]">
               Proyectos
             </a>
             <span aria-hidden="true">•</span>
-            <a href="#contacto" className="hover:text-[#FFF9F2]">
+            <a href="#contacto" className="hover:text-[#FAF8FB]">
               Contacto
             </a>
           </div>

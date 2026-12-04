@@ -5,6 +5,20 @@
   --font-serif: "Instrument Serif", Georgia, serif;
 }
 
+:root {
+  --brand-primary: #601e6e;
+  --brand-deep: #381343;
+  --brand-mid: #824391;
+  --brand-lavender: #b98ac4;
+  --brand-lavender-pale: #f1e8f4;
+  --brand-light: #faf8fb;
+  --brand-ink: #211a24;
+  --brand-muted: #746b78;
+  --surface-canvas: #140e18;
+  --surface-card: #1d1423;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
 @layer base {
   html {
     scroll-behavior: smooth;
@@ -12,70 +26,59 @@
   }
 
   body {
-    background-color: #15141a;
-    color: #fff9f2;
+    background-color: var(--surface-canvas);
+    color: var(--brand-light);
     font-family: var(--font-sans);
     font-size: 16px;
-    line-height: 1.55;
+    line-height: 1.6;
     overflow-x: hidden;
   }
 }
 
-/* Atmospheric dark indigo / plum ambient backgrounds matching Semssy */
-.semssy-hero-bg {
+/* Official brand atmospheric washes using #381343 & #601E6E */
+.brand-hero-bg {
   background:
     radial-gradient(
-      70% 60% at 72% 42%,
-      rgba(62, 54, 96, 0.32) 0%,
-      rgba(28, 25, 44, 0.22) 45%,
+      62% 55% at 76% 32%,
+      rgba(96, 30, 110, 0.34) 0%,
+      rgba(56, 19, 67, 0.22) 45%,
       transparent 75%
     ),
     radial-gradient(
-      65% 55% at 18% 85%,
-      rgba(56, 46, 78, 0.24) 0%,
+      55% 50% at 16% 85%,
+      rgba(56, 19, 67, 0.38) 0%,
       transparent 70%
     ),
-    #15141a;
+    #140e18;
 }
 
-.semssy-section-glow {
+.brand-section-glow {
   background:
     radial-gradient(
-      60% 50% at 50% 15%,
-      rgba(54, 48, 86, 0.2) 0%,
+      58% 45% at 50% 10%,
+      rgba(56, 19, 67, 0.28) 0%,
       transparent 72%
     ),
-    #15141a;
+    #140e18;
 }
 
-/* Subtle silky wave surface for Process cards */
+/* Silky deep-plum card surface for Process */
 .process-silk {
   background:
     radial-gradient(
-      85% 60% at 25% 25%,
-      rgba(255, 249, 242, 0.055) 0%,
+      85% 60% at 20% 20%,
+      rgba(185, 138, 196, 0.08) 0%,
       transparent 60%
     ),
     radial-gradient(
-      80% 55% at 80% 80%,
-      rgba(86, 76, 128, 0.14) 0%,
+      75% 55% at 85% 85%,
+      rgba(96, 30, 110, 0.24) 0%,
       transparent 65%
     ),
-    rgba(21, 20, 26, 0.72);
+    rgba(29, 20, 35, 0.78);
 }
 
-/* Architectural extended crosshair corner borders (.border-wrap) */
-.crosshair-box {
-  position: relative;
-}
-.crosshair-box::before,
-.crosshair-box::after {
-  content: "";
-  position: absolute;
-  pointer-events: none;
-}
-
-/* Rolling nav link hover */
+/* Rolling nav link hover (strictly gated for pointer devices per Emil Kowalski) */
 .nav-roll {
   position: relative;
   display: inline-block;
@@ -84,49 +87,64 @@
 }
 .nav-roll-inner {
   display: block;
-  transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+  transition: transform 220ms var(--ease-out);
 }
 .nav-roll-clone {
   position: absolute;
   inset: 0;
   transform: translateY(105%);
-  color: #fff9f2;
-  transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1);
-}
-.nav-roll:hover .nav-roll-inner {
-  transform: translateY(-105%);
-}
-.nav-roll:hover .nav-roll-clone {
-  transform: translateY(0);
+  color: #f1e8f4;
+  transition: transform 220ms var(--ease-out);
 }
 
-/* Semssy button text roll + dot expansion */
-.semssy-btn .btn-text-top {
+/* Button text roll + dot expansion (explicit properties, 200ms ease-out) */
+.brand-btn .btn-text-top {
   display: block;
-  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+  transition: transform 220ms var(--ease-out);
 }
-.semssy-btn .btn-text-bottom {
+.brand-btn .btn-text-bottom {
   position: absolute;
   inset: 0;
   display: block;
   transform: translateY(115%);
-  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+  transition: transform 220ms var(--ease-out);
 }
-.semssy-btn:hover .btn-text-top {
-  transform: translateY(-115%);
+.brand-btn .btn-dot {
+  transition: transform 200ms var(--ease-out);
 }
-.semssy-btn:hover .btn-text-bottom {
-  transform: translateY(0);
-}
-.semssy-btn .btn-dot {
-  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
-}
-.semssy-btn:hover .btn-dot {
-  transform: scale(1.45);
+
+@media (hover: hover) and (pointer: fine) {
+  .nav-roll:hover .nav-roll-inner {
+    transform: translateY(-105%);
+  }
+  .nav-roll:hover .nav-roll-clone {
+    transform: translateY(0);
+  }
+  .brand-btn:hover .btn-text-top {
+    transform: translateY(-115%);
+  }
+  .brand-btn:hover .btn-text-bottom {
+    transform: translateY(0);
+  }
+  .brand-btn:hover .btn-dot {
+    transform: scale(1.4);
+  }
+  .work-card:hover .work-collage {
+    opacity: 1;
+  }
+  .work-card:hover .work-mockup {
+    transform: scale(0.985);
+  }
+  .work-card:hover .work-arrow {
+    transform: translate(2px, -2px);
+  }
+  .marquee-hover-pause:hover .animate-brand-marquee {
+    animation-play-state: paused;
+  }
 }
 
 /* Infinite ticker marquee */
-@keyframes semssy-marquee {
+@keyframes brand-marquee {
   0% {
     transform: translate3d(0, 0, 0);
   }
@@ -135,18 +153,14 @@
   }
 }
 
-.animate-semssy-marquee {
+.animate-brand-marquee {
   display: flex;
   width: max-content;
-  animation: semssy-marquee 26s linear infinite;
-}
-
-.marquee-hover-pause:hover .animate-semssy-marquee {
-  animation-play-state: paused;
+  animation: brand-marquee 28s linear infinite;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .animate-semssy-marquee {
+  .animate-brand-marquee {
     animation: none;
   }
 }

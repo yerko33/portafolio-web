@@ -3,7 +3,11 @@
 import { useState, type FormEvent } from "react";
 import { Check } from "lucide-react";
 import { portfolioData } from "@/data/portfolio";
-import { Reveal, SemssyButton } from "@/components/SemssyPrimitives";
+import {
+  BracketEyebrow,
+  Reveal,
+  SemssyButton,
+} from "@/components/SemssyPrimitives";
 
 export function Contact() {
   const { contact } = portfolioData;
@@ -27,40 +31,42 @@ export function Contact() {
   return (
     <section
       id="contacto"
-      className="relative border-t border-[#FFF9F2]/[0.06] py-28 lg:py-36"
+      className="brand-section-glow relative border-t border-[#B98AC4]/[0.12] py-24 lg:py-28"
     >
-      <div className="mx-auto max-w-[1296px] px-6 lg:px-10">
-        <div className="grid items-center gap-14 lg:grid-cols-12 lg:gap-0">
+      <div className="mx-auto max-w-[1240px] px-6 lg:px-10">
+        <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-0">
           {/* Left Heading Column */}
-          <Reveal className="lg:col-span-6 lg:border-r lg:border-[#FFF9F2]/[0.1] lg:pr-16">
-            <h2 className="text-[46px] leading-[1.08] font-medium tracking-[-0.05em] text-[#FFF9F2] sm:text-[62px] lg:text-[72px]">
-              <span className="block">{contact.headingLine1}</span>
-              <span className="block">{contact.headingLine2}</span>
-              <span className="block font-serif font-normal italic tracking-[-0.015em] text-[#FFF9F2]/92">
+          <Reveal className="lg:col-span-6 lg:border-r lg:border-[#B98AC4]/[0.15] lg:pr-14">
+            <BracketEyebrow label="CONTACTO" />
+            <h2 className="mt-4 text-[36px] leading-[1.1] font-medium tracking-[-0.025em] text-[#FAF8FB] sm:text-[44px] lg:text-[48px]">
+              <span className="block">
+                {contact.headingLine1} {contact.headingLine2}
+              </span>
+              <span className="block font-serif font-normal italic tracking-[-0.01em] text-[#B98AC4]">
                 {contact.headingItalic}
               </span>
             </h2>
 
-            <p className="mt-7 max-w-md text-base leading-[1.65] text-[#FFF9F2]/60 sm:text-[17px]">
+            <p className="mt-5 max-w-[46ch] text-[15px] leading-[1.68] text-[#F1E8F4]/70 sm:text-base">
               {contact.subcopy}
             </p>
           </Reveal>
 
           {/* Right Form Column */}
-          <Reveal delay={100} className="lg:col-span-6 lg:pl-16">
+          <Reveal delay={70} className="lg:col-span-6 lg:pl-14">
             {submitted ? (
-              <div className="border border-[#FFF9F2]/12 bg-[#FFF9F2]/[0.03] p-10 text-center">
-                <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-[#FFF9F2] text-[#15141A]">
+              <div className="rounded-[12px] border border-[#B98AC4]/25 bg-[#1D1423]/80 p-9 text-center">
+                <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-[#601E6E] text-[#FAF8FB]">
                   <Check className="h-6 w-6" />
                 </div>
-                <h3 className="mt-5 font-serif text-3xl italic text-[#FFF9F2]">
+                <h3 className="mt-4 font-serif text-2xl italic text-[#FAF8FB]">
                   ¡Mensaje enviado!
                 </h3>
-                <p className="mt-2 text-sm text-[#FFF9F2]/65">
+                <p className="mt-2 text-sm text-[#F1E8F4]/70">
                   Gracias por escribirme. Te responderé pronto para conversar
                   sobre tu proyecto.
                 </p>
-                <div className="mt-7">
+                <div className="mt-6">
                   <SemssyButton
                     type="button"
                     label="Enviar otro mensaje"
@@ -81,7 +87,7 @@ export function Contact() {
                   onChange={(e) =>
                     setForm((prev) => ({ ...prev, name: e.target.value }))
                   }
-                  className="h-[58px] w-full rounded-[2px] border border-[#FFF9F2]/[0.1] bg-[#FFF9F2]/[0.04] px-5 text-[15px] text-[#FFF9F2] placeholder:text-[#FFF9F2]/45 focus:border-[#FFF9F2]/40 focus:outline-none"
+                  className="h-[52px] w-full rounded-[4px] border border-[#B98AC4]/[0.18] bg-[#1D1423]/80 px-4 text-[15px] text-[#FAF8FB] placeholder:text-[#F1E8F4]/40 transition-[border-color,background-color] duration-200 focus:border-[#B98AC4] focus:bg-[#211A24] focus:outline-none"
                 />
 
                 <input
@@ -93,7 +99,7 @@ export function Contact() {
                   onChange={(e) =>
                     setForm((prev) => ({ ...prev, email: e.target.value }))
                   }
-                  className="h-[58px] w-full rounded-[2px] border border-[#FFF9F2]/[0.1] bg-[#FFF9F2]/[0.04] px-5 text-[15px] text-[#FFF9F2] placeholder:text-[#FFF9F2]/45 focus:border-[#FFF9F2]/40 focus:outline-none"
+                  className="h-[52px] w-full rounded-[4px] border border-[#B98AC4]/[0.18] bg-[#1D1423]/80 px-4 text-[15px] text-[#FAF8FB] placeholder:text-[#F1E8F4]/40 transition-[border-color,background-color] duration-200 focus:border-[#B98AC4] focus:bg-[#211A24] focus:outline-none"
                 />
 
                 <select
@@ -105,7 +111,7 @@ export function Contact() {
                       projectType: e.target.value,
                     }))
                   }
-                  className="h-[58px] w-full rounded-[2px] border border-[#FFF9F2]/[0.1] bg-[#1b1a23] px-5 text-[15px] text-[#FFF9F2]/85 focus:border-[#FFF9F2]/40 focus:outline-none"
+                  className="h-[52px] w-full rounded-[4px] border border-[#B98AC4]/[0.18] bg-[#1D1423] px-4 text-[15px] text-[#F1E8F4]/85 transition-[border-color] duration-200 focus:border-[#B98AC4] focus:outline-none"
                 >
                   <option value="">Tipo de proyecto</option>
                   {contact.projectTypes.map((type) => (
@@ -124,10 +130,10 @@ export function Contact() {
                   onChange={(e) =>
                     setForm((prev) => ({ ...prev, message: e.target.value }))
                   }
-                  className="w-full resize-none rounded-[2px] border border-[#FFF9F2]/[0.1] bg-[#FFF9F2]/[0.04] p-5 text-[15px] text-[#FFF9F2] placeholder:text-[#FFF9F2]/45 focus:border-[#FFF9F2]/40 focus:outline-none"
+                  className="w-full resize-none rounded-[4px] border border-[#B98AC4]/[0.18] bg-[#1D1423]/80 p-4 text-[15px] text-[#FAF8FB] placeholder:text-[#F1E8F4]/40 transition-[border-color,background-color] duration-200 focus:border-[#B98AC4] focus:bg-[#211A24] focus:outline-none"
                 />
 
-                <div className="pt-2">
+                <div className="pt-1">
                   <SemssyButton
                     type="submit"
                     label="Enviar mensaje"

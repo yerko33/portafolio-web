@@ -3,7 +3,13 @@
 import { useEffect, useState } from "react";
 import { Star } from "lucide-react";
 import { portfolioData, type HeroSlide } from "@/data/portfolio";
-import { SemssyButton } from "@/components/SemssyPrimitives";
+import { BracketEyebrow, SemssyButton } from "@/components/SemssyPrimitives";
+
+const slideGradients = [
+  "from-[#601E6E]/65 via-[#381343]/80 to-[#140E18]",
+  "from-[#824391]/55 via-[#381343]/80 to-[#140E18]",
+  "from-[#381343]/90 via-[#601E6E]/55 to-[#140E18]",
+];
 
 export function Hero() {
   const { hero } = portfolioData;
@@ -12,40 +18,42 @@ export function Hero() {
   useEffect(() => {
     const timer = setInterval(() => {
       setActiveSlide((prev) => (prev + 1) % hero.slides.length);
-    }, 3800);
+    }, 4200);
     return () => clearInterval(timer);
   }, [hero.slides.length]);
 
   return (
     <section
       id="inicio"
-      className="semssy-hero-bg relative overflow-hidden pt-16 pb-14 lg:pt-24 lg:pb-20"
+      className="brand-hero-bg relative overflow-hidden pt-14 pb-12 lg:pt-20 lg:pb-16"
     >
-      <div className="mx-auto max-w-[1296px] px-6 lg:px-10">
+      <div className="mx-auto max-w-[1240px] px-6 lg:px-10">
         {/* Main 2-Column Hero Grid */}
-        <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-14">
+        <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-12">
           {/* Left Copy */}
           <div className="lg:col-span-7">
-            <h1 className="text-[52px] leading-[1.06] font-medium tracking-[-0.05em] text-[#FFF9F2] sm:text-[72px] lg:text-[88px]">
+            <BracketEyebrow label="ANALISTA PROGRAMADOR · CHILE" />
+
+            <h1 className="mt-5 text-[40px] leading-[1.08] font-medium tracking-[-0.03em] text-[#FAF8FB] sm:text-[52px] lg:text-[60px]">
               <span className="block">{hero.titleRegular}</span>
-              <span className="block font-serif font-normal italic tracking-[-0.02em] text-[#FFF9F2]/92">
+              <span className="block font-serif font-normal italic tracking-[-0.01em] text-[#B98AC4]">
                 {hero.titleItalic}
               </span>
             </h1>
 
-            <p className="mt-7 max-w-[540px] text-[17px] leading-[1.6] tracking-[-0.015em] text-[#FFF9F2]/60 sm:text-[18px]">
+            <p className="mt-6 max-w-[54ch] text-[16px] leading-[1.65] text-[#F1E8F4]/70 sm:text-[17px]">
               {hero.subheadline}
             </p>
 
-            <div className="mt-10 flex flex-wrap items-center gap-4">
+            <div className="mt-8 flex flex-wrap items-center gap-3.5">
               <SemssyButton
-                href="#servicios"
-                label="Servicios"
+                href="#proyectos"
+                label="Ver Proyectos"
                 variant="primary"
               />
               <SemssyButton
-                href="#proyectos"
-                label="Ver Portafolio"
+                href="#contacto"
+                label="Hablemos"
                 variant="secondary"
               />
             </div>
@@ -53,8 +61,7 @@ export function Hero() {
 
           {/* Right Interactive Tag Bar + Auto-Advancing Showcase Slider */}
           <div className="lg:col-span-5">
-            {/* 3 Boxed Tags synced with slides */}
-            <div className="mb-4 flex flex-wrap gap-2.5">
+            <div className="mb-3.5 flex flex-wrap gap-2">
               {hero.slides.map((slide: HeroSlide, idx: number) => {
                 const isActive = activeSlide === idx;
                 return (
@@ -62,10 +69,10 @@ export function Hero() {
                     key={slide.id}
                     type="button"
                     onClick={() => setActiveSlide(idx)}
-                    className={`rounded-[2px] border px-4 py-2 text-[11px] font-medium uppercase tracking-[0.12em] transition-all duration-300 ${
+                    className={`rounded-[4px] border px-3.5 py-1.5 text-[11px] font-medium uppercase tracking-[0.12em] transition-[border-color,background-color,color,transform] duration-200 active:scale-[0.97] ${
                       isActive
-                        ? "border-[#82878E] bg-[#FFF9F2]/[0.07] text-[#FFF9F2]"
-                        : "border-[#FFF9F2]/[0.1] bg-transparent text-[#FFF9F2]/45 hover:border-[#FFF9F2]/25 hover:text-[#FFF9F2]/80"
+                        ? "border-[#B98AC4]/70 bg-[#601E6E]/45 text-[#FAF8FB]"
+                        : "border-[#B98AC4]/18 bg-transparent text-[#F1E8F4]/50 hover:border-[#B98AC4]/40 hover:text-[#FAF8FB]"
                     }`}
                   >
                     {slide.tag}
@@ -74,42 +81,42 @@ export function Hero() {
               })}
             </div>
 
-            {/* Square / 4:3 Editorial Slide Frame */}
-            <div className="relative aspect-[4/3.6] w-full overflow-hidden border border-[#FFF9F2]/[0.1] bg-[#15141A]">
+            {/* Editorial Slide Frame */}
+            <div className="relative aspect-[4/3.4] w-full overflow-hidden rounded-[12px] border border-[#B98AC4]/20 bg-[#1D1423]">
               {hero.slides.map((slide: HeroSlide, idx: number) => {
                 const isActive = activeSlide === idx;
                 return (
                   <div
                     key={slide.id}
                     aria-hidden={!isActive}
-                    className={`absolute inset-0 flex flex-col justify-between bg-gradient-to-br p-7 transition-all duration-700 ease-out sm:p-9 ${
-                      slide.accent
+                    className={`absolute inset-0 flex flex-col justify-between bg-gradient-to-br p-7 transition-[opacity,transform] duration-250 ease-[cubic-bezier(0.23,1,0.32,1)] sm:p-8 ${
+                      slideGradients[idx % slideGradients.length]
                     } ${
                       isActive
-                        ? "translate-y-0 scale-100 opacity-100"
-                        : "pointer-events-none translate-y-3 scale-[1.02] opacity-0"
+                        ? "translate-y-0 opacity-100"
+                        : "pointer-events-none translate-y-2 opacity-0"
                     }`}
                   >
-                    <div className="flex items-center justify-between text-xs uppercase tracking-[0.14em] text-[#FFF9F2]/60">
+                    <div className="flex items-center justify-between text-[11px] uppercase tracking-[0.14em] text-[#B98AC4]">
                       <span>[ {slide.eyebrow} ]</span>
-                      <span>0{idx + 1} / 03</span>
+                      <span className="tabular-nums">0{idx + 1} / 03</span>
                     </div>
 
-                    <div className="my-auto py-4">
-                      <p className="text-3xl leading-[1.15] font-medium tracking-[-0.03em] text-[#FFF9F2] sm:text-4xl">
+                    <div className="my-auto py-3">
+                      <p className="text-2xl leading-[1.18] font-medium tracking-[-0.025em] text-[#FAF8FB] sm:text-[28px]">
                         {slide.title}{" "}
-                        <span className="block font-serif font-normal italic tracking-[-0.01em] text-[#FFF9F2]/90">
+                        <span className="block font-serif font-normal italic tracking-[-0.01em] text-[#F1E8F4]">
                           {slide.italicTitle}
                         </span>
                       </p>
-                      <p className="mt-4 max-w-sm text-sm leading-relaxed text-[#FFF9F2]/65">
+                      <p className="mt-3.5 max-w-[42ch] text-sm leading-relaxed text-[#F1E8F4]/70">
                         {slide.description}
                       </p>
                     </div>
 
-                    <div className="flex items-center justify-between border-t border-[#FFF9F2]/10 pt-4 text-xs text-[#FFF9F2]/55">
+                    <div className="flex items-center justify-between border-t border-[#B98AC4]/15 pt-3.5 text-xs text-[#F1E8F4]/60">
                       <span>{slide.meta}</span>
-                      <span className="h-1.5 w-1.5 rounded-full bg-[#FFF9F2]/70" />
+                      <span className="h-1.5 w-1.5 rounded-full bg-[#B98AC4]" />
                     </div>
                   </div>
                 );
@@ -118,31 +125,30 @@ export function Hero() {
           </div>
         </div>
 
-        {/* Hero Bottom Bar: Rating/Focus + Infinite Marquee Ticker */}
-        <div className="mt-20 grid items-center gap-8 border-t border-[#FFF9F2]/[0.08] pt-10 lg:grid-cols-12">
+        {/* Hero Bottom Bar: Focus + Infinite Marquee Ticker */}
+        <div className="mt-16 grid items-center gap-7 border-t border-[#B98AC4]/[0.14] pt-8 lg:grid-cols-12">
           <div className="lg:col-span-3">
-            <p className="text-2xl font-medium tracking-[-0.03em] text-[#FFF9F2]/85">
+            <p className="text-xl font-medium tracking-[-0.02em] text-[#FAF8FB]">
               {hero.bottomLabelRegular}{" "}
-              <span className="font-serif font-normal italic text-[#FFF9F2]">
+              <span className="font-serif font-normal italic text-[#B98AC4]">
                 {hero.bottomLabelItalic}
               </span>
             </p>
-            <div className="mt-2.5 flex items-center gap-1.5">
+            <div className="mt-2 flex items-center gap-1.5">
               {[0, 1, 2, 3, 4].map((i) => (
                 <Star
                   key={i}
-                  className="h-3.5 w-3.5 fill-[#FFF9F2]/75 text-[#FFF9F2]/75"
+                  className="h-3.5 w-3.5 fill-[#B98AC4] text-[#B98AC4]"
                 />
               ))}
-              <span className="ml-2 text-xs text-[#FFF9F2]/55">
+              <span className="ml-2 text-xs text-[#F1E8F4]/60">
                 {hero.bottomSubtext}
               </span>
             </div>
           </div>
 
-          {/* Infinite Bordered Ticker */}
           <div className="marquee-hover-pause overflow-hidden lg:col-span-9">
-            <div className="animate-semssy-marquee items-center gap-4">
+            <div className="animate-brand-marquee items-center gap-3.5">
               {[
                 ...hero.tickerItems,
                 ...hero.tickerItems,
@@ -150,7 +156,7 @@ export function Hero() {
               ].map((item, idx) => (
                 <div
                   key={idx}
-                  className="flex h-[68px] min-w-[200px] shrink-0 items-center justify-center border border-[#FFF9F2]/[0.08] bg-[#FFF9F2]/[0.02] px-6 text-sm font-medium tracking-[-0.01em] text-[#FFF9F2]/60 transition-colors hover:border-[#FFF9F2]/20 hover:text-[#FFF9F2]"
+                  className="flex h-[56px] min-w-[185px] shrink-0 items-center justify-center rounded-[4px] border border-[#B98AC4]/[0.15] bg-[#381343]/25 px-5 text-xs font-medium uppercase tracking-[0.08em] text-[#F1E8F4]/70 transition-[border-color,color] duration-200 hover:border-[#B98AC4]/40 hover:text-[#FAF8FB]"
                 >
                   {item}
                 </div>

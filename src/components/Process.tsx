@@ -19,41 +19,39 @@ export function Process() {
   return (
     <section
       id="proceso"
-      className="semssy-section-glow relative border-t border-[#FFF9F2]/[0.06] py-28 lg:py-36"
+      className="relative border-t border-[#B98AC4]/[0.12] py-24 lg:py-28"
     >
-      <div className="mx-auto max-w-[1296px] px-6 lg:px-10">
+      <div className="mx-auto max-w-[1240px] px-6 lg:px-10">
         {/* Centered Header */}
-        <Reveal className="mx-auto mb-20 max-w-3xl text-center">
+        <Reveal className="mx-auto mb-16 max-w-2xl text-center">
           <BracketEyebrow label={process.eyebrow} />
-          <h2 className="mt-4 text-[42px] leading-[1.1] font-medium tracking-[-0.05em] text-[#FFF9F2] sm:text-[58px] lg:text-[68px]">
+          <h2 className="mt-3.5 text-[34px] leading-[1.12] font-medium tracking-[-0.025em] text-[#FAF8FB] sm:text-[42px] lg:text-[46px]">
             {process.headingRegular}{" "}
-            <span className="block font-serif font-normal italic tracking-[-0.015em]">
+            <span className="block font-serif font-normal italic tracking-[-0.01em] text-[#B98AC4]">
               {process.headingItalic}
             </span>
           </h2>
         </Reveal>
 
-        {/* 2x2 Grid of Crosshair-Bordered Silky Cards */}
-        <div className="mx-auto grid max-w-[1040px] gap-8 md:grid-cols-2">
+        {/* 2x2 Grid of Crosshair-Bordered Silky Plum Cards */}
+        <div className="mx-auto grid max-w-[1000px] gap-7 md:grid-cols-2">
           {process.steps.map((step: ProcessStep, idx: number) => {
             const Icon = iconMap[step.icon];
             return (
-              <Reveal key={step.number} delay={idx * 80}>
-                <CrosshairBox className="process-silk group flex min-h-[300px] flex-col justify-between p-8 transition-transform duration-500 ease-out hover:-translate-y-1 sm:p-10">
-                  {/* Top Row: Square Italic Number Badge + Outline Icon */}
+              <Reveal key={step.number} delay={idx * 55}>
+                <CrosshairBox className="process-silk group flex min-h-[260px] flex-col justify-between p-7 transition-transform duration-250 ease-[cubic-bezier(0.23,1,0.32,1)] hover:-translate-y-0.5 sm:p-8">
                   <div className="flex items-start justify-between">
-                    <span className="flex h-11 w-11 items-center justify-center border border-[#FFF9F2]/12 bg-[#FFF9F2]/[0.05] font-serif text-2xl italic text-[#FFF9F2]">
+                    <span className="tabular-nums flex h-10 w-10 items-center justify-center rounded-[4px] border border-[#B98AC4]/25 bg-[#601E6E]/35 font-serif text-xl italic text-[#FAF8FB]">
                       {step.number}
                     </span>
-                    <Icon className="h-9 w-9 stroke-[1.25] text-[#FFF9F2]/60 transition-colors group-hover:text-[#FFF9F2]" />
+                    <Icon className="h-7 w-7 stroke-[1.35] text-[#B98AC4]/75 transition-colors duration-200 group-hover:text-[#FAF8FB]" />
                   </div>
 
-                  {/* Bottom Copy */}
-                  <div className="mt-14">
-                    <h3 className="font-serif text-3xl font-normal italic text-[#FFF9F2] sm:text-[36px]">
+                  <div className="mt-10">
+                    <h3 className="font-serif text-2xl font-normal italic text-[#FAF8FB] sm:text-[28px]">
                       {step.title}
                     </h3>
-                    <p className="mt-3 text-sm leading-[1.7] text-[#FFF9F2]/60 sm:text-base">
+                    <p className="mt-2.5 max-w-[46ch] text-sm leading-[1.68] text-[#F1E8F4]/70">
                       {step.description}
                     </p>
                   </div>

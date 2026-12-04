@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
 
-/** Radial starburst logo mark matching Semssy header & footer */
+/** Radial starburst logo mark in official lavender/light palette */
 export function StarburstLogo({ className = "h-7 w-7" }: { className?: string }) {
   const rays = Array.from({ length: 18 }, (_, i) => i * 20);
   return (
@@ -12,14 +12,14 @@ export function StarburstLogo({ className = "h-7 w-7" }: { className?: string })
       aria-hidden="true"
       className={className}
     >
-      {rays.map((deg) => (
+      {rays.map((deg, idx) => (
         <line
           key={deg}
           x1="18"
           y1="3.5"
           x2="18"
           y2="11.5"
-          stroke="#FFF9F2"
+          stroke={idx % 3 === 0 ? "#B98AC4" : "#FAF8FB"}
           strokeWidth="1.7"
           strokeLinecap="round"
           transform={`rotate(${deg} 18 18)`}
@@ -29,7 +29,7 @@ export function StarburstLogo({ className = "h-7 w-7" }: { className?: string })
   );
 }
 
-/** Architectural extended crosshair-corner container matching Semssy .border-wrap */
+/** Architectural extended crosshair-corner container in subtle lavender */
 export function CrosshairBox({
   children,
   className = "",
@@ -39,30 +39,28 @@ export function CrosshairBox({
 }) {
   return (
     <div className={`relative ${className}`}>
-      {/* Extended horizontal hairlines */}
       <span
         aria-hidden="true"
-        className="pointer-events-none absolute top-0 -right-2.5 -left-2.5 h-px bg-[#FFF9F2]/[0.12]"
+        className="pointer-events-none absolute top-0 -right-2 -left-2 h-px bg-[#B98AC4]/[0.18]"
       />
       <span
         aria-hidden="true"
-        className="pointer-events-none absolute -right-2.5 bottom-0 -left-2.5 h-px bg-[#FFF9F2]/[0.12]"
-      />
-      {/* Extended vertical hairlines */}
-      <span
-        aria-hidden="true"
-        className="pointer-events-none absolute -top-2.5 -bottom-2.5 left-0 w-px bg-[#FFF9F2]/[0.12]"
+        className="pointer-events-none absolute -right-2 bottom-0 -left-2 h-px bg-[#B98AC4]/[0.18]"
       />
       <span
         aria-hidden="true"
-        className="pointer-events-none absolute -top-2.5 right-0 -bottom-2.5 w-px bg-[#FFF9F2]/[0.12]"
+        className="pointer-events-none absolute -top-2 -bottom-2 left-0 w-px bg-[#B98AC4]/[0.18]"
+      />
+      <span
+        aria-hidden="true"
+        className="pointer-events-none absolute -top-2 right-0 -bottom-2 w-px bg-[#B98AC4]/[0.18]"
       />
       {children}
     </div>
   );
 }
 
-/** Bracketed section eyebrow: [ SERVICIOS ] */
+/** Bracketed section eyebrow in Lavanda (#B98AC4) */
 export function BracketEyebrow({
   label,
   className = "",
@@ -72,7 +70,7 @@ export function BracketEyebrow({
 }) {
   return (
     <p
-      className={`text-xs font-medium uppercase tracking-[0.14em] text-[#FFF9F2]/65 ${className}`}
+      className={`text-[11px] font-medium uppercase tracking-[0.16em] text-[#B98AC4] ${className}`}
     >
       [ {label} ]
     </p>
@@ -90,7 +88,7 @@ interface SemssyButtonProps {
   className?: string;
 }
 
-/** Sharp 2px-radius Semssy button with rolling text and signature dot */
+/** Tactile button with official #601E6E primary fill, active:scale-[0.97], explicit transitions */
 export function SemssyButton({
   href,
   label,
@@ -104,12 +102,12 @@ export function SemssyButton({
   const isPrimary = variant === "primary";
   const isSm = size === "sm";
 
-  const baseClasses = `semssy-btn inline-flex items-center justify-center gap-3 rounded-[2px] font-semibold tracking-[-0.02em] transition-colors duration-200 ${
-    isSm ? "h-[46px] px-5 text-[14px]" : "h-[54px] px-7 text-[15px]"
+  const baseClasses = `brand-btn inline-flex items-center justify-center gap-3 rounded-[4px] font-semibold tracking-[-0.015em] transition-[background-color,border-color,color,transform] duration-200 ease-[cubic-bezier(0.23,1,0.32,1)] active:scale-[0.97] ${
+    isSm ? "h-[42px] px-5 text-[13.5px]" : "h-[48px] px-6 text-[14.5px]"
   } ${
     isPrimary
-      ? "bg-[#FFF9F2] text-[#15141A] hover:bg-[#FFF9F2]/90"
-      : "border border-[#FFF9F2]/25 bg-[#15141A]/50 text-[#FFF9F2] hover:border-[#FFF9F2]/55 hover:bg-[#FFF9F2]/[0.06]"
+      ? "bg-[#601E6E] text-[#FAF8FB] hover:bg-[#824391]"
+      : "border border-[#B98AC4]/30 bg-[#211A24]/60 text-[#FAF8FB] hover:border-[#B98AC4]/65 hover:bg-[#381343]/50"
   } ${className}`;
 
   const content = (
@@ -123,7 +121,7 @@ export function SemssyButton({
       <span
         aria-hidden="true"
         className={`btn-dot h-1.5 w-1.5 rounded-full ${
-          isPrimary ? "bg-[#15141A]" : "bg-[#FFF9F2]"
+          isPrimary ? "bg-[#F1E8F4]" : "bg-[#B98AC4]"
         }`}
       />
     </>
@@ -149,7 +147,7 @@ export function SemssyButton({
   );
 }
 
-/** Smooth scroll reveal wrapper matching Semssy IX2 fade-up */
+/** Crisp scroll reveal (12px travel, 300ms ease-out, explicit opacity+transform) */
 export function Reveal({
   children,
   className = "",
@@ -173,7 +171,7 @@ export function Reveal({
           observer.unobserve(el);
         }
       },
-      { threshold: 0.12, rootMargin: "0px 0px -30px 0px" }
+      { threshold: 0.1, rootMargin: "0px 0px -24px 0px" }
     );
 
     observer.observe(el);
@@ -184,8 +182,8 @@ export function Reveal({
     <div
       ref={ref}
       style={{ transitionDelay: `${delay}ms` }}
-      className={`transition-all duration-700 ease-out ${
-        visible ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"
+      className={`transition-[opacity,transform] duration-300 ease-[cubic-bezier(0.23,1,0.32,1)] ${
+        visible ? "translate-y-0 opacity-100" : "translate-y-3 opacity-0"
       } ${className}`}
     >
       {children}
