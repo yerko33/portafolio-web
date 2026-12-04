@@ -1,80 +1,156 @@
-import { Code2, Layers, Wrench } from "lucide-react";
-import { portfolioData } from "@/data/portfolio";
+"use client";
 
-const categoryIcons = [Code2, Layers, Wrench];
+import { useEffect, useRef, useState } from "react";
+import { Cpu, Globe, Layout, Sparkles } from "lucide-react";
+import { portfolioData, type ExpertiseSkill } from "@/data/portfolio";
+import { Reveal, SectionDivider } from "@/components/UiPrimitives";
+
+const iconMap = {
+  globe: Globe,
+  cpu: Cpu,
+  layout: Layout,
+  sparkles: Sparkles,
+};
 
 export function AboutSkills() {
-  const { about, skills } = portfolioData;
+  const { about } = portfolioData;
+  const barRef = useRef<HTMLDivElement>(null);
+  const [animateBars, setAnimateBars] = useState(false);
+
+  useEffect(() => {
+    const el = barRef.current;
+    if (!el) return;
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setAnimateBars(true);
+          observer.unobserve(el);
+        }
+      },
+      { threshold: 0.2 }
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
 
   return (
-    <section
-      id="sobre-mi"
-      className="relative border-t border-white/[0.06] py-24"
-    >
-      <div className="mx-auto max-w-6xl px-6">
-        <div className="mb-14">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-sky-400">
-            01 · Sobre mí y enfoque
-          </p>
-          <h2 className="mt-2 text-3xl font-bold tracking-tight text-zinc-50 sm:text-4xl">
-            Criterio técnico al servicio de tu marca
-          </h2>
-        </div>
+    <>
+      <section id="sobre-mi" className="relative py-24 lg:py-28">
+        <div className="mx-auto max-w-[1329px] px-6 lg:px-12">
+          <div className="grid items-stretch gap-8 lg:grid-cols-12">
+            {/* Left Column: Serif H2 + Bio */}
+            <Reveal className="flex flex-col justify-center lg:col-span-4">
+              <h2 className="font-serif text-4xl leading-[1.2] font-normal text-white sm:text-[44px]">
+                {about.headingStart}{" "}
+                <span className="text-[#c6ff2e]">{about.headingHighlight}</span>{" "}
+                {about.headingEnd}
+              </h2>
 
-        <div className="grid gap-12 lg:grid-cols-12">
-          {/* Bio & Stats */}
-          <div className="flex flex-col justify-between gap-8 lg:col-span-5">
-            <div className="space-y-4 text-base leading-relaxed text-zinc-400">
-              {about.paragraphs.map((text, idx) => (
-                <p key={idx}>{text}</p>
-              ))}
-            </div>
+              <div className="mt-7 space-y-4 text-base leading-[1.65] text-zinc-400">
+                {about.paragraphs.map((text, idx) => (
+                  <p key={idx}>{text}</p>
+                ))}
+              </div>
+            </Reveal>
 
-            <div className="grid grid-cols-3 gap-4 border-t border-white/[0.07] pt-8">
-              {about.stats.map((stat) => (
-                <div key={stat.label}>
-                  <p className="font-mono text-2xl font-bold text-zinc-50 sm:text-3xl">
-                    {stat.value}
+            {/* Center Column: Tall Editorial Studio Card */}
+            <Reveal delay={100} className="lg:col-span-4">
+              <div className="brushed-card relative flex h-full min-h-[420px] flex-col justify-between overflow-hidden rounded-3xl p-7">
+                <div className="pointer-events-none absolute -top-24 left-1/2 h-64 w-64 -translate-x-1/2 rounded-full bg-[#c6ff2e]/15 blur-[90px]" />
+
+                <div className="relative">
+                  <p className="font-display text-[11px] font-semibold uppercase tracking-[0.2em] text-zinc-500">
+                    SOBRE MÍ —
                   </p>
-                  <p className="mt-1 text-xs leading-snug text-zinc-500">
-                    {stat.label}
-                  </p>
-                </div>
-              ))}
-            </div>
-          </div>
-
-          {/* Skills Grid */}
-          <div className="grid gap-5 sm:grid-cols-3 lg:col-span-7">
-            {skills.map((group, idx) => {
-              const Icon = categoryIcons[idx % categoryIcons.length];
-              return (
-                <div
-                  key={group.category}
-                  className="rounded-2xl border border-white/[0.08] bg-zinc-900/40 p-6 transition-colors hover:border-white/[0.16]"
-                >
-                  <div className="mb-4 inline-flex h-10 w-10 items-center justify-center rounded-xl border border-sky-400/20 bg-sky-400/10 text-sky-400">
-                    <Icon className="h-5 w-5" />
+                  <div className="mt-6 space-y-1 font-display text-3xl font-bold leading-tight text-white sm:text-4xl">
+                    <p>Criterio</p>
+                    <p>Marca</p>
+                    <p className="text-[#c6ff2e]">Compromiso</p>
                   </div>
-                  <h3 className="text-base font-semibold text-zinc-100">
-                    {group.category}
-                  </h3>
-                  <ul className="mt-4 flex flex-wrap gap-2">
-                    {group.items.map((skill) => (
-                      <li
-                        key={skill}
-                        className="rounded-md border border-white/[0.07] bg-white/[0.03] px-2.5 py-1 font-mono text-xs text-zinc-300 transition-colors hover:border-sky-400/30 hover:text-sky-200"
-                      >
-                        {skill}
-                      </li>
-                    ))}
-                  </ul>
+                  <p className="mt-5 max-w-[260px] text-sm leading-relaxed text-zinc-400">
+                    Transformo objetivos de negocio en sitios web y sistemas
+                    claros, rápidos y listos para crecer.
+                  </p>
                 </div>
-              );
-            })}
+
+                <div className="relative mt-8 rounded-2xl border border-white/[0.08] bg-black/60 p-5">
+                  <p className="font-serif text-sm italic text-zinc-300">
+                    &ldquo;La tecnología es el medio; una presencia digital
+                    clara y coherente con tu marca es el objetivo.&rdquo;
+                  </p>
+                  <p className="mt-3 font-display text-xs font-bold uppercase tracking-wider text-[#c6ff2e]">
+                    — Analista Programador
+                  </p>
+                </div>
+              </div>
+            </Reveal>
+
+            {/* Right Column: Expertise Progress Card + Capabilities Marquee */}
+            <Reveal delay={180} className="flex flex-col gap-5 lg:col-span-4">
+              <div
+                ref={barRef}
+                className="brushed-card flex-1 rounded-3xl p-7"
+              >
+                <h3 className="font-serif text-xl font-bold text-white">
+                  {about.expertiseTitle}
+                </h3>
+
+                <div className="mt-7 space-y-6">
+                  {about.expertise.map((skill: ExpertiseSkill) => {
+                    const Icon = iconMap[skill.icon];
+                    return (
+                      <div key={skill.label} className="flex items-center gap-4">
+                        <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-white/10 bg-white/[0.04] text-[#c6ff2e]">
+                          <Icon className="h-5 w-5" />
+                        </div>
+
+                        <div className="flex-1">
+                          <div className="flex items-center justify-between gap-2 text-sm font-medium text-white">
+                            <span>{skill.label}</span>
+                            <span className="font-display text-xs font-bold text-zinc-300">
+                              {skill.percent}%
+                            </span>
+                          </div>
+
+                          <div className="mt-2.5 h-[3px] w-full overflow-hidden rounded-full bg-white/10">
+                            <div
+                              className="h-full rounded-full bg-[#c6ff2e] transition-all duration-1000 ease-out"
+                              style={{
+                                width: animateBars ? `${skill.percent}%` : "0%",
+                              }}
+                            />
+                          </div>
+                        </div>
+                      </div>
+                    );
+                  })}
+                </div>
+              </div>
+
+              {/* Bottom Capabilities Ticker Card */}
+              <div className="brushed-card marquee-pause overflow-hidden rounded-2xl py-5">
+                <div className="animate-marquee-slow items-center">
+                  {[
+                    ...about.capabilitiesTicker,
+                    ...about.capabilitiesTicker,
+                    ...about.capabilitiesTicker,
+                  ].map((cap, idx) => (
+                    <span
+                      key={idx}
+                      className="flex shrink-0 items-center gap-6 pr-6 font-display text-sm font-semibold tracking-wide text-zinc-500 transition-colors hover:text-zinc-200"
+                    >
+                      <span>{cap}</span>
+                      <span className="h-1.5 w-1.5 rounded-full bg-[#c6ff2e]/50" />
+                    </span>
+                  ))}
+                </div>
+              </div>
+            </Reveal>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
+
+      <SectionDivider align="left" />
+    </>
   );
 }

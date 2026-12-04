@@ -1,16 +1,18 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { Check, Copy, Github, Linkedin, Mail, Send } from "lucide-react";
+import { Check, Copy, Github, MapPin, Send } from "lucide-react";
 import { portfolioData } from "@/data/portfolio";
+import { Eyebrow, Reveal } from "@/components/UiPrimitives";
 
 export function Contact() {
-  const { personal } = portfolioData;
+  const { personal, contact } = portfolioData;
   const [copied, setCopied] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const [form, setForm] = useState({
     name: "",
     email: "",
+    projectType: "",
     message: "",
   });
 
@@ -20,7 +22,7 @@ export function Contact() {
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
     } catch {
-      // Fallback silencioso si el navegador bloquea el portapapeles
+      // Fallback silencioso
     }
   }
 
@@ -30,153 +32,146 @@ export function Contact() {
       return;
     }
     setSubmitted(true);
-    setForm({ name: "", email: "", message: "" });
+    setForm({ name: "", email: "", projectType: "", message: "" });
   }
 
   return (
     <section
       id="contacto"
-      className="relative border-t border-white/[0.06] py-24"
+      className="bg-contact-geo relative overflow-hidden py-24 lg:py-28"
     >
-      <div className="pointer-events-none absolute bottom-0 left-1/2 h-[320px] w-[620px] -translate-x-1/2 rounded-full bg-sky-500/10 blur-[120px]" />
+      <div className="mx-auto max-w-[1329px] px-6 lg:px-12">
+        <div className="grid items-start gap-12 lg:grid-cols-12">
+          {/* Left Info Column */}
+          <Reveal className="lg:col-span-5">
+            <Eyebrow label={contact.eyebrow} />
+            <h2 className="mt-5 font-serif text-4xl leading-[1.16] font-normal text-white sm:text-5xl lg:text-[54px]">
+              {contact.headingPrefix}{" "}
+              <span className="text-[#c6ff2e]">{contact.headingHighlight}</span>{" "}
+              {contact.headingSuffix}
+            </h2>
 
-      <div className="relative mx-auto max-w-6xl px-6">
-        <div className="mb-14">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-sky-400">
-            04 · Contacto
-          </p>
-          <h2 className="mt-2 text-3xl font-bold tracking-tight text-zinc-50 sm:text-4xl">
-            Construyamos algo juntos
-          </h2>
-        </div>
+            <p className="mt-6 max-w-md text-base leading-relaxed text-zinc-400">
+              {contact.subtitle}
+            </p>
 
-        <div className="grid gap-10 lg:grid-cols-12">
-          {/* Left info */}
-          <div className="flex flex-col justify-between gap-8 lg:col-span-5">
-            <div>
-              <p className="text-base leading-relaxed text-zinc-400">
-                ¿Quieres potenciar la presencia digital de tu marca o necesitas
-                un sitio web o sistema a medida? Escríbeme directamente o usa el
-                formulario y conversemos sobre tu proyecto.
-              </p>
+            {/* 3 Contact Info Rows with Lime Rounded-Square Icon Boxes */}
+            <div className="mt-10 space-y-6">
+              <div className="flex items-center gap-4">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#c6ff2e] text-black">
+                  <Send className="h-5 w-5" />
+                </div>
+                <div className="min-w-0 flex-1">
+                  <p className="text-xs text-zinc-400">Correo electrónico</p>
+                  <div className="mt-0.5 flex items-center gap-3">
+                    <a
+                      href={`mailto:${personal.email}`}
+                      className="truncate text-base font-semibold text-white transition-colors hover:text-[#c6ff2e]"
+                    >
+                      {personal.email}
+                    </a>
+                    <button
+                      type="button"
+                      onClick={handleCopyEmail}
+                      className="inline-flex items-center gap-1 rounded-full border border-white/15 px-2.5 py-0.5 text-[11px] font-medium text-zinc-300 transition-colors hover:border-[#c6ff2e] hover:text-[#c6ff2e]"
+                    >
+                      {copied ? (
+                        <>
+                          <Check className="h-3 w-3 text-[#c6ff2e]" />
+                          Copiado
+                        </>
+                      ) : (
+                        <>
+                          <Copy className="h-3 w-3" />
+                          Copiar
+                        </>
+                      )}
+                    </button>
+                  </div>
+                </div>
+              </div>
 
-              <div className="mt-8 rounded-2xl border border-white/[0.08] bg-zinc-900/40 p-5">
-                <p className="font-mono text-xs text-zinc-500">
-                  Correo directo
-                </p>
-                <div className="mt-2 flex items-center justify-between gap-3">
+              <div className="flex items-center gap-4">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#c6ff2e] text-black">
+                  <MapPin className="h-5 w-5" />
+                </div>
+                <div>
+                  <p className="text-xs text-zinc-400">Ubicación</p>
+                  <p className="mt-0.5 text-base font-semibold text-white">
+                    {personal.location}
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex items-center gap-4">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#c6ff2e] text-black">
+                  <Github className="h-5 w-5" />
+                </div>
+                <div>
+                  <p className="text-xs text-zinc-400">GitHub</p>
                   <a
-                    href={`mailto:${personal.email}`}
-                    className="truncate text-base font-medium text-zinc-100 transition-colors hover:text-sky-400"
+                    href={personal.socials.github}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="mt-0.5 block text-base font-semibold text-white transition-colors hover:text-[#c6ff2e]"
                   >
-                    {personal.email}
+                    github.com/yerko33
                   </a>
-                  <button
-                    type="button"
-                    onClick={handleCopyEmail}
-                    className="inline-flex shrink-0 items-center gap-1.5 rounded-lg border border-white/10 bg-white/[0.04] px-3 py-1.5 text-xs font-medium text-zinc-200 transition-colors hover:border-sky-400/40 hover:text-white"
-                  >
-                    {copied ? (
-                      <>
-                        <Check className="h-3.5 w-3.5 text-emerald-400" />
-                        ¡Copiado!
-                      </>
-                    ) : (
-                      <>
-                        <Copy className="h-3.5 w-3.5" />
-                        Copiar
-                      </>
-                    )}
-                  </button>
                 </div>
               </div>
             </div>
+          </Reveal>
 
-            <div className="flex flex-wrap gap-3">
-              <a
-                href={personal.socials.github}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-xl border border-white/[0.08] bg-zinc-900/40 px-4 py-2.5 text-sm text-zinc-300 transition-colors hover:border-white/20 hover:text-white"
-              >
-                <Github className="h-4 w-4" />
-                GitHub
-              </a>
-              <a
-                href={personal.socials.linkedin}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-xl border border-white/[0.08] bg-zinc-900/40 px-4 py-2.5 text-sm text-zinc-300 transition-colors hover:border-white/20 hover:text-white"
-              >
-                <Linkedin className="h-4 w-4" />
-                LinkedIn
-              </a>
-              <a
-                href={`mailto:${personal.email}`}
-                className="inline-flex items-center gap-2 rounded-xl border border-white/[0.08] bg-zinc-900/40 px-4 py-2.5 text-sm text-zinc-300 transition-colors hover:border-white/20 hover:text-white"
-              >
-                <Mail className="h-4 w-4" />
-                Email
-              </a>
-            </div>
-          </div>
-
-          {/* Right form */}
-          <div className="lg:col-span-7">
-            <div className="rounded-2xl border border-white/[0.08] bg-zinc-900/50 p-6 sm:p-8">
+          {/* Right Form Card with Left Lime Edge Glow */}
+          <Reveal delay={120} className="lg:col-span-7">
+            <div className="brushed-card lime-left-glow rounded-3xl p-7 sm:p-10">
               {submitted ? (
-                <div className="flex flex-col items-center justify-center py-10 text-center">
-                  <div className="flex h-12 w-12 items-center justify-center rounded-full border border-emerald-500/30 bg-emerald-500/15 text-emerald-400">
-                    <Check className="h-6 w-6" />
+                <div className="flex flex-col items-center justify-center py-14 text-center">
+                  <div className="flex h-14 w-14 items-center justify-center rounded-full bg-[#c6ff2e] text-black">
+                    <Check className="h-7 w-7" />
                   </div>
-                  <h3 className="mt-4 text-xl font-semibold text-zinc-100">
+                  <h3 className="mt-5 font-serif text-2xl font-bold text-white">
                     ¡Mensaje enviado!
                   </h3>
                   <p className="mt-2 max-w-md text-sm text-zinc-400">
-                    Gracias por escribirme. Te responderé lo antes posible.
+                    Gracias por escribirme. Te responderé muy pronto para
+                    conversar sobre tu proyecto.
                   </p>
                   <button
                     type="button"
                     onClick={() => setSubmitted(false)}
-                    className="mt-6 rounded-full border border-white/15 px-5 py-2 text-xs font-medium text-zinc-200 transition-colors hover:bg-white/5"
+                    className="mt-7 rounded-full border border-white/20 px-6 py-2.5 font-display text-xs font-bold uppercase tracking-wider text-white transition-colors hover:border-[#c6ff2e] hover:text-[#c6ff2e]"
                   >
                     Enviar otro mensaje
                   </button>
                 </div>
               ) : (
-                <form onSubmit={handleSubmit} className="space-y-5">
-                  <div className="grid gap-5 sm:grid-cols-2">
-                    <div>
-                      <label
-                        htmlFor="name"
-                        className="mb-2 block text-xs font-medium text-zinc-400"
-                      >
-                        Nombre
-                      </label>
+                <>
+                  <h3 className="font-serif text-3xl font-bold text-white">
+                    {contact.formTitle}
+                  </h3>
+                  <p className="mt-2 text-sm text-zinc-400">
+                    {contact.formSubtitle}
+                  </p>
+
+                  <form onSubmit={handleSubmit} className="mt-8 space-y-5">
+                    <div className="grid gap-5 sm:grid-cols-2">
                       <input
-                        id="name"
                         type="text"
                         required
+                        aria-label="Nombre completo"
+                        placeholder="Nombre completo"
                         value={form.name}
                         onChange={(e) =>
                           setForm((prev) => ({ ...prev, name: e.target.value }))
                         }
-                        placeholder="Tu nombre"
-                        className="w-full rounded-xl border border-white/10 bg-zinc-950/80 px-4 py-3 text-sm text-zinc-100 placeholder:text-zinc-600 focus:border-sky-400/60 focus:outline-none"
+                        className="w-full rounded-xl border border-white/10 bg-[#1a1a1a]/90 px-4 py-3.5 text-sm text-white placeholder:text-zinc-500 focus:border-[#c6ff2e] focus:outline-none"
                       />
-                    </div>
-
-                    <div>
-                      <label
-                        htmlFor="email"
-                        className="mb-2 block text-xs font-medium text-zinc-400"
-                      >
-                        Correo electrónico
-                      </label>
                       <input
-                        id="email"
                         type="email"
                         required
+                        aria-label="Correo electrónico"
+                        placeholder="Correo electrónico"
                         value={form.email}
                         onChange={(e) =>
                           setForm((prev) => ({
@@ -184,23 +179,34 @@ export function Contact() {
                             email: e.target.value,
                           }))
                         }
-                        placeholder="tu@correo.com"
-                        className="w-full rounded-xl border border-white/10 bg-zinc-950/80 px-4 py-3 text-sm text-zinc-100 placeholder:text-zinc-600 focus:border-sky-400/60 focus:outline-none"
+                        className="w-full rounded-xl border border-white/10 bg-[#1a1a1a]/90 px-4 py-3.5 text-sm text-white placeholder:text-zinc-500 focus:border-[#c6ff2e] focus:outline-none"
                       />
                     </div>
-                  </div>
 
-                  <div>
-                    <label
-                      htmlFor="message"
-                      className="mb-2 block text-xs font-medium text-zinc-400"
+                    <select
+                      aria-label="Tipo de proyecto"
+                      value={form.projectType}
+                      onChange={(e) =>
+                        setForm((prev) => ({
+                          ...prev,
+                          projectType: e.target.value,
+                        }))
+                      }
+                      className="w-full rounded-xl border border-white/10 bg-[#1a1a1a]/90 px-4 py-3.5 text-sm text-zinc-200 focus:border-[#c6ff2e] focus:outline-none"
                     >
-                      Mensaje
-                    </label>
+                      <option value="">Selecciona el tipo de proyecto...</option>
+                      {contact.projectTypes.map((type) => (
+                        <option key={type} value={type}>
+                          {type}
+                        </option>
+                      ))}
+                    </select>
+
                     <textarea
-                      id="message"
                       rows={5}
                       required
+                      aria-label="Mensaje"
+                      placeholder="Cuéntame sobre tu proyecto, tu marca o lo que necesitas..."
                       value={form.message}
                       onChange={(e) =>
                         setForm((prev) => ({
@@ -208,22 +214,20 @@ export function Contact() {
                           message: e.target.value,
                         }))
                       }
-                      placeholder="Cuéntame sobre tu proyecto, plazos o idea..."
-                      className="w-full resize-none rounded-xl border border-white/10 bg-zinc-950/80 px-4 py-3 text-sm text-zinc-100 placeholder:text-zinc-600 focus:border-sky-400/60 focus:outline-none"
+                      className="w-full resize-none rounded-xl border border-white/10 bg-[#1a1a1a]/90 px-4 py-3.5 text-sm text-white placeholder:text-zinc-500 focus:border-[#c6ff2e] focus:outline-none"
                     />
-                  </div>
 
-                  <button
-                    type="submit"
-                    className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-zinc-100 px-6 py-3 text-sm font-semibold text-zinc-950 transition-all hover:bg-sky-400 sm:w-auto"
-                  >
-                    Enviar mensaje
-                    <Send className="h-4 w-4" />
-                  </button>
-                </form>
+                    <button
+                      type="submit"
+                      className="inline-flex h-12 items-center justify-center rounded-full bg-[#c6ff2e] px-8 font-display text-xs font-bold uppercase tracking-[0.08em] text-black transition-all hover:bg-[#d8ff63]"
+                    >
+                      ENVIAR MENSAJE
+                    </button>
+                  </form>
+                </>
               )}
             </div>
-          </div>
+          </Reveal>
         </div>
       </div>
     </section>

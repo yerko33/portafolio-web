@@ -1,17 +1,26 @@
 import type { Metadata } from "next";
-import { Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
+import { Merriweather, Inter, Sora } from "next/font/google";
 import "./globals.css";
 import { portfolioData } from "@/data/portfolio";
 
-const plusJakartaSans = Plus_Jakarta_Sans({
+const merriweather = Merriweather({
   subsets: ["latin"],
-  variable: "--font-jakarta",
+  weight: ["300", "400", "700", "900"],
+  variable: "--font-serif",
   display: "swap",
 });
 
-const jetbrainsMono = JetBrains_Mono({
+const inter = Inter({
   subsets: ["latin"],
-  variable: "--font-jetbrains",
+  weight: ["400", "500", "600", "700", "800"],
+  variable: "--font-sans",
+  display: "swap",
+});
+
+const sora = Sora({
+  subsets: ["latin"],
+  weight: ["400", "600", "700", "800"],
+  variable: "--font-display",
   display: "swap",
 });
 
@@ -28,9 +37,9 @@ export default function RootLayout({
   return (
     <html
       lang="es"
-      className={`${plusJakartaSans.variable} ${jetbrainsMono.variable} dark`}
+      className={`${merriweather.variable} ${inter.variable} ${sora.variable} dark`}
     >
-      <body className="min-h-screen bg-[#09090b] text-zinc-100 antialiased">
+      <body className="min-h-screen bg-black text-white antialiased selection:bg-[#c6ff2e] selection:text-black">
         {children}
       </body>
     </html>
