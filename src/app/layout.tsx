@@ -1,32 +1,26 @@
 import type { Metadata } from "next";
-import { Merriweather, Inter, Sora } from "next/font/google";
+import { DM_Sans, Instrument_Serif } from "next/font/google";
 import "./globals.css";
 import { portfolioData } from "@/data/portfolio";
 
-const merriweather = Merriweather({
+const dmSans = DM_Sans({
   subsets: ["latin"],
-  weight: ["300", "400", "700", "900"],
-  variable: "--font-serif",
-  display: "swap",
-});
-
-const inter = Inter({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
+  weight: ["300", "400", "500", "600", "700"],
   variable: "--font-sans",
   display: "swap",
 });
 
-const sora = Sora({
+const instrumentSerif = Instrument_Serif({
   subsets: ["latin"],
-  weight: ["400", "600", "700", "800"],
-  variable: "--font-display",
+  weight: ["400"],
+  style: ["normal", "italic"],
+  variable: "--font-serif",
   display: "swap",
 });
 
 export const metadata: Metadata = {
   title: `${portfolioData.personal.name} — ${portfolioData.personal.role}`,
-  description: portfolioData.personal.subheadline,
+  description: portfolioData.hero.subheadline,
 };
 
 export default function RootLayout({
@@ -37,9 +31,9 @@ export default function RootLayout({
   return (
     <html
       lang="es"
-      className={`${merriweather.variable} ${inter.variable} ${sora.variable} dark`}
+      className={`${dmSans.variable} ${instrumentSerif.variable} dark`}
     >
-      <body className="min-h-screen bg-black text-white antialiased selection:bg-[#c6ff2e] selection:text-black">
+      <body className="min-h-screen bg-[#15141A] text-[#FFF9F2] antialiased selection:bg-[#FFF9F2] selection:text-[#15141A]">
         {children}
       </body>
     </html>

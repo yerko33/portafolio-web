@@ -1,117 +1,150 @@
-import { portfolioData, type ServiceItem } from "@/data/portfolio";
+"use client";
+
+import { useState } from "react";
+import { Code2, Compass, Globe, Layers, Sparkles } from "lucide-react";
+import { portfolioData, type ServiceRow } from "@/data/portfolio";
 import {
-  PillButton,
+  BracketEyebrow,
   Reveal,
-  SectionDivider,
-  SparkleIcon,
-} from "@/components/UiPrimitives";
+  SemssyButton,
+} from "@/components/SemssyPrimitives";
+
+const iconMap = {
+  globe: Globe,
+  code: Code2,
+  layers: Layers,
+  sparkles: Sparkles,
+  compass: Compass,
+};
 
 export function Services() {
   const { services } = portfolioData;
+  const [activeIndex, setActiveIndex] = useState(0);
 
   return (
-    <>
-      <section id="servicios" className="relative py-24 lg:py-28">
-        <div className="mx-auto max-w-[1329px] px-6 lg:px-12">
-          {/* Header Row */}
-          <Reveal className="mb-14 grid items-end gap-6 lg:grid-cols-12">
-            <div className="lg:col-span-7">
-              <h2 className="font-serif text-4xl leading-[1.18] font-normal text-white sm:text-5xl">
-                {services.headingLine1}
-                <br />
-                {services.headingLine2Prefix}{" "}
-                <span className="text-[#c6ff2e]">
-                  {services.headingHighlight}
-                </span>
-              </h2>
-            </div>
-            <div className="lg:col-span-5 lg:pl-8">
-              <p className="text-base leading-relaxed text-zinc-400">
-                {services.subtitle}
-              </p>
-            </div>
-          </Reveal>
+    <section
+      id="servicios"
+      className="semssy-section-glow relative border-t border-[#FFF9F2]/[0.06] py-28 lg:py-36"
+    >
+      <div className="mx-auto max-w-[1296px] px-6 lg:px-10">
+        {/* Header Row */}
+        <Reveal className="mb-16 grid items-end gap-8 lg:grid-cols-12">
+          <div className="lg:col-span-7">
+            <BracketEyebrow label={services.eyebrow} />
+            <h2 className="mt-4 text-[42px] leading-[1.1] font-medium tracking-[-0.05em] text-[#FFF9F2] sm:text-[58px] lg:text-[68px]">
+              {services.headingRegular}{" "}
+              <span className="font-serif font-normal italic tracking-[-0.015em]">
+                {services.headingItalic}
+              </span>
+            </h2>
+          </div>
 
-          {/* 4 Stacked Full-Width 3-Column Service Cards */}
-          <div className="space-y-6">
-            {services.items.map((service: ServiceItem, index: number) => (
-              <Reveal key={service.number} delay={index * 70}>
-                <article className="brushed-card group grid items-center gap-8 rounded-3xl p-7 transition-colors duration-300 hover:border-[#c6ff2e]/30 sm:p-9 lg:grid-cols-12 lg:gap-10">
-                  {/* Left: Index + Title + 2x2 Sparkle Pills */}
-                  <div className="flex flex-col justify-between gap-6 lg:col-span-4">
-                    <div>
-                      <span className="font-display text-2xl font-bold text-[#c6ff2e]">
-                        {service.number}
-                      </span>
-                      <h3 className="mt-3 font-serif text-2xl leading-snug font-normal uppercase tracking-tight text-white sm:text-[28px]">
-                        {service.title}
-                      </h3>
-                    </div>
+          <div className="flex flex-col items-start gap-6 lg:col-span-5 lg:items-end lg:text-right">
+            <p className="max-w-sm text-base leading-relaxed text-[#FFF9F2]/60">
+              {services.subcopy}
+            </p>
+            <SemssyButton
+              href="#proyectos"
+              label="Explorar Portafolio"
+              variant="secondary"
+              size="sm"
+            />
+          </div>
+        </Reveal>
 
-                    <div className="flex flex-wrap gap-2.5">
-                      {service.tags.map((tag) => (
-                        <span
-                          key={tag}
-                          className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-3.5 py-1.5 text-xs font-medium text-zinc-300"
-                        >
-                          <SparkleIcon className="h-3 w-3 text-[#c6ff2e]" />
-                          {tag}
-                        </span>
-                      ))}
-                    </div>
-                  </div>
-
-                  {/* Center: Dark Mockup Visual Preview */}
-                  <div className="lg:col-span-4">
+        {/* 2-Column Interactive Split */}
+        <div className="grid items-stretch gap-10 lg:grid-cols-12">
+          {/* Left: 5 Stacked Hairline Rows */}
+          <div className="lg:col-span-7">
+            <div className="divide-y divide-[#FFF9F2]/[0.1] border-y border-[#FFF9F2]/[0.1]">
+              {services.items.map((item: ServiceRow, idx: number) => {
+                const Icon = iconMap[item.icon];
+                const isActive = activeIndex === idx;
+                return (
+                  <button
+                    key={item.id}
+                    type="button"
+                    onMouseEnter={() => setActiveIndex(idx)}
+                    onClick={() => setActiveIndex(idx)}
+                    className={`group flex w-full items-start gap-6 px-6 py-8 text-left transition-colors duration-300 sm:px-8 ${
+                      isActive
+                        ? "bg-[#FFF9F2]/[0.04]"
+                        : "bg-transparent hover:bg-[#FFF9F2]/[0.025]"
+                    }`}
+                  >
                     <div
-                      className={`relative h-[220px] w-full overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br ${service.visualAccent} bg-[#080808] p-6`}
+                      className={`mt-1 flex h-11 w-11 shrink-0 items-center justify-center rounded-[2px] border transition-colors ${
+                        isActive
+                          ? "border-[#FFF9F2]/30 text-[#FFF9F2]"
+                          : "border-[#FFF9F2]/12 text-[#FFF9F2]/50 group-hover:text-[#FFF9F2]/80"
+                      }`}
                     >
-                      <div className="flex h-full flex-col justify-between rounded-xl border border-white/10 bg-black/70 p-5 transition-transform duration-500 ease-out group-hover:scale-[1.03]">
-                        <div className="flex items-center justify-between">
-                          <span className="font-display text-[10px] font-bold uppercase tracking-[0.18em] text-[#c6ff2e]">
-                            {service.visualLabel}
-                          </span>
-                          <div className="flex gap-1.5">
-                            <span className="h-2 w-2 rounded-full bg-white/20" />
-                            <span className="h-2 w-2 rounded-full bg-[#c6ff2e]/70" />
-                          </div>
-                        </div>
-
-                        <div>
-                          <p className="font-serif text-lg leading-snug text-white">
-                            {service.visualTitle}
-                          </p>
-                          <div className="mt-3 flex gap-2">
-                            <span className="h-1.5 w-14 rounded-full bg-[#c6ff2e]/80" />
-                            <span className="h-1.5 w-8 rounded-full bg-white/15" />
-                          </div>
-                        </div>
-                      </div>
+                      <Icon className="h-5 w-5 stroke-[1.5]" />
                     </div>
-                  </div>
 
-                  {/* Right: Description + Outlined Pill CTA */}
-                  <div className="flex h-full flex-col justify-between gap-8 lg:col-span-4">
-                    <p className="text-sm leading-[1.7] text-zinc-400 sm:text-base">
-                      {service.description}
-                    </p>
                     <div>
-                      <PillButton
+                      <h3 className="text-2xl font-medium tracking-[-0.025em] text-[#FFF9F2] sm:text-[32px]">
+                        {item.titleRegular}{" "}
+                        <span className="font-serif font-normal italic tracking-[-0.01em] text-[#FFF9F2]/85">
+                          {item.titleItalic}
+                        </span>
+                      </h3>
+                      <p className="mt-2 text-sm leading-relaxed text-[#FFF9F2]/55 sm:text-[15px]">
+                        {item.description}
+                      </p>
+                    </div>
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+
+          {/* Right: Tall Dynamic Visual Preview Frame */}
+          <div className="lg:col-span-5">
+            <div className="sticky top-28 h-[460px] w-full overflow-hidden border border-[#FFF9F2]/[0.1] bg-[#15141A] lg:h-full lg:min-h-[560px]">
+              {services.items.map((item: ServiceRow, idx: number) => {
+                const isActive = activeIndex === idx;
+                return (
+                  <div
+                    key={item.id}
+                    aria-hidden={!isActive}
+                    className={`absolute inset-0 flex flex-col justify-between bg-gradient-to-br p-8 transition-all duration-500 ease-out sm:p-10 ${
+                      item.previewAccent
+                    } ${
+                      isActive
+                        ? "translate-y-0 opacity-100"
+                        : "pointer-events-none translate-y-4 opacity-0"
+                    }`}
+                  >
+                    <div className="flex items-center justify-between border-b border-[#FFF9F2]/10 pb-4 text-xs uppercase tracking-[0.14em] text-[#FFF9F2]/60">
+                      <span>{item.previewLabel}</span>
+                      <span>yerko.dev</span>
+                    </div>
+
+                    <div className="my-auto py-8">
+                      <p className="font-serif text-4xl leading-[1.15] italic text-[#FFF9F2] sm:text-[42px]">
+                        {item.previewHeading}
+                      </p>
+                      <p className="mt-5 text-base leading-relaxed text-[#FFF9F2]/65">
+                        {item.previewDetail}
+                      </p>
+                    </div>
+
+                    <div className="border-t border-[#FFF9F2]/10 pt-5">
+                      <SemssyButton
                         href="#contacto"
-                        label={service.ctaLabel}
-                        variant="outline"
+                        label="Consultar este servicio"
+                        variant="secondary"
                         size="sm"
                       />
                     </div>
                   </div>
-                </article>
-              </Reveal>
-            ))}
+                );
+              })}
+            </div>
           </div>
         </div>
-      </section>
-
-      <SectionDivider align="right" />
-    </>
+      </div>
+    </section>
   );
 }

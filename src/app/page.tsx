@@ -1,26 +1,24 @@
 import { Navbar } from "@/components/Navbar";
 import { Hero } from "@/components/Hero";
-import { AboutSkills } from "@/components/AboutSkills";
 import { Services } from "@/components/Services";
-import { FunFacts } from "@/components/FunFacts";
+import { AboutSkills } from "@/components/AboutSkills";
 import { Projects } from "@/components/Projects";
-import { Approach } from "@/components/Approach";
-import { MidCtaAndFaq } from "@/components/MidCtaAndFaq";
+import { WhyChooseUs } from "@/components/WhyChooseUs";
+import { Process } from "@/components/Process";
 import { Contact } from "@/components/Contact";
 import { Footer } from "@/components/Footer";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-black text-white">
+    <div className="min-h-screen bg-[#15141A] text-[#FFF9F2]">
       <Navbar />
       <main>
         <Hero />
-        <AboutSkills />
         <Services />
-        <FunFacts />
+        <AboutSkills />
         <Projects />
-        <Approach />
-        <MidCtaAndFaq />
+        <WhyChooseUs />
+        <Process />
         <Contact />
       </main>
       <Footer />

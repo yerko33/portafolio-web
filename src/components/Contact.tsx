@@ -1,13 +1,12 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { Check, Copy, Github, MapPin, Send } from "lucide-react";
+import { Check } from "lucide-react";
 import { portfolioData } from "@/data/portfolio";
-import { Eyebrow, Reveal } from "@/components/UiPrimitives";
+import { Reveal, SemssyButton } from "@/components/SemssyPrimitives";
 
 export function Contact() {
-  const { personal, contact } = portfolioData;
-  const [copied, setCopied] = useState(false);
+  const { contact } = portfolioData;
   const [submitted, setSubmitted] = useState(false);
   const [form, setForm] = useState({
     name: "",
@@ -15,16 +14,6 @@ export function Contact() {
     projectType: "",
     message: "",
   });
-
-  async function handleCopyEmail() {
-    try {
-      await navigator.clipboard.writeText(personal.email);
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2000);
-    } catch {
-      // Fallback silencioso
-    }
-  }
 
   function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -38,195 +27,115 @@ export function Contact() {
   return (
     <section
       id="contacto"
-      className="bg-contact-geo relative overflow-hidden py-24 lg:py-28"
+      className="relative border-t border-[#FFF9F2]/[0.06] py-28 lg:py-36"
     >
-      <div className="mx-auto max-w-[1329px] px-6 lg:px-12">
-        <div className="grid items-start gap-12 lg:grid-cols-12">
-          {/* Left Info Column */}
-          <Reveal className="lg:col-span-5">
-            <Eyebrow label={contact.eyebrow} />
-            <h2 className="mt-5 font-serif text-4xl leading-[1.16] font-normal text-white sm:text-5xl lg:text-[54px]">
-              {contact.headingPrefix}{" "}
-              <span className="text-[#c6ff2e]">{contact.headingHighlight}</span>{" "}
-              {contact.headingSuffix}
+      <div className="mx-auto max-w-[1296px] px-6 lg:px-10">
+        <div className="grid items-center gap-14 lg:grid-cols-12 lg:gap-0">
+          {/* Left Heading Column */}
+          <Reveal className="lg:col-span-6 lg:border-r lg:border-[#FFF9F2]/[0.1] lg:pr-16">
+            <h2 className="text-[46px] leading-[1.08] font-medium tracking-[-0.05em] text-[#FFF9F2] sm:text-[62px] lg:text-[72px]">
+              <span className="block">{contact.headingLine1}</span>
+              <span className="block">{contact.headingLine2}</span>
+              <span className="block font-serif font-normal italic tracking-[-0.015em] text-[#FFF9F2]/92">
+                {contact.headingItalic}
+              </span>
             </h2>
 
-            <p className="mt-6 max-w-md text-base leading-relaxed text-zinc-400">
-              {contact.subtitle}
+            <p className="mt-7 max-w-md text-base leading-[1.65] text-[#FFF9F2]/60 sm:text-[17px]">
+              {contact.subcopy}
             </p>
-
-            {/* 3 Contact Info Rows with Lime Rounded-Square Icon Boxes */}
-            <div className="mt-10 space-y-6">
-              <div className="flex items-center gap-4">
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#c6ff2e] text-black">
-                  <Send className="h-5 w-5" />
-                </div>
-                <div className="min-w-0 flex-1">
-                  <p className="text-xs text-zinc-400">Correo electrónico</p>
-                  <div className="mt-0.5 flex items-center gap-3">
-                    <a
-                      href={`mailto:${personal.email}`}
-                      className="truncate text-base font-semibold text-white transition-colors hover:text-[#c6ff2e]"
-                    >
-                      {personal.email}
-                    </a>
-                    <button
-                      type="button"
-                      onClick={handleCopyEmail}
-                      className="inline-flex items-center gap-1 rounded-full border border-white/15 px-2.5 py-0.5 text-[11px] font-medium text-zinc-300 transition-colors hover:border-[#c6ff2e] hover:text-[#c6ff2e]"
-                    >
-                      {copied ? (
-                        <>
-                          <Check className="h-3 w-3 text-[#c6ff2e]" />
-                          Copiado
-                        </>
-                      ) : (
-                        <>
-                          <Copy className="h-3 w-3" />
-                          Copiar
-                        </>
-                      )}
-                    </button>
-                  </div>
-                </div>
-              </div>
-
-              <div className="flex items-center gap-4">
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#c6ff2e] text-black">
-                  <MapPin className="h-5 w-5" />
-                </div>
-                <div>
-                  <p className="text-xs text-zinc-400">Ubicación</p>
-                  <p className="mt-0.5 text-base font-semibold text-white">
-                    {personal.location}
-                  </p>
-                </div>
-              </div>
-
-              <div className="flex items-center gap-4">
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#c6ff2e] text-black">
-                  <Github className="h-5 w-5" />
-                </div>
-                <div>
-                  <p className="text-xs text-zinc-400">GitHub</p>
-                  <a
-                    href={personal.socials.github}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="mt-0.5 block text-base font-semibold text-white transition-colors hover:text-[#c6ff2e]"
-                  >
-                    github.com/yerko33
-                  </a>
-                </div>
-              </div>
-            </div>
           </Reveal>
 
-          {/* Right Form Card with Left Lime Edge Glow */}
-          <Reveal delay={120} className="lg:col-span-7">
-            <div className="brushed-card lime-left-glow rounded-3xl p-7 sm:p-10">
-              {submitted ? (
-                <div className="flex flex-col items-center justify-center py-14 text-center">
-                  <div className="flex h-14 w-14 items-center justify-center rounded-full bg-[#c6ff2e] text-black">
-                    <Check className="h-7 w-7" />
-                  </div>
-                  <h3 className="mt-5 font-serif text-2xl font-bold text-white">
-                    ¡Mensaje enviado!
-                  </h3>
-                  <p className="mt-2 max-w-md text-sm text-zinc-400">
-                    Gracias por escribirme. Te responderé muy pronto para
-                    conversar sobre tu proyecto.
-                  </p>
-                  <button
-                    type="button"
-                    onClick={() => setSubmitted(false)}
-                    className="mt-7 rounded-full border border-white/20 px-6 py-2.5 font-display text-xs font-bold uppercase tracking-wider text-white transition-colors hover:border-[#c6ff2e] hover:text-[#c6ff2e]"
-                  >
-                    Enviar otro mensaje
-                  </button>
+          {/* Right Form Column */}
+          <Reveal delay={100} className="lg:col-span-6 lg:pl-16">
+            {submitted ? (
+              <div className="border border-[#FFF9F2]/12 bg-[#FFF9F2]/[0.03] p-10 text-center">
+                <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-[#FFF9F2] text-[#15141A]">
+                  <Check className="h-6 w-6" />
                 </div>
-              ) : (
-                <>
-                  <h3 className="font-serif text-3xl font-bold text-white">
-                    {contact.formTitle}
-                  </h3>
-                  <p className="mt-2 text-sm text-zinc-400">
-                    {contact.formSubtitle}
-                  </p>
+                <h3 className="mt-5 font-serif text-3xl italic text-[#FFF9F2]">
+                  ¡Mensaje enviado!
+                </h3>
+                <p className="mt-2 text-sm text-[#FFF9F2]/65">
+                  Gracias por escribirme. Te responderé pronto para conversar
+                  sobre tu proyecto.
+                </p>
+                <div className="mt-7">
+                  <SemssyButton
+                    type="button"
+                    label="Enviar otro mensaje"
+                    variant="secondary"
+                    size="sm"
+                    onClick={() => setSubmitted(false)}
+                  />
+                </div>
+              </div>
+            ) : (
+              <form onSubmit={handleSubmit} className="space-y-4">
+                <input
+                  type="text"
+                  required
+                  aria-label="Nombre"
+                  placeholder="Nombre"
+                  value={form.name}
+                  onChange={(e) =>
+                    setForm((prev) => ({ ...prev, name: e.target.value }))
+                  }
+                  className="h-[58px] w-full rounded-[2px] border border-[#FFF9F2]/[0.1] bg-[#FFF9F2]/[0.04] px-5 text-[15px] text-[#FFF9F2] placeholder:text-[#FFF9F2]/45 focus:border-[#FFF9F2]/40 focus:outline-none"
+                />
 
-                  <form onSubmit={handleSubmit} className="mt-8 space-y-5">
-                    <div className="grid gap-5 sm:grid-cols-2">
-                      <input
-                        type="text"
-                        required
-                        aria-label="Nombre completo"
-                        placeholder="Nombre completo"
-                        value={form.name}
-                        onChange={(e) =>
-                          setForm((prev) => ({ ...prev, name: e.target.value }))
-                        }
-                        className="w-full rounded-xl border border-white/10 bg-[#1a1a1a]/90 px-4 py-3.5 text-sm text-white placeholder:text-zinc-500 focus:border-[#c6ff2e] focus:outline-none"
-                      />
-                      <input
-                        type="email"
-                        required
-                        aria-label="Correo electrónico"
-                        placeholder="Correo electrónico"
-                        value={form.email}
-                        onChange={(e) =>
-                          setForm((prev) => ({
-                            ...prev,
-                            email: e.target.value,
-                          }))
-                        }
-                        className="w-full rounded-xl border border-white/10 bg-[#1a1a1a]/90 px-4 py-3.5 text-sm text-white placeholder:text-zinc-500 focus:border-[#c6ff2e] focus:outline-none"
-                      />
-                    </div>
+                <input
+                  type="email"
+                  required
+                  aria-label="Correo electrónico"
+                  placeholder="Correo electrónico"
+                  value={form.email}
+                  onChange={(e) =>
+                    setForm((prev) => ({ ...prev, email: e.target.value }))
+                  }
+                  className="h-[58px] w-full rounded-[2px] border border-[#FFF9F2]/[0.1] bg-[#FFF9F2]/[0.04] px-5 text-[15px] text-[#FFF9F2] placeholder:text-[#FFF9F2]/45 focus:border-[#FFF9F2]/40 focus:outline-none"
+                />
 
-                    <select
-                      aria-label="Tipo de proyecto"
-                      value={form.projectType}
-                      onChange={(e) =>
-                        setForm((prev) => ({
-                          ...prev,
-                          projectType: e.target.value,
-                        }))
-                      }
-                      className="w-full rounded-xl border border-white/10 bg-[#1a1a1a]/90 px-4 py-3.5 text-sm text-zinc-200 focus:border-[#c6ff2e] focus:outline-none"
-                    >
-                      <option value="">Selecciona el tipo de proyecto...</option>
-                      {contact.projectTypes.map((type) => (
-                        <option key={type} value={type}>
-                          {type}
-                        </option>
-                      ))}
-                    </select>
+                <select
+                  aria-label="Tipo de proyecto"
+                  value={form.projectType}
+                  onChange={(e) =>
+                    setForm((prev) => ({
+                      ...prev,
+                      projectType: e.target.value,
+                    }))
+                  }
+                  className="h-[58px] w-full rounded-[2px] border border-[#FFF9F2]/[0.1] bg-[#1b1a23] px-5 text-[15px] text-[#FFF9F2]/85 focus:border-[#FFF9F2]/40 focus:outline-none"
+                >
+                  <option value="">Tipo de proyecto</option>
+                  {contact.projectTypes.map((type) => (
+                    <option key={type} value={type}>
+                      {type}
+                    </option>
+                  ))}
+                </select>
 
-                    <textarea
-                      rows={5}
-                      required
-                      aria-label="Mensaje"
-                      placeholder="Cuéntame sobre tu proyecto, tu marca o lo que necesitas..."
-                      value={form.message}
-                      onChange={(e) =>
-                        setForm((prev) => ({
-                          ...prev,
-                          message: e.target.value,
-                        }))
-                      }
-                      className="w-full resize-none rounded-xl border border-white/10 bg-[#1a1a1a]/90 px-4 py-3.5 text-sm text-white placeholder:text-zinc-500 focus:border-[#c6ff2e] focus:outline-none"
-                    />
+                <textarea
+                  rows={4}
+                  required
+                  aria-label="Mensaje"
+                  placeholder="Cuéntame sobre tu proyecto, tu marca o lo que necesitas..."
+                  value={form.message}
+                  onChange={(e) =>
+                    setForm((prev) => ({ ...prev, message: e.target.value }))
+                  }
+                  className="w-full resize-none rounded-[2px] border border-[#FFF9F2]/[0.1] bg-[#FFF9F2]/[0.04] p-5 text-[15px] text-[#FFF9F2] placeholder:text-[#FFF9F2]/45 focus:border-[#FFF9F2]/40 focus:outline-none"
+                />
 
-                    <button
-                      type="submit"
-                      className="inline-flex h-12 items-center justify-center rounded-full bg-[#c6ff2e] px-8 font-display text-xs font-bold uppercase tracking-[0.08em] text-black transition-all hover:bg-[#d8ff63]"
-                    >
-                      ENVIAR MENSAJE
-                    </button>
-                  </form>
-                </>
-              )}
-            </div>
+                <div className="pt-2">
+                  <SemssyButton
+                    type="submit"
+                    label="Enviar mensaje"
+                    variant="primary"
+                  />
+                </div>
+              </form>
+            )}
           </Reveal>
         </div>
       </div>
