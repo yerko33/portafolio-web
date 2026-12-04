@@ -55,9 +55,9 @@ export function Contact() {
           <div className="flex flex-col justify-between gap-8 lg:col-span-5">
             <div>
               <p className="text-base leading-relaxed text-zinc-400">
-                ¿Tienes un proyecto en mente, buscas apoyo técnico para tu equipo
-                o simplemente quieres conversar? Escríbeme directamente o usa el
-                formulario.
+                ¿Quieres potenciar la presencia digital de tu marca o necesitas
+                un sitio web o sistema a medida? Escríbeme directamente o usa el
+                formulario y conversemos sobre tu proyecto.
               </p>
 
               <div className="mt-8 rounded-2xl border border-white/[0.08] bg-zinc-900/40 p-5">

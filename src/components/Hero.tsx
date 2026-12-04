@@ -29,18 +29,20 @@ export function Hero() {
           </p>
 
           <h1 className="text-4xl font-bold tracking-tight text-zinc-50 sm:text-6xl sm:leading-[1.08]">
-            {personal.headline.split("memorables.").map((part, index, arr) =>
-              index < arr.length - 1 ? (
-                <span key={index}>
-                  {part}
-                  <span className="bg-gradient-to-r from-sky-400 via-cyan-300 to-indigo-400 bg-clip-text text-transparent">
-                    memorables.
+            {personal.headline
+              .split(personal.highlightPhrase)
+              .map((part, index, arr) =>
+                index < arr.length - 1 ? (
+                  <span key={index}>
+                    {part}
+                    <span className="bg-gradient-to-r from-sky-400 via-cyan-300 to-indigo-400 bg-clip-text text-transparent">
+                      {personal.highlightPhrase}
+                    </span>
                   </span>
-                </span>
-              ) : (
-                <span key={index}>{part}</span>
-              )
-            )}
+                ) : (
+                  <span key={index}>{part}</span>
+                )
+              )}
           </h1>
 
           <p className="mt-6 max-w-2xl text-base leading-relaxed text-zinc-400 sm:text-lg">

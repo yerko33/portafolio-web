@@ -4,7 +4,7 @@ import { useState } from "react";
 import { ArrowUpRight, Github, Sparkles } from "lucide-react";
 import { portfolioData, type Project } from "@/data/portfolio";
 
-const categories = ["Todos", "Full Stack", "Frontend", "Backend"] as const;
+const categories = ["Todos", "Plataformas", "Herramientas"] as const;
 
 export function Projects() {
   const [activeCategory, setActiveCategory] =
@@ -27,7 +27,7 @@ export function Projects() {
               02 · Proyectos
             </p>
             <h2 className="mt-2 text-3xl font-bold tracking-tight text-zinc-50 sm:text-4xl">
-              Trabajo seleccionado
+              Soluciones en producción
             </h2>
           </div>
 
@@ -52,7 +52,7 @@ export function Projects() {
           </div>
         </div>
 
-        <div className="grid gap-6 md:grid-cols-2">
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {filteredProjects.map((project: Project) => (
             <article
               key={project.id}
@@ -78,8 +78,8 @@ export function Projects() {
                     <span className="h-2 w-2 rounded-full bg-zinc-600" />
                     <span className="h-2 w-2 rounded-full bg-zinc-600" />
                     <span className="h-2 w-2 rounded-full bg-zinc-600" />
-                    <span className="ml-2 font-mono text-[10px] text-zinc-500">
-                      {project.id}.app
+                    <span className="ml-2 truncate font-mono text-[10px] text-zinc-400">
+                      {project.domain}
                     </span>
                   </div>
                   <div className="mt-3 space-y-2">
@@ -97,9 +97,9 @@ export function Projects() {
                       {project.title}
                     </h3>
                     {project.featured && (
-                      <span className="inline-flex items-center gap-1 rounded-full border border-sky-400/25 bg-sky-400/10 px-2.5 py-0.5 text-[11px] font-medium text-sky-300">
+                      <span className="inline-flex shrink-0 items-center gap-1 rounded-full border border-sky-400/25 bg-sky-400/10 px-2.5 py-0.5 text-[11px] font-medium text-sky-300">
                         <Sparkles className="h-3 w-3" />
-                        Destacado
+                        En vivo
                       </span>
                     )}
                   </div>
@@ -127,18 +127,20 @@ export function Projects() {
                       rel="noreferrer"
                       className="inline-flex items-center gap-1.5 text-zinc-100 transition-colors hover:text-sky-400"
                     >
-                      Ver demo
+                      Visitar sitio
                       <ArrowUpRight className="h-3.5 w-3.5" />
                     </a>
-                    <a
-                      href={project.repoUrl}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="inline-flex items-center gap-1.5 text-zinc-400 transition-colors hover:text-zinc-100"
-                    >
-                      <Github className="h-3.5 w-3.5" />
-                      Código
-                    </a>
+                    {project.repoUrl && (
+                      <a
+                        href={project.repoUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="inline-flex items-center gap-1.5 text-zinc-400 transition-colors hover:text-zinc-100"
+                      >
+                        <Github className="h-3.5 w-3.5" />
+                        Código
+                      </a>
+                    )}
                   </div>
                 </div>
               </div>

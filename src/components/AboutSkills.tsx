@@ -14,10 +14,10 @@ export function AboutSkills() {
       <div className="mx-auto max-w-6xl px-6">
         <div className="mb-14">
           <p className="font-mono text-xs uppercase tracking-[0.2em] text-sky-400">
-            01 · Sobre mí
+            01 · Sobre mí y enfoque
           </p>
           <h2 className="mt-2 text-3xl font-bold tracking-tight text-zinc-50 sm:text-4xl">
-            Ingeniería con criterio de diseño
+            Criterio técnico al servicio de tu marca
           </h2>
         </div>
 
