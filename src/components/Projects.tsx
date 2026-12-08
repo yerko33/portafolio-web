@@ -78,8 +78,9 @@ function ProjectHoverCollage({
   );
 }
 
-export function Projects() {
+export function Projects({ projects }: { projects?: ProjectItem[] }) {
   const { portfolio } = portfolioData;
+  const items = projects && projects.length > 0 ? projects : portfolio.projects;
 
   return (
     <section
@@ -106,7 +107,7 @@ export function Projects() {
 
         {/* 3-Column Exact 3:4 Grid: preserves full cover margins with zero top/bottom cropping */}
         <div className="grid grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-3">
-          {portfolio.projects.map((project: ProjectItem, idx: number) => {
+          {items.map((project: ProjectItem, idx: number) => {
             const collageBg = collageBackgrounds[project.id] ?? "#381343";
 
             return (
@@ -119,14 +120,45 @@ export function Projects() {
                 >
                   {/* Exact 3:4 Cover Container matching generated artwork ratio */}
                   <div className="relative aspect-[3/4] w-full overflow-hidden rounded-[18px] border border-[#B98AC4]/25 bg-[#1D1423]">
-                    <Image
-                      src={project.coverImage}
-                      alt={`Portada del proyecto ${project.title}`}
-                      fill
-                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                      priority={idx < 3}
-                      className="work-mockup object-contain object-center transition-transform duration-300 ease-[cubic-bezier(0.23,1,0.32,1)]"
-                    />
+                    {project.coverImage ? (
+                      <Image
+                        src={project.coverImage}
+                        alt={`Portada del proyecto ${project.title}`}
+                        fill
+                        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                        priority={idx < 3}
+                        className="work-mockup object-contain object-center transition-transform duration-300 ease-[cubic-bezier(0.23,1,0.32,1)]"
+                      />
+                    ) : (
+                      <div
+                        className={`flex h-full w-full flex-col justify-between bg-gradient-to-br ${project.accent || "from-[#2d2040] via-[#1b1426] to-[#120e18]"} p-6`}
+                      >
+                        <div className="flex items-center justify-between gap-2">
+                          <span className="rounded-full border border-[#B98AC4]/30 bg-[#140E18]/60 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-widest text-[#B98AC4]">
+                            {project.badges[0]}
+                          </span>
+                          <span className="rounded-full border border-white/10 bg-white/5 px-2.5 py-1 text-[10px] font-medium text-[#F1E8F4]/70">
+                            {project.badges[1]}
+                          </span>
+                        </div>
+
+                        <div className="space-y-3">
+                          <p className="text-xs font-medium uppercase tracking-widest text-[#B98AC4]/80">
+                            {project.previewEyebrow}
+                          </p>
+                          <h3 className="font-serif text-3xl leading-tight text-[#FAF8FB] italic">
+                            {project.title}
+                          </h3>
+                          <p className="line-clamp-3 text-xs leading-relaxed text-[#F1E8F4]/70">
+                            {project.description}
+                          </p>
+                        </div>
+
+                        <div className="border-t border-white/10 pt-3 text-[11px] font-medium text-[#F1E8F4]/60">
+                          {project.domain}
+                        </div>
+                      </div>
+                    )}
 
                     <ProjectHoverCollage
                       project={project}
