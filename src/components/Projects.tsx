@@ -78,116 +78,153 @@ function ProjectHoverCollage({
   );
 }
 
-export function Projects({ projects }: { projects?: ProjectItem[] }) {
-  const { portfolio } = portfolioData;
-  const items = projects && projects.length > 0 ? projects : portfolio.projects;
-
+function ProjectCardGrid({ items }: { items: ProjectItem[] }) {
   return (
-    <section
-      id="proyectos"
-      className="brand-section-glow relative scroll-mt-[76px] border-t border-[#B98AC4]/[0.12] py-16 lg:py-20"
-    >
-      <div className="mx-auto max-w-[1120px] px-6 lg:px-10">
-        {/* Refined Split Header */}
-        <Reveal className="mb-9 flex flex-col justify-between gap-5 md:flex-row md:items-end lg:mb-10">
-          <div>
-            <BracketEyebrow label={portfolio.eyebrow} />
-            <h2 className="mt-3 text-[32px] leading-[1.1] font-medium tracking-[-0.025em] sm:text-[38px] lg:text-[42px]">
-              <span className="text-[#FAF8FB]">Proyectos </span>
-              <span className="font-serif font-normal italic tracking-[-0.01em] text-[#B98AC4]">
-                Destacados
-              </span>
-            </h2>
-          </div>
+    <div className="grid grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-3">
+      {items.map((project: ProjectItem, idx: number) => {
+        const collageBg = collageBackgrounds[project.id] ?? "#381343";
 
-          <p className="max-w-[340px] text-[14.5px] leading-[1.6] text-[#F1E8F4]/65">
-            {portfolio.subcopy}
-          </p>
-        </Reveal>
+        return (
+          <Reveal key={project.id} delay={idx * 55}>
+            <a
+              href={project.demoUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="work-card group mx-auto block w-full max-w-[360px] transition-transform duration-150 active:scale-[0.99] lg:max-w-none"
+            >
+              {/* Exact 3:4 Cover Container matching generated artwork ratio */}
+              <div className="relative aspect-[3/4] w-full overflow-hidden rounded-[18px] border border-[#B98AC4]/25 bg-[#1D1423]">
+                {project.coverImage ? (
+                  <Image
+                    src={project.coverImage}
+                    alt={`Portada del proyecto ${project.title}`}
+                    fill
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    priority={idx < 3}
+                    className="work-mockup object-contain object-center transition-transform duration-300 ease-[cubic-bezier(0.23,1,0.32,1)]"
+                  />
+                ) : (
+                  <div
+                    className={`flex h-full w-full flex-col justify-between bg-gradient-to-br ${project.accent || "from-[#2d2040] via-[#1b1426] to-[#120e18]"} p-6`}
+                  >
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="rounded-full border border-[#B98AC4]/30 bg-[#140E18]/60 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-widest text-[#B98AC4]">
+                        {project.badges[0]}
+                      </span>
+                      <span className="rounded-full border border-white/10 bg-white/5 px-2.5 py-1 text-[10px] font-medium text-[#F1E8F4]/70">
+                        {project.badges[1]}
+                      </span>
+                    </div>
 
-        {/* 3-Column Exact 3:4 Grid: preserves full cover margins with zero top/bottom cropping */}
-        <div className="grid grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-3">
-          {items.map((project: ProjectItem, idx: number) => {
-            const collageBg = collageBackgrounds[project.id] ?? "#381343";
-
-            return (
-              <Reveal key={project.id} delay={idx * 55}>
-                <a
-                  href={project.demoUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="work-card group mx-auto block w-full max-w-[360px] transition-transform duration-150 active:scale-[0.99] lg:max-w-none"
-                >
-                  {/* Exact 3:4 Cover Container matching generated artwork ratio */}
-                  <div className="relative aspect-[3/4] w-full overflow-hidden rounded-[18px] border border-[#B98AC4]/25 bg-[#1D1423]">
-                    {project.coverImage ? (
-                      <Image
-                        src={project.coverImage}
-                        alt={`Portada del proyecto ${project.title}`}
-                        fill
-                        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                        priority={idx < 3}
-                        className="work-mockup object-contain object-center transition-transform duration-300 ease-[cubic-bezier(0.23,1,0.32,1)]"
-                      />
-                    ) : (
-                      <div
-                        className={`flex h-full w-full flex-col justify-between bg-gradient-to-br ${project.accent || "from-[#2d2040] via-[#1b1426] to-[#120e18]"} p-6`}
-                      >
-                        <div className="flex items-center justify-between gap-2">
-                          <span className="rounded-full border border-[#B98AC4]/30 bg-[#140E18]/60 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-widest text-[#B98AC4]">
-                            {project.badges[0]}
-                          </span>
-                          <span className="rounded-full border border-white/10 bg-white/5 px-2.5 py-1 text-[10px] font-medium text-[#F1E8F4]/70">
-                            {project.badges[1]}
-                          </span>
-                        </div>
-
-                        <div className="space-y-3">
-                          <p className="text-xs font-medium uppercase tracking-widest text-[#B98AC4]/80">
-                            {project.previewEyebrow}
-                          </p>
-                          <h3 className="font-serif text-3xl leading-tight text-[#FAF8FB] italic">
-                            {project.title}
-                          </h3>
-                          <p className="line-clamp-3 text-xs leading-relaxed text-[#F1E8F4]/70">
-                            {project.description}
-                          </p>
-                        </div>
-
-                        <div className="border-t border-white/10 pt-3 text-[11px] font-medium text-[#F1E8F4]/60">
-                          {project.domain}
-                        </div>
-                      </div>
-                    )}
-
-                    <ProjectHoverCollage
-                      project={project}
-                      collageBg={collageBg}
-                    />
-                  </div>
-
-                  {/* Minimal Footer Row */}
-                  <div className="mt-3.5 flex items-center justify-between gap-3 px-0.5">
-                    <div className="min-w-0">
-                      <h3 className="truncate text-base font-medium tracking-[-0.015em] text-[#FAF8FB] sm:text-lg">
+                    <div className="space-y-3">
+                      <p className="text-xs font-medium uppercase tracking-widest text-[#B98AC4]/80">
+                        {project.previewEyebrow}
+                      </p>
+                      <h3 className="font-serif text-3xl leading-tight text-[#FAF8FB] italic">
                         {project.title}
                       </h3>
-                      <p className="mt-0.5 truncate text-xs text-[#F1E8F4]/55">
-                        {project.previewEyebrow}
+                      <p className="line-clamp-3 text-xs leading-relaxed text-[#F1E8F4]/70">
+                        {project.description}
                       </p>
                     </div>
 
-                    <span className="inline-flex shrink-0 items-center gap-1 text-xs font-medium text-[#B98AC4] transition-colors duration-200 group-hover:text-[#F1E8F4] sm:text-sm">
-                      Ver Proyecto
-                      <ArrowUpRight className="work-arrow h-4 w-4 transition-transform duration-200 ease-[cubic-bezier(0.23,1,0.32,1)]" />
-                    </span>
+                    <div className="border-t border-white/10 pt-3 text-[11px] font-medium text-[#F1E8F4]/60">
+                      {project.domain}
+                    </div>
                   </div>
-                </a>
-              </Reveal>
-            );
-          })}
+                )}
+
+                <ProjectHoverCollage
+                  project={project}
+                  collageBg={collageBg}
+                />
+              </div>
+
+              {/* Minimal Footer Row */}
+              <div className="mt-3.5 flex items-center justify-between gap-3 px-0.5">
+                <div className="min-w-0">
+                  <h3 className="truncate text-base font-medium tracking-[-0.015em] text-[#FAF8FB] sm:text-lg">
+                    {project.title}
+                  </h3>
+                  <p className="mt-0.5 truncate text-xs text-[#F1E8F4]/55">
+                    {project.previewEyebrow}
+                  </p>
+                </div>
+
+                <span className="inline-flex shrink-0 items-center gap-1 text-xs font-medium text-[#B98AC4] transition-colors duration-200 group-hover:text-[#F1E8F4] sm:text-sm">
+                  Ver Proyecto
+                  <ArrowUpRight className="work-arrow h-4 w-4 transition-transform duration-200 ease-[cubic-bezier(0.23,1,0.32,1)]" />
+                </span>
+              </div>
+            </a>
+          </Reveal>
+        );
+      })}
+    </div>
+  );
+}
+
+export function Projects({ projects }: { projects?: ProjectItem[] }) {
+  const { portfolio } = portfolioData;
+  const items = projects && projects.length > 0 ? projects : portfolio.projects;
+  const demoItems = items.filter((p) => p.category === "demo");
+  const ownItems = items.filter((p) => p.category !== "demo");
+
+  return (
+    <>
+      {demoItems.length > 0 && (
+        <section
+          id="sitios-demo"
+          className="brand-section-glow relative scroll-mt-[76px] border-t border-[#B98AC4]/[0.12] py-16 lg:py-20"
+        >
+          <div className="mx-auto max-w-[1120px] px-6 lg:px-10">
+            <Reveal className="mb-9 flex flex-col justify-between gap-5 md:flex-row md:items-end lg:mb-10">
+              <div>
+                <BracketEyebrow label="SITIOS WEB DEMO" />
+                <h2 className="mt-3 text-[32px] leading-[1.1] font-medium tracking-[-0.025em] sm:text-[38px] lg:text-[42px]">
+                  <span className="text-[#FAF8FB]">Sitios Web </span>
+                  <span className="font-serif font-normal italic tracking-[-0.01em] text-[#B98AC4]">
+                    Demo
+                  </span>
+                </h2>
+              </div>
+
+              <p className="max-w-[340px] text-[14.5px] leading-[1.6] text-[#F1E8F4]/65">
+                Sitios demostrativos y propuestas visuales listas para explorar
+                en vivo.
+              </p>
+            </Reveal>
+
+            <ProjectCardGrid items={demoItems} />
+          </div>
+        </section>
+      )}
+
+      <section
+        id="proyectos"
+        className="brand-section-glow relative scroll-mt-[76px] border-t border-[#B98AC4]/[0.12] py-16 lg:py-20"
+      >
+        <div className="mx-auto max-w-[1120px] px-6 lg:px-10">
+          {/* Refined Split Header */}
+          <Reveal className="mb-9 flex flex-col justify-between gap-5 md:flex-row md:items-end lg:mb-10">
+            <div>
+              <BracketEyebrow label="PROYECTOS O APPS PROPIAS" />
+              <h2 className="mt-3 text-[32px] leading-[1.1] font-medium tracking-[-0.025em] sm:text-[38px] lg:text-[42px]">
+                <span className="text-[#FAF8FB]">Proyectos o Apps </span>
+                <span className="font-serif font-normal italic tracking-[-0.01em] text-[#B98AC4]">
+                  Propias
+                </span>
+              </h2>
+            </div>
+
+            <p className="max-w-[340px] text-[14.5px] leading-[1.6] text-[#F1E8F4]/65">
+              {portfolio.subcopy}
+            </p>
+          </Reveal>
+
+          <ProjectCardGrid items={ownItems} />
         </div>
-      </div>
-    </section>
+      </section>
+    </>
   );
 }
