@@ -142,14 +142,14 @@ function ProjectHoverCollage({
       }}
       className="work-collage pointer-events-none absolute inset-0 flex items-center justify-center overflow-hidden p-4 opacity-0 transition-opacity duration-250 ease-[cubic-bezier(0.23,1,0.32,1)]"
     >
-      <div className="flex h-full w-full flex-col justify-between rounded-2xl border border-[#B98AC4]/25 bg-[#17111F]/92 p-4 shadow-2xl">
+      <div className="flex h-full w-full flex-col justify-between rounded-2xl border border-[#B98AC4]/25 bg-[#17111F]/92 p-3.5 shadow-2xl sm:p-4">
         {/* Top Header */}
-        <div className="flex items-start justify-between gap-2 border-b border-[#B98AC4]/15 pb-3">
+        <div className="flex items-start justify-between gap-2 border-b border-[#B98AC4]/15 pb-2.5">
           <div className="min-w-0">
-            <p className="truncate text-[10px] font-semibold uppercase tracking-widest text-[#B98AC4]">
+            <p className="text-[10px] font-semibold uppercase tracking-widest text-[#B98AC4]">
               {project.previewEyebrow}
             </p>
-            <h4 className="mt-0.5 truncate text-base font-semibold text-[#FAF8FB]">
+            <h4 className="mt-0.5 text-[15px] leading-tight font-semibold text-[#FAF8FB]">
               {project.title}
             </h4>
           </div>
@@ -159,11 +159,11 @@ function ProjectHoverCollage({
         </div>
 
         {/* Description & Highlights */}
-        <div className="my-auto space-y-2.5 py-2">
+        <div className="my-auto space-y-2 py-1.5">
           <p className="text-xs font-medium leading-snug text-[#FAF8FB]">
             {project.previewTitle}
           </p>
-          <p className="line-clamp-3 text-[11px] leading-relaxed text-[#F1E8F4]/70">
+          <p className="text-[11px] leading-[1.45] text-[#F1E8F4]/75">
             {project.description}
           </p>
 
@@ -174,7 +174,7 @@ function ProjectHoverCollage({
                 className="flex items-center gap-2 rounded-lg border border-[#B98AC4]/15 bg-[#211A28]/90 px-2.5 py-1.5 text-[11px] font-medium text-[#F1E8F4]"
               >
                 <CheckCircle2 className="h-3.5 w-3.5 shrink-0 text-[#B98AC4]" />
-                <span className="truncate">{highlight}</span>
+                <span>{highlight}</span>
               </div>
             ))}
           </div>
