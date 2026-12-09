@@ -17,19 +17,6 @@ const defaultCoverImages: Record<string, string> = {
   "vercel:prj_lGKW7U1H40JkhpnReqWoqSEaK7Cv": "/projects/prototipo-hoteles-admin.jpg",
 };
 
-const defaultHoverImages: Record<string, string> = {
-  "vercel:prj_zsKUB3zE7YMsMvyEtTJNqluyArv5":
-    "/projects/elite-medical-care-hover.jpg",
-  "vercel:prj_aykbhSoksKPRwGd3V4pLJsJla268":
-    "/projects/elite-danza-academy-hover.jpg",
-  "vercel:prj_zHvKu1VVnvixd2zflUXAZH4KGMKC":
-    "/projects/hotel-nativa-hover.jpg",
-  "vercel:prj_Sjb6jureniHzLca8veIcrfzQO7SJ":
-    "/projects/elite-medical-care-admin-hover.jpg",
-  "vercel:prj_lGKW7U1H40JkhpnReqWoqSEaK7Cv":
-    "/projects/prototipo-hoteles-admin-hover.jpg",
-};
-
 /** Upright descriptive feature-overview card revealed on hover */
 function ProjectHoverCollage({
   project,
@@ -136,7 +123,6 @@ function ProjectCardGrid({ items }: { items: ProjectItem[] }) {
         const coverSrc = safeCoverImage(
           project.coverImage || defaultCoverImages[project.id] || ""
         );
-        const hoverSrc = safeCoverImage(defaultHoverImages[project.id] || "");
 
         return (
           <Reveal key={project.id} delay={idx * 55}>
@@ -188,22 +174,10 @@ function ProjectCardGrid({ items }: { items: ProjectItem[] }) {
                   </div>
                 )}
 
-                {hoverSrc ? (
-                  <div className="work-collage pointer-events-none absolute inset-0 overflow-hidden bg-[#1D1423] opacity-0 transition-opacity duration-250 ease-[cubic-bezier(0.23,1,0.32,1)]">
-                    <Image
-                      src={hoverSrc}
-                      alt={`Descripción de ${project.title}`}
-                      fill
-                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                      className="object-contain object-center"
-                    />
-                  </div>
-                ) : (
-                  <ProjectHoverCollage
-                    project={project}
-                    collageBg={collageBg}
-                  />
-                )}
+                <ProjectHoverCollage
+                  project={project}
+                  collageBg={collageBg}
+                />
               </div>
 
               {/* Minimal Footer Row */}
