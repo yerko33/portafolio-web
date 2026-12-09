@@ -15,6 +15,7 @@ async function getPublishedProjects(): Promise<ProjectItem[]> {
   try {
     const res = await fetch(`${ADMIN_API_URL}/api/public/projects`, {
       cache: "no-store",
+      signal: AbortSignal.timeout(3000),
     });
     if (!res.ok) return portfolioData.portfolio.projects;
     const data = await res.json();

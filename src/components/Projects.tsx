@@ -78,25 +78,56 @@ function ProjectHoverCollage({
   );
 }
 
+function safeExternalUrl(url: string): string {
+  try {
+    const parsed = new URL(url);
+    if (parsed.protocol === "https:" || parsed.protocol === "http:") {
+      return parsed.toString();
+    }
+  } catch {
+    // Invalid URL
+  }
+  return "#";
+}
+
+function safeCoverImage(src: string): string {
+  const trimmed = src.trim();
+  if (!trimmed) return "";
+  if (trimmed.startsWith("/") && !trimmed.startsWith("//")) {
+    return trimmed;
+  }
+  try {
+    const parsed = new URL(trimmed);
+    if (parsed.protocol === "https:" || parsed.protocol === "http:") {
+      return parsed.toString();
+    }
+  } catch {
+    // Invalid URL
+  }
+  return "";
+}
+
 function ProjectCardGrid({ items }: { items: ProjectItem[] }) {
   return (
     <div className="grid grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-3">
       {items.map((project: ProjectItem, idx: number) => {
         const collageBg = collageBackgrounds[project.id] ?? "#381343";
+        const href = safeExternalUrl(project.demoUrl);
+        const coverSrc = safeCoverImage(project.coverImage);
 
         return (
           <Reveal key={project.id} delay={idx * 55}>
             <a
-              href={project.demoUrl}
+              href={href}
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               className="work-card group mx-auto block w-full max-w-[360px] transition-transform duration-150 active:scale-[0.99] lg:max-w-none"
             >
               {/* Exact 3:4 Cover Container matching generated artwork ratio */}
               <div className="relative aspect-[3/4] w-full overflow-hidden rounded-[18px] border border-[#B98AC4]/25 bg-[#1D1423]">
-                {project.coverImage ? (
+                {coverSrc ? (
                   <Image
-                    src={project.coverImage}
+                    src={coverSrc}
                     alt={`Portada del proyecto ${project.title}`}
                     fill
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
