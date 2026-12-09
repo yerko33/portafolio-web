@@ -195,67 +195,90 @@ function ProjectCardGrid({ items }: { items: ProjectItem[] }) {
   );
 }
 
+function ProjectSection({
+  id,
+  eyebrow,
+  headingRegular,
+  headingItalic,
+  subcopy,
+  items,
+}: {
+  id: string;
+  eyebrow: string;
+  headingRegular: string;
+  headingItalic: string;
+  subcopy: string;
+  items: ProjectItem[];
+}) {
+  return (
+    <section
+      id={id}
+      className="brand-section-glow relative scroll-mt-[76px] border-t border-[#B98AC4]/[0.12] py-16 lg:py-20"
+    >
+      <div className="mx-auto max-w-[1120px] px-6 lg:px-10">
+        <Reveal className="mb-9 flex flex-col justify-between gap-5 md:flex-row md:items-end lg:mb-10">
+          <div>
+            <BracketEyebrow label={eyebrow} />
+            <h2 className="mt-3 text-[32px] leading-[1.1] font-medium tracking-[-0.025em] sm:text-[38px] lg:text-[42px]">
+              <span className="text-[#FAF8FB]">{headingRegular} </span>
+              <span className="font-serif font-normal italic tracking-[-0.01em] text-[#B98AC4]">
+                {headingItalic}
+              </span>
+            </h2>
+          </div>
+
+          <p className="max-w-[340px] text-[14.5px] leading-[1.6] text-[#F1E8F4]/65">
+            {subcopy}
+          </p>
+        </Reveal>
+
+        <ProjectCardGrid items={items} />
+      </div>
+    </section>
+  );
+}
+
 export function Projects({ projects }: { projects?: ProjectItem[] }) {
   const { portfolio } = portfolioData;
   const items = projects && projects.length > 0 ? projects : portfolio.projects;
   const demoItems = items.filter((p) => p.category === "demo");
-  const ownItems = items.filter((p) => p.category !== "demo");
+  const adminDemoItems = items.filter((p) => p.category === "admin-demo");
+  const ownItems = items.filter(
+    (p) => p.category !== "demo" && p.category !== "admin-demo"
+  );
 
   return (
     <>
       {demoItems.length > 0 && (
-        <section
+        <ProjectSection
           id="sitios-demo"
-          className="brand-section-glow relative scroll-mt-[76px] border-t border-[#B98AC4]/[0.12] py-16 lg:py-20"
-        >
-          <div className="mx-auto max-w-[1120px] px-6 lg:px-10">
-            <Reveal className="mb-9 flex flex-col justify-between gap-5 md:flex-row md:items-end lg:mb-10">
-              <div>
-                <BracketEyebrow label="SITIOS WEB DEMO" />
-                <h2 className="mt-3 text-[32px] leading-[1.1] font-medium tracking-[-0.025em] sm:text-[38px] lg:text-[42px]">
-                  <span className="text-[#FAF8FB]">Sitios Web </span>
-                  <span className="font-serif font-normal italic tracking-[-0.01em] text-[#B98AC4]">
-                    Demo
-                  </span>
-                </h2>
-              </div>
-
-              <p className="max-w-[340px] text-[14.5px] leading-[1.6] text-[#F1E8F4]/65">
-                Sitios demostrativos y propuestas visuales listas para explorar
-                en vivo.
-              </p>
-            </Reveal>
-
-            <ProjectCardGrid items={demoItems} />
-          </div>
-        </section>
+          eyebrow="SITIOS WEB DEMO"
+          headingRegular="Sitios Web"
+          headingItalic="Demo"
+          subcopy="Sitios demostrativos y propuestas visuales listas para explorar en vivo."
+          items={demoItems}
+        />
       )}
 
-      <section
+      {adminDemoItems.length > 0 && (
+        <ProjectSection
+          id="paneles-demo"
+          eyebrow="PANELES ADMINISTRATIVOS DEMO"
+          headingRegular="Paneles Administrativos"
+          headingItalic="Demo"
+          subcopy="Paneles de gestión y sistemas administrativos demostrativos en producción."
+          items={adminDemoItems}
+        />
+      )}
+
+      <ProjectSection
         id="proyectos"
-        className="brand-section-glow relative scroll-mt-[76px] border-t border-[#B98AC4]/[0.12] py-16 lg:py-20"
-      >
-        <div className="mx-auto max-w-[1120px] px-6 lg:px-10">
-          {/* Refined Split Header */}
-          <Reveal className="mb-9 flex flex-col justify-between gap-5 md:flex-row md:items-end lg:mb-10">
-            <div>
-              <BracketEyebrow label="PROYECTOS O APPS PROPIAS" />
-              <h2 className="mt-3 text-[32px] leading-[1.1] font-medium tracking-[-0.025em] sm:text-[38px] lg:text-[42px]">
-                <span className="text-[#FAF8FB]">Proyectos o Apps </span>
-                <span className="font-serif font-normal italic tracking-[-0.01em] text-[#B98AC4]">
-                  Propias
-                </span>
-              </h2>
-            </div>
-
-            <p className="max-w-[340px] text-[14.5px] leading-[1.6] text-[#F1E8F4]/65">
-              {portfolio.subcopy}
-            </p>
-          </Reveal>
-
-          <ProjectCardGrid items={ownItems} />
-        </div>
-      </section>
+        eyebrow="PROYECTOS O APPS PROPIAS"
+        headingRegular="Proyectos o Apps"
+        headingItalic="Propias"
+        subcopy={portfolio.subcopy}
+        items={ownItems}
+      />
     </>
   );
 }

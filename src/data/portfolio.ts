@@ -33,7 +33,7 @@ export interface ProjectItem {
   previewEyebrow: string;
   previewTitle: string;
   previewHighlights: string[];
-  category?: "demo" | "own";
+  category?: "demo" | "admin-demo" | "own";
 }
 
 export interface WhyTab {
