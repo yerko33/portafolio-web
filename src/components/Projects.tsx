@@ -11,7 +11,7 @@ const collageBackgrounds: Record<string, string> = {
 
 const defaultCoverImages: Record<string, string> = {
   "vercel:prj_zsKUB3zE7YMsMvyEtTJNqluyArv5": "/projects/elite-medical-care.jpg",
-  "vercel:prj_aykbhSoksKPRwGd3V4pLJsJla268": "/projects/flavor-academia.jpg",
+  "vercel:prj_aykbhSoksKPRwGd3V4pLJsJla268": "/projects/elite-danza-academy.jpg",
   "vercel:prj_zHvKu1VVnvixd2zflUXAZH4KGMKC": "/projects/hotel-nativa.jpg",
   "vercel:prj_Sjb6jureniHzLca8veIcrfzQO7SJ": "/projects/elite-medical-care-admin.jpg",
   "vercel:prj_lGKW7U1H40JkhpnReqWoqSEaK7Cv": "/projects/prototipo-hoteles-admin.jpg",
