@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, CheckCircle2, Globe } from "lucide-react";
 import { portfolioData, type ProjectItem } from "@/data/portfolio";
 import { BracketEyebrow, Reveal } from "@/components/SemssyPrimitives";
 
@@ -30,7 +30,7 @@ const defaultHoverImages: Record<string, string> = {
     "/projects/prototipo-hoteles-admin-hover.jpg",
 };
 
-/** Full-bleed tilted multi-screen layout collage revealed on hover (Webify signature, 250ms ease-out) */
+/** Upright descriptive feature-overview card revealed on hover */
 function ProjectHoverCollage({
   project,
   collageBg,
@@ -40,59 +40,58 @@ function ProjectHoverCollage({
 }) {
   return (
     <div
-      style={{ backgroundColor: collageBg }}
-      className="work-collage pointer-events-none absolute inset-0 overflow-hidden opacity-0 transition-opacity duration-250 ease-[cubic-bezier(0.23,1,0.32,1)]"
+      style={{
+        background: `radial-gradient(75% 60% at 50% 35%, ${collageBg} 0%, #140E18 100%)`,
+      }}
+      className="work-collage pointer-events-none absolute inset-0 flex items-center justify-center overflow-hidden p-4 opacity-0 transition-opacity duration-250 ease-[cubic-bezier(0.23,1,0.32,1)]"
     >
-      <div className="grid h-[126%] w-[126%] -translate-x-[10%] -translate-y-[8%] -rotate-12 grid-cols-2 gap-3 p-3">
-        <div className="flex flex-col justify-between rounded-xl bg-[#140E18] p-4 text-[#FAF8FB] shadow-xl">
-          <span className="text-[9px] font-semibold uppercase tracking-widest text-[#B98AC4]">
-            {project.badges[0]}
-          </span>
-          <div>
-            <p className="font-serif text-lg italic leading-tight">
-              {project.title}
-            </p>
-            <p className="mt-1 text-[10px] leading-snug text-[#F1E8F4]/70">
+      <div className="flex h-full w-full flex-col justify-between rounded-2xl border border-[#B98AC4]/25 bg-[#17111F]/92 p-4 shadow-2xl">
+        {/* Top Header */}
+        <div className="flex items-start justify-between gap-2 border-b border-[#B98AC4]/15 pb-3">
+          <div className="min-w-0">
+            <p className="truncate text-[10px] font-semibold uppercase tracking-widest text-[#B98AC4]">
               {project.previewEyebrow}
             </p>
+            <h4 className="mt-0.5 truncate text-base font-semibold text-[#FAF8FB]">
+              {project.title}
+            </h4>
           </div>
+          <span className="shrink-0 rounded-full border border-[#B98AC4]/30 bg-[#601E6E]/40 px-2 py-0.5 text-[9px] font-semibold uppercase tracking-wider text-[#F1E8F4]">
+            {project.badges[0]}
+          </span>
         </div>
 
-        <div className="flex flex-col justify-between rounded-xl bg-[#211A24] p-4 text-[#FAF8FB] shadow-xl">
-          <span className="text-[9px] font-semibold uppercase tracking-widest text-[#B98AC4]">
-            En Producción
-          </span>
-          <div className="space-y-1">
-            {project.previewHighlights.map((h) => (
+        {/* Description & Highlights */}
+        <div className="my-auto space-y-2.5 py-2">
+          <p className="text-xs font-medium leading-snug text-[#FAF8FB]">
+            {project.previewTitle}
+          </p>
+          <p className="line-clamp-3 text-[11px] leading-relaxed text-[#F1E8F4]/70">
+            {project.description}
+          </p>
+
+          <div className="space-y-1.5 pt-1">
+            {project.previewHighlights.slice(0, 3).map((highlight) => (
               <div
-                key={h}
-                className="rounded-md border border-[#B98AC4]/20 bg-[#381343]/40 px-2 py-1 text-[10px] font-medium text-[#F1E8F4]"
+                key={highlight}
+                className="flex items-center gap-2 rounded-lg border border-[#B98AC4]/15 bg-[#211A28]/90 px-2.5 py-1.5 text-[11px] font-medium text-[#F1E8F4]"
               >
-                {h}
+                <CheckCircle2 className="h-3.5 w-3.5 shrink-0 text-[#B98AC4]" />
+                <span className="truncate">{highlight}</span>
               </div>
             ))}
           </div>
         </div>
 
-        <div className="flex flex-col justify-between rounded-xl bg-[#FAF8FB] p-4 text-[#211A24] shadow-xl">
-          <span className="truncate text-[9px] font-bold uppercase tracking-widest text-[#746B78]">
-            {project.domain}
+        {/* Bottom Footer */}
+        <div className="flex items-center justify-between gap-2 border-t border-[#B98AC4]/15 pt-2.5">
+          <span className="inline-flex min-w-0 items-center gap-1 truncate text-[10px] text-[#F1E8F4]/55">
+            <Globe className="h-3 w-3 shrink-0 text-[#B98AC4]/70" />
+            <span className="truncate">{project.domain}</span>
           </span>
-          <p className="text-xs font-bold leading-snug text-[#211A24]">
-            {project.previewTitle}
-          </p>
-          <span className="inline-flex w-fit items-center gap-1 rounded-full bg-[#601E6E] px-2.5 py-1 text-[9px] font-semibold text-[#FAF8FB]">
+          <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-[#601E6E] px-2.5 py-1 text-[10px] font-semibold text-[#FAF8FB]">
             Abrir sitio <ArrowUpRight className="h-3 w-3" />
           </span>
-        </div>
-
-        <div className="flex flex-col justify-between rounded-xl bg-[#1C1223] p-4 text-[#FAF8FB] shadow-xl">
-          <span className="text-[9px] font-semibold uppercase tracking-widest text-[#B98AC4]">
-            {project.badges[1]}
-          </span>
-          <p className="line-clamp-4 text-[10px] leading-relaxed text-[#F1E8F4]/75">
-            {project.description}
-          </p>
         </div>
       </div>
     </div>
