@@ -17,6 +17,116 @@ const defaultCoverImages: Record<string, string> = {
   "vercel:prj_lGKW7U1H40JkhpnReqWoqSEaK7Cv": "/projects/prototipo-hoteles-admin.jpg",
 };
 
+const defaultProjectDetails: Record<
+  string,
+  Pick<
+    ProjectItem,
+    | "badges"
+    | "previewEyebrow"
+    | "previewTitle"
+    | "description"
+    | "previewHighlights"
+  >
+> = {
+  "vercel:prj_zsKUB3zE7YMsMvyEtTJNqluyArv5": {
+    badges: ["SITIO WEB DEMO", "SALUD & CLÍNICA"],
+    previewEyebrow: "Clínica · Reserva Online",
+    previewTitle: "Atención médica integral y agendamiento de citas en línea",
+    description:
+      "Sitio web clínico diseñado para centros médicos, con reserva de citas en 2 minutos, catálogo de más de 8 especialidades, perfil del equipo médico y valoraciones de pacientes.",
+    previewHighlights: [
+      "Reserva Online 2 min",
+      "8+ Especialidades",
+      "Equipo & Reseñas 4.9★",
+    ],
+  },
+  "vercel:prj_aykbhSoksKPRwGd3V4pLJsJla268": {
+    badges: ["SITIO WEB DEMO", "ACADEMIA DE BAILE"],
+    previewEyebrow: "Salsa · Bachata · Castro",
+    previewTitle:
+      "Clases de baile, grilla semanal y reserva de clase de prueba",
+    description:
+      "Sitio web para academia y compañía de baile en Castro, Chiloé, con grilla interactiva de horarios por nivel y estilo, reserva de clase de prueba sin pareja y agenda de eventos.",
+    previewHighlights: [
+      "Grilla Horaria en Vivo",
+      "Clase de Prueba",
+      "Eventos & Sociales",
+    ],
+  },
+  "vercel:prj_zHvKu1VVnvixd2zflUXAZH4KGMKC": {
+    badges: ["SITIO WEB DEMO", "ECOTURISMO BOUTIQUE"],
+    previewEyebrow: "Hotel Boutique · Cabañas",
+    previewTitle: "Reservas directas en el bosque con asesoría inteligente",
+    description:
+      "Sitio web para hotel boutique y cabañas de ecoturismo, con barra de reserva directa por fechas y huéspedes, 4 categorías de alojamiento, spa, restaurante y Concierge IA.",
+    previewHighlights: [
+      "Motor de Reservas",
+      "4 Categorías de Cabañas",
+      "Concierge IA",
+    ],
+  },
+  "vercel:prj_Sjb6jureniHzLca8veIcrfzQO7SJ": {
+    badges: ["PANEL ADMIN DEMO", "GESTIÓN CLÍNICA"],
+    previewEyebrow: "Intranet · Control por Rol",
+    previewTitle: "Administración de citas, especialistas y servicios médicos",
+    description:
+      "Panel administrativo privado para clínicas con acceso protegido por rol (Administrador, Recepcionista y Profesional) para gestionar agenda médica, especialistas y configuración.",
+    previewHighlights: [
+      "Acceso por Roles",
+      "Agenda de Citas",
+      "Gestión de Especialistas",
+    ],
+  },
+  "vercel:prj_lGKW7U1H40JkhpnReqWoqSEaK7Cv": {
+    badges: ["PANEL ADMIN DEMO", "GESTIÓN HOTELERA"],
+    previewEyebrow: "Back-Office · Recepción",
+    previewTitle: "Control de reservas, ocupación y disponibilidad de suites",
+    description:
+      "Panel administrativo hotelero para perfiles Administrador y Recepcionista, enfocado en el seguimiento de ocupación, check-ins diarios, reservas activas y estado de suites.",
+    previewHighlights: [
+      "Perfiles Admin / Recepción",
+      "Control de Ocupación",
+      "Reservas en Tiempo Real",
+    ],
+  },
+};
+
+function enrichProject(project: ProjectItem): ProjectItem {
+  const fallback = defaultProjectDetails[project.id];
+  if (!fallback) return project;
+
+  const isDefaultDesc =
+    !project.description ||
+    project.description.includes("desplegado en Vercel") ||
+    project.description.includes("desplegado en Cloudflare");
+
+  const isDefaultHighlights =
+    !project.previewHighlights?.length ||
+    project.previewHighlights.includes("Vercel Production");
+
+  const isDefaultEyebrow =
+    !project.previewEyebrow ||
+    project.previewEyebrow.startsWith("Vercel ·") ||
+    project.previewEyebrow.startsWith("Cloudflare Pages ·");
+
+  const isDefaultBadges =
+    project.badges?.[0] === "VERCEL" ||
+    project.badges?.[0] === "CLOUDFLARE PAGES";
+
+  return {
+    ...project,
+    badges: isDefaultBadges ? fallback.badges : project.badges,
+    previewEyebrow: isDefaultEyebrow
+      ? fallback.previewEyebrow
+      : project.previewEyebrow,
+    previewTitle: isDefaultDesc ? fallback.previewTitle : project.previewTitle,
+    description: isDefaultDesc ? fallback.description : project.description,
+    previewHighlights: isDefaultHighlights
+      ? fallback.previewHighlights
+      : project.previewHighlights,
+  };
+}
+
 /** Upright descriptive feature-overview card revealed on hover */
 function ProjectHoverCollage({
   project,
@@ -117,7 +227,8 @@ function safeCoverImage(src: string): string {
 function ProjectCardGrid({ items }: { items: ProjectItem[] }) {
   return (
     <div className="grid grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-3">
-      {items.map((project: ProjectItem, idx: number) => {
+      {items.map((rawProject: ProjectItem, idx: number) => {
+        const project = enrichProject(rawProject);
         const collageBg = collageBackgrounds[project.id] ?? "#381343";
         const href = safeExternalUrl(project.demoUrl);
         const coverSrc = safeCoverImage(
