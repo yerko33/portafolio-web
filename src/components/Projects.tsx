@@ -15,6 +15,7 @@ const defaultCoverImages: Record<string, string> = {
   "vercel:prj_zHvKu1VVnvixd2zflUXAZH4KGMKC": "/projects/hotel-nativa.jpg",
   "vercel:prj_Sjb6jureniHzLca8veIcrfzQO7SJ": "/projects/elite-medical-care-admin.jpg",
   "vercel:prj_lGKW7U1H40JkhpnReqWoqSEaK7Cv": "/projects/prototipo-hoteles-admin.jpg",
+  "vercel:prj_APijv59sF8Gyn65Ku4RjgCWZBwYW": "/projects/restaurante-luxe.jpg",
 };
 
 const defaultProjectDetails: Record<
@@ -89,6 +90,18 @@ const defaultProjectDetails: Record<
       "Reservas en Tiempo Real",
     ],
   },
+  "vercel:prj_APijv59sF8Gyn65Ku4RjgCWZBwYW": {
+    badges: ["SITIO WEB DEMO", "ALTA COCINA"],
+    previewEyebrow: "Gastronomía · Reservas Online",
+    previewTitle: "Carta de autor, reservas de mesa y experiencia gastronómica",
+    description:
+      "Sitio web interactivo de alta cocina para Restaurante Luxe, con carta gastronómica de autor por categorías, sistema de reservas de mesa en salón o cava privada, ubicaciones y testimonios.",
+    previewHighlights: [
+      "Carta de Autor",
+      "Reservas de Mesa",
+      "Cava Privada & Horarios",
+    ],
+  },
 };
 
 function enrichProject(project: ProjectItem): ProjectItem {
@@ -98,23 +111,34 @@ function enrichProject(project: ProjectItem): ProjectItem {
   const isDefaultDesc =
     !project.description ||
     project.description.includes("desplegado en Vercel") ||
-    project.description.includes("desplegado en Cloudflare");
+    project.description.includes("desplegado en Cloudflare") ||
+    project.description.includes("diseñada para ofrecer una experiencia clara");
 
   const isDefaultHighlights =
     !project.previewHighlights?.length ||
-    project.previewHighlights.includes("Vercel Production");
+    project.previewHighlights.includes("Vercel Production") ||
+    project.previewHighlights.includes("Experiencia Responsiva");
 
   const isDefaultEyebrow =
     !project.previewEyebrow ||
     project.previewEyebrow.startsWith("Vercel ·") ||
-    project.previewEyebrow.startsWith("Cloudflare Pages ·");
+    project.previewEyebrow.startsWith("Cloudflare Pages ·") ||
+    project.previewEyebrow === "Plataforma Web · Producción";
 
   const isDefaultBadges =
     project.badges?.[0] === "VERCEL" ||
-    project.badges?.[0] === "CLOUDFLARE PAGES";
+    project.badges?.[0] === "CLOUDFLARE PAGES" ||
+    project.badges?.[0] === "PROYECTO WEB";
+
+  const normalizedTitle =
+    project.id === "vercel:prj_APijv59sF8Gyn65Ku4RjgCWZBwYW" &&
+    project.title === "Website Restaurante"
+      ? "Restaurante Luxe"
+      : project.title;
 
   return {
     ...project,
+    title: normalizedTitle,
     badges: isDefaultBadges ? fallback.badges : project.badges,
     previewEyebrow: isDefaultEyebrow
       ? fallback.previewEyebrow
