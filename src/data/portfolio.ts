@@ -67,7 +67,9 @@ export const portfolioData = {
     email: "hola@yerko.dev",
     socials: {
       github: "https://github.com/yerko33",
-      linkedin: "https://linkedin.com",
+      linkedin: "https://www.linkedin.com/in/yerko-guerra-soporte-ti/",
+      whatsapp: "https://wa.me/56997435523",
+      instagram: "",
     },
   },
 

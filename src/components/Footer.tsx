@@ -6,9 +6,9 @@ import {
   Check,
   Copy,
   Github,
-  Globe,
+  Instagram,
   Linkedin,
-  Mail,
+  MessageCircle,
 } from "lucide-react";
 import { portfolioData } from "@/data/portfolio";
 import { CrosshairBox, StarburstLogo } from "@/components/SemssyPrimitives";
@@ -101,19 +101,26 @@ export function Footer() {
               </a>
 
               <a
-                href={`mailto:${personal.email}`}
+                href={personal.socials.whatsapp}
+                target="_blank"
+                rel="noreferrer"
                 className="group flex items-center justify-between border-b border-[#B98AC4]/20 pb-3 text-[#F1E8F4]/80 transition-colors duration-200 hover:border-[#B98AC4]/60 hover:text-[#FAF8FB]"
               >
-                <span className="font-serif text-2xl italic">Correo</span>
-                <Mail className="h-4 w-4 text-[#B98AC4] transition-transform duration-200 group-hover:translate-x-0.5" />
+                <span className="font-serif text-2xl italic">
+                  Mensaje a WhatsApp
+                </span>
+                <MessageCircle className="h-4 w-4 text-[#B98AC4] transition-transform duration-200 group-hover:translate-x-0.5" />
               </a>
 
               <a
-                href="#proyectos"
+                href={personal.socials.instagram || "#contacto"}
+                {...(personal.socials.instagram
+                  ? { target: "_blank", rel: "noreferrer" }
+                  : {})}
                 className="group flex items-center justify-between border-b border-[#B98AC4]/20 pb-3 text-[#F1E8F4]/80 transition-colors duration-200 hover:border-[#B98AC4]/60 hover:text-[#FAF8FB]"
               >
-                <span className="font-serif text-2xl italic">Portafolio</span>
-                <Globe className="h-4 w-4 text-[#B98AC4] transition-transform duration-200 group-hover:translate-x-0.5" />
+                <span className="font-serif text-2xl italic">Instagram</span>
+                <Instagram className="h-4 w-4 text-[#B98AC4] transition-transform duration-200 group-hover:translate-x-0.5" />
               </a>
             </div>
           </div>
