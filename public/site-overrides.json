@@ -1,0 +1,1884 @@
+{
+  "version": 1,
+  "siteName": "Yerko — Analista Programador · Soluciones Web a Medida",
+  "texts": {
+    "/::div:nth-of-type(2) > header > div > a > span": {
+      "label": "Texto #1",
+      "value": "Yerko",
+      "section": "1. Encabezado",
+      "multiline": false
+    },
+    "/::div:nth-of-type(2) > header > div > nav > div:nth-of-type(1) > a > span:nth-of-type(1)": {
+      "label": "Texto #2",
+      "value": "Proyectos",
+      "section": "1. Encabezado",
+      "multiline": false
+    },
+    "/::div:nth-of-type(2) > header > div > nav > div:nth-of-type(1) > a > span:nth-of-type(2)": {
+      "label": "Texto #3",
+      "value": "Proyectos",
+      "section": "1. Encabezado",
+      "multiline": false
+    },
+    "/::div:nth-of-type(2) > header > div > nav > div:nth-of-type(2) > a > span:nth-of-type(1)": {
+      "label": "Texto #4",
+      "value": "Servicios",
+      "section": "1. Encabezado",
+      "multiline": false
+    },
+    "/::div:nth-of-type(2) > header > div > nav > div:nth-of-type(2) > a > span:nth-of-type(2)": {
+      "label": "Texto #5",
+      "value": "Servicios",
+      "section": "1. Encabezado",
+      "multiline": false
+    },
+    "/::div:nth-of-type(2) > header > div > nav > div:nth-of-type(3) > a > span:nth-of-type(1)": {
+      "label": "Texto #6",
+      "value": "Sobre mí",
+      "section": "1. Encabezado",
+      "multiline": false
+    },
+    "/::div:nth-of-type(2) > header > div > nav > div:nth-of-type(3) > a > span:nth-of-type(2)": {
+      "label": "Texto #7",
+      "value": "Sobre mí",
+      "section": "1. Encabezado",
+      "multiline": false
+    },
+    "/::div:nth-of-type(2) > header > div > nav > div:nth-of-type(4) > a > span:nth-of-type(1)": {
+      "label": "Texto #8",
+      "value": "Proceso",
+      "section": "1. Encabezado",
+      "multiline": false
+    },
+    "/::div:nth-of-type(2) > header > div > nav > div:nth-of-type(4) > a > span:nth-of-type(2)": {
+      "label": "Texto #9",
+      "value": "Proceso",
+      "section": "1. Encabezado",
+      "multiline": false
+    },
+    "/::div:nth-of-type(2) > header > div > div > div > a > span:nth-of-type(1) > span:nth-of-type(1)": {
+      "label": "Texto #10",
+      "value": "Hablemos",
+      "section": "1. Encabezado",
+      "multiline": false
+    },
+    "/::div:nth-of-type(2) > header > div > div > div > a > span:nth-of-type(1) > span:nth-of-type(2)": {
+      "label": "Texto #11",
+      "value": "Hablemos",
+      "section": "1. Encabezado",
+      "multiline": false
+    },
+    "/::#inicio > div > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)": {
+      "label": "Párrafo #12",
+      "value": "[ ANALISTA PROGRAMADOR · CHILE ]",
+      "section": "2. Hero",
+      "multiline": true
+    },
+    "/::#inicio > div > div:nth-of-type(1) > div:nth-of-type(1) > h1 > span:nth-of-type(1)": {
+      "label": "Texto #13",
+      "value": "Soluciones Web",
+      "section": "2. Hero",
+      "multiline": false
+    },
+    "/::#inicio > div > div:nth-of-type(1) > div:nth-of-type(1) > h1 > span:nth-of-type(2)": {
+      "label": "Texto #14",
+      "value": "a Medida de tu Marca",
+      "section": "2. Hero",
+      "multiline": false
+    },
+    "/::#inicio > div > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(2)": {
+      "label": "Párrafo #15",
+      "value": "Soy Analista Programador. Diseño y desarrollo sitios web en WordPress y sistemas a medida que fortalecen tu presencia en internet con criterio técnico, claridad visual y resultados reales.",
+      "section": "2. Hero",
+      "multiline": true
+    },
+    "/::#inicio > div > div:nth-of-type(1) > div:nth-of-type(1) > div > a:nth-of-type(1) > span:nth-of-type(1) > span:nth-of-type(1)": {
+      "label": "Texto #16",
+      "value": "Ver Proyectos",
+      "section": "2. Hero",
+      "multiline": false
+    },
+    "/::#inicio > div > div:nth-of-type(1) > div:nth-of-type(1) > div > a:nth-of-type(1) > span:nth-of-type(1) > span:nth-of-type(2)": {
+      "label": "Texto #17",
+      "value": "Ver Proyectos",
+      "section": "2. Hero",
+      "multiline": false
+    },
+    "/::#inicio > div > div:nth-of-type(1) > div:nth-of-type(1) > div > a:nth-of-type(2) > span:nth-of-type(1) > span:nth-of-type(1)": {
+      "label": "Texto #18",
+      "value": "Hablemos",
+      "section": "2. Hero",
+      "multiline": false
+    },
+    "/::#inicio > div > div:nth-of-type(1) > div:nth-of-type(1) > div > a:nth-of-type(2) > span:nth-of-type(1) > span:nth-of-type(2)": {
+      "label": "Texto #19",
+      "value": "Hablemos",
+      "section": "2. Hero",
+      "multiline": false
+    },
+    "/::#inicio > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > button:nth-of-type(1)": {
+      "label": "Botón #20",
+      "value": "DISEÑO",
+      "section": "2. Hero",
+      "multiline": false
+    },
+    "/::#inicio > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > button:nth-of-type(2)": {
+      "label": "Botón #21",
+      "value": "ESTRATEGIA",
+      "section": "2. Hero",
+      "multiline": false
+    },
+    "/::#inicio > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > button:nth-of-type(3)": {
+      "label": "Botón #22",
+      "value": "RESULTADOS",
+      "section": "2. Hero",
+      "multiline": false
+    },
+    "/::#inicio > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)": {
+      "label": "Texto #23",
+      "value": "[ Cuidado de Marca ]",
+      "section": "2. Hero",
+      "multiline": false
+    },
+    "/::#inicio > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2)": {
+      "label": "Texto #24",
+      "value": "01 / 03",
+      "section": "2. Hero",
+      "multiline": false
+    },
+    "/::#inicio > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)": {
+      "label": "Párrafo #25",
+      "value": "Interfaces claras que",
+      "section": "2. Hero",
+      "multiline": true
+    },
+    "/::#inicio > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1) > span": {
+      "label": "Texto #26",
+      "value": "representan tu negocio",
+      "section": "2. Hero",
+      "multiline": false
+    },
+    "/::#inicio > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(2)": {
+      "label": "Párrafo #27",
+      "value": "Cada proyecto refleja la identidad visual de tu marca, cuidando tipografía, orden y experiencia en celulares.",
+      "section": "2. Hero",
+      "multiline": true
+    },
+    "/::#inicio > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(1)": {
+      "label": "Texto #28",
+      "value": "Diseño Responsivo · UX/UI",
+      "section": "2. Hero",
+      "multiline": false
+    },
+    "/::#inicio > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)": {
+      "label": "Texto #29",
+      "value": "[ Analista Programador ]",
+      "section": "2. Hero",
+      "multiline": false
+    },
+    "/::#inicio > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)": {
+      "label": "Texto #30",
+      "value": "02 / 03",
+      "section": "2. Hero",
+      "multiline": false
+    },
+    "/::#inicio > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > p:nth-of-type(1)": {
+      "label": "Párrafo #31",
+      "value": "La herramienta exacta",
+      "section": "2. Hero",
+      "multiline": true
+    },
+    "/::#inicio > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > p:nth-of-type(1) > span": {
+      "label": "Texto #32",
+      "value": "para cada objetivo",
+      "section": "2. Hero",
+      "multiline": false
+    },
+    "/::#inicio > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > p:nth-of-type(2)": {
+      "label": "Párrafo #33",
+      "value": "Desde sitios autogestionables en WordPress hasta sistemas web a medida, eligiendo siempre la arquitectura adecuada.",
+      "section": "2. Hero",
+      "multiline": true
+    },
+    "/::#inicio > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)": {
+      "label": "Texto #34",
+      "value": "WordPress · Sistemas Web",
+      "section": "2. Hero",
+      "multiline": false
+    },
+    "/::#inicio > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)": {
+      "label": "Texto #35",
+      "value": "[ Presencia en Internet ]",
+      "section": "2. Hero",
+      "multiline": false
+    },
+    "/::#inicio > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(2)": {
+      "label": "Texto #36",
+      "value": "03 / 03",
+      "section": "2. Hero",
+      "multiline": false
+    },
+    "/::#inicio > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > p:nth-of-type(1)": {
+      "label": "Párrafo #37",
+      "value": "De la idea inicial",
+      "section": "2. Hero",
+      "multiline": true
+    },
+    "/::#inicio > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > p:nth-of-type(1) > span": {
+      "label": "Texto #38",
+      "value": "a producción ágil",
+      "section": "2. Hero",
+      "multiline": false
+    },
+    "/::#inicio > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > p:nth-of-type(2)": {
+      "label": "Párrafo #39",
+      "value": "Combino fundamentos técnicos con flujos modernos de desarrollo para lanzar soluciones rápidas, estables y escalables.",
+      "section": "2. Hero",
+      "multiline": true
+    },
+    "/::#inicio > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(3) > span:nth-of-type(1)": {
+      "label": "Texto #40",
+      "value": "Velocidad · SEO · Nube",
+      "section": "2. Hero",
+      "multiline": false
+    },
+    "/::#inicio > div > div:nth-of-type(2) > div:nth-of-type(1) > p": {
+      "label": "Párrafo #41",
+      "value": "Enfoque",
+      "section": "2. Hero",
+      "multiline": true
+    },
+    "/::#inicio > div > div:nth-of-type(2) > div:nth-of-type(1) > p > span": {
+      "label": "Texto #42",
+      "value": "a Medida",
+      "section": "2. Hero",
+      "multiline": false
+    },
+    "/::#inicio > div > div:nth-of-type(2) > div:nth-of-type(1) > div > span": {
+      "label": "Texto #43",
+      "value": "Analista Programador · Chile",
+      "section": "2. Hero",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(1) > div > p": {
+      "label": "Párrafo #44",
+      "value": "[ SITIOS WEB DEMO ]",
+      "section": "3. Sitios Web Demo",
+      "multiline": true
+    },
+    "/::#sitios-demo > div > div:nth-of-type(1) > div > h2 > span:nth-of-type(1)": {
+      "label": "Texto #45",
+      "value": "Sitios Web",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(1) > div > h2 > span:nth-of-type(2)": {
+      "label": "Texto #46",
+      "value": "Demo",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(1) > p": {
+      "label": "Párrafo #47",
+      "value": "Sitios demostrativos y propuestas visuales listas para explorar en vivo.",
+      "section": "3. Sitios Web Demo",
+      "multiline": true
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > p": {
+      "label": "Párrafo #48",
+      "value": "Clínica · Reserva Online",
+      "section": "3. Sitios Web Demo",
+      "multiline": true
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > h4": {
+      "label": "Título (H4) #49",
+      "value": "Elite Medical Care",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(1) > div > div > div:nth-of-type(1) > span": {
+      "label": "Texto #50",
+      "value": "SITIO WEB DEMO",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > p:nth-of-type(1)": {
+      "label": "Párrafo #51",
+      "value": "Atención médica integral y agendamiento de citas en línea",
+      "section": "3. Sitios Web Demo",
+      "multiline": true
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > p:nth-of-type(2)": {
+      "label": "Párrafo #52",
+      "value": "Sitio web clínico diseñado para centros médicos, con reserva de citas en 2 minutos, catálogo de más de 8 especialidades, perfil del equipo médico y valoraciones de pacientes.",
+      "section": "3. Sitios Web Demo",
+      "multiline": true
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > span": {
+      "label": "Texto #53",
+      "value": "Reserva Online 2 min",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > span": {
+      "label": "Texto #54",
+      "value": "8+ Especialidades",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > span": {
+      "label": "Texto #55",
+      "value": "Equipo & Reseñas 4.9★",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(1) > div > div > div:nth-of-type(3) > span:nth-of-type(1) > span": {
+      "label": "Texto #56",
+      "value": "elite-medical-care.vercel.app",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(1) > div > div > div:nth-of-type(3) > span:nth-of-type(2)": {
+      "label": "Texto #57",
+      "value": "Abrir sitio",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(2) > div > h3": {
+      "label": "Título (H3) #58",
+      "value": "Elite Medical Care",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(2) > div > p": {
+      "label": "Párrafo #59",
+      "value": "Clínica · Reserva Online",
+      "section": "3. Sitios Web Demo",
+      "multiline": true
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(2) > span": {
+      "label": "Texto #60",
+      "value": "Ver Proyecto",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > p": {
+      "label": "Párrafo #61",
+      "value": "Salsa · Bachata · Castro",
+      "section": "3. Sitios Web Demo",
+      "multiline": true
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > h4": {
+      "label": "Título (H4) #62",
+      "value": "Elite Danza Academy",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(1) > div > div > div:nth-of-type(1) > span": {
+      "label": "Texto #63",
+      "value": "SITIO WEB DEMO",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > p:nth-of-type(1)": {
+      "label": "Párrafo #64",
+      "value": "Clases de baile, grilla semanal y reserva de clase de prueba",
+      "section": "3. Sitios Web Demo",
+      "multiline": true
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > p:nth-of-type(2)": {
+      "label": "Párrafo #65",
+      "value": "Sitio web para academia y compañía de baile en Castro, Chiloé, con grilla interactiva de horarios por nivel y estilo, reserva de clase de prueba sin pareja y agenda de eventos.",
+      "section": "3. Sitios Web Demo",
+      "multiline": true
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > span": {
+      "label": "Texto #66",
+      "value": "Grilla Horaria en Vivo",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > span": {
+      "label": "Texto #67",
+      "value": "Clase de Prueba",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > span": {
+      "label": "Texto #68",
+      "value": "Eventos & Sociales",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(1) > div > div > div:nth-of-type(3) > span:nth-of-type(1) > span": {
+      "label": "Texto #69",
+      "value": "elite-danza-academy.vercel.app",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(1) > div > div > div:nth-of-type(3) > span:nth-of-type(2)": {
+      "label": "Texto #70",
+      "value": "Abrir sitio",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(2) > div > h3": {
+      "label": "Título (H3) #71",
+      "value": "Elite Danza Academy",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(2) > div > p": {
+      "label": "Párrafo #72",
+      "value": "Salsa · Bachata · Castro",
+      "section": "3. Sitios Web Demo",
+      "multiline": true
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(2) > span": {
+      "label": "Texto #73",
+      "value": "Ver Proyecto",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(3) > a > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > p": {
+      "label": "Párrafo #74",
+      "value": "Hotel Boutique · Cabañas",
+      "section": "3. Sitios Web Demo",
+      "multiline": true
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(3) > a > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > h4": {
+      "label": "Título (H4) #75",
+      "value": "Hotel Nativa",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(3) > a > div:nth-of-type(1) > div > div > div:nth-of-type(1) > span": {
+      "label": "Texto #76",
+      "value": "SITIO WEB DEMO",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(3) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > p:nth-of-type(1)": {
+      "label": "Párrafo #77",
+      "value": "Reservas directas en el bosque con asesoría inteligente",
+      "section": "3. Sitios Web Demo",
+      "multiline": true
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(3) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > p:nth-of-type(2)": {
+      "label": "Párrafo #78",
+      "value": "Sitio web para hotel boutique y cabañas de ecoturismo, con barra de reserva directa por fechas y huéspedes, 4 categorías de alojamiento, spa, restaurante y Concierge IA.",
+      "section": "3. Sitios Web Demo",
+      "multiline": true
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(3) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > span": {
+      "label": "Texto #79",
+      "value": "Motor de Reservas",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(3) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > span": {
+      "label": "Texto #80",
+      "value": "4 Categorías de Cabañas",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(3) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > span": {
+      "label": "Texto #81",
+      "value": "Concierge IA",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(3) > a > div:nth-of-type(1) > div > div > div:nth-of-type(3) > span:nth-of-type(1) > span": {
+      "label": "Texto #82",
+      "value": "prototipo-hoteles.vercel.app",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(3) > a > div:nth-of-type(1) > div > div > div:nth-of-type(3) > span:nth-of-type(2)": {
+      "label": "Texto #83",
+      "value": "Abrir sitio",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(3) > a > div:nth-of-type(2) > div > h3": {
+      "label": "Título (H3) #84",
+      "value": "Hotel Nativa",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(3) > a > div:nth-of-type(2) > div > p": {
+      "label": "Párrafo #85",
+      "value": "Hotel Boutique · Cabañas",
+      "section": "3. Sitios Web Demo",
+      "multiline": true
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(3) > a > div:nth-of-type(2) > span": {
+      "label": "Texto #86",
+      "value": "Ver Proyecto",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(4) > a > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > p": {
+      "label": "Párrafo #87",
+      "value": "Gastronomía · Reservas Online",
+      "section": "3. Sitios Web Demo",
+      "multiline": true
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(4) > a > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > h4": {
+      "label": "Título (H4) #88",
+      "value": "Restaurante Luxe",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(4) > a > div:nth-of-type(1) > div > div > div:nth-of-type(1) > span": {
+      "label": "Texto #89",
+      "value": "SITIO WEB DEMO",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(4) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > p:nth-of-type(1)": {
+      "label": "Párrafo #90",
+      "value": "Carta de autor, reservas de mesa y experiencia gastronómica",
+      "section": "3. Sitios Web Demo",
+      "multiline": true
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(4) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > p:nth-of-type(2)": {
+      "label": "Párrafo #91",
+      "value": "Sitio web interactivo de alta cocina para Restaurante Luxe, con carta gastronómica de autor por categorías, sistema de reservas de mesa en salón o cava privada, ubicaciones y testimonios.",
+      "section": "3. Sitios Web Demo",
+      "multiline": true
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(4) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > span": {
+      "label": "Texto #92",
+      "value": "Carta de Autor",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(4) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > span": {
+      "label": "Texto #93",
+      "value": "Reservas de Mesa",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(4) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > span": {
+      "label": "Texto #94",
+      "value": "Cava Privada & Horarios",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(4) > a > div:nth-of-type(1) > div > div > div:nth-of-type(3) > span:nth-of-type(1) > span": {
+      "label": "Texto #95",
+      "value": "website-restaurante-six.vercel.app",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(4) > a > div:nth-of-type(1) > div > div > div:nth-of-type(3) > span:nth-of-type(2)": {
+      "label": "Texto #96",
+      "value": "Abrir sitio",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(4) > a > div:nth-of-type(2) > div > h3": {
+      "label": "Título (H3) #97",
+      "value": "Restaurante Luxe",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(4) > a > div:nth-of-type(2) > div > p": {
+      "label": "Párrafo #98",
+      "value": "Gastronomía · Reservas Online",
+      "section": "3. Sitios Web Demo",
+      "multiline": true
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(4) > a > div:nth-of-type(2) > span": {
+      "label": "Texto #99",
+      "value": "Ver Proyecto",
+      "section": "3. Sitios Web Demo",
+      "multiline": false
+    },
+    "/::#paneles-demo > div > div:nth-of-type(1) > div > p": {
+      "label": "Párrafo #100",
+      "value": "[ PANELES ADMINISTRATIVOS DEMO ]",
+      "section": "4. Paneles Administrativos Demo",
+      "multiline": true
+    },
+    "/::#paneles-demo > div > div:nth-of-type(1) > div > h2 > span:nth-of-type(1)": {
+      "label": "Texto #101",
+      "value": "Paneles Administrativos",
+      "section": "4. Paneles Administrativos Demo",
+      "multiline": false
+    },
+    "/::#paneles-demo > div > div:nth-of-type(1) > div > h2 > span:nth-of-type(2)": {
+      "label": "Texto #102",
+      "value": "Demo",
+      "section": "4. Paneles Administrativos Demo",
+      "multiline": false
+    },
+    "/::#paneles-demo > div > div:nth-of-type(1) > p": {
+      "label": "Párrafo #103",
+      "value": "Paneles de gestión y sistemas administrativos demostrativos en producción.",
+      "section": "4. Paneles Administrativos Demo",
+      "multiline": true
+    },
+    "/::#paneles-demo > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > p": {
+      "label": "Párrafo #104",
+      "value": "Intranet · Control por Rol",
+      "section": "4. Paneles Administrativos Demo",
+      "multiline": true
+    },
+    "/::#paneles-demo > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > h4": {
+      "label": "Título (H4) #105",
+      "value": "Elite Medical Care Admin",
+      "section": "4. Paneles Administrativos Demo",
+      "multiline": false
+    },
+    "/::#paneles-demo > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(1) > div > div > div:nth-of-type(1) > span": {
+      "label": "Texto #106",
+      "value": "PANEL ADMIN DEMO",
+      "section": "4. Paneles Administrativos Demo",
+      "multiline": false
+    },
+    "/::#paneles-demo > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > p:nth-of-type(1)": {
+      "label": "Párrafo #107",
+      "value": "Administración de citas, especialistas y servicios médicos",
+      "section": "4. Paneles Administrativos Demo",
+      "multiline": true
+    },
+    "/::#paneles-demo > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > p:nth-of-type(2)": {
+      "label": "Párrafo #108",
+      "value": "Panel administrativo privado para clínicas con acceso protegido por rol (Administrador, Recepcionista y Profesional) para gestionar agenda médica, especialistas y configuración.",
+      "section": "4. Paneles Administrativos Demo",
+      "multiline": true
+    },
+    "/::#paneles-demo > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > span": {
+      "label": "Texto #109",
+      "value": "Acceso por Roles",
+      "section": "4. Paneles Administrativos Demo",
+      "multiline": false
+    },
+    "/::#paneles-demo > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > span": {
+      "label": "Texto #110",
+      "value": "Agenda de Citas",
+      "section": "4. Paneles Administrativos Demo",
+      "multiline": false
+    },
+    "/::#paneles-demo > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > span": {
+      "label": "Texto #111",
+      "value": "Gestión de Especialistas",
+      "section": "4. Paneles Administrativos Demo",
+      "multiline": false
+    },
+    "/::#paneles-demo > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(1) > div > div > div:nth-of-type(3) > span:nth-of-type(1) > span": {
+      "label": "Texto #112",
+      "value": "elite-medical-care-admin.vercel.app",
+      "section": "4. Paneles Administrativos Demo",
+      "multiline": false
+    },
+    "/::#paneles-demo > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(1) > div > div > div:nth-of-type(3) > span:nth-of-type(2)": {
+      "label": "Texto #113",
+      "value": "Abrir sitio",
+      "section": "4. Paneles Administrativos Demo",
+      "multiline": false
+    },
+    "/::#paneles-demo > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(2) > div > h3": {
+      "label": "Título (H3) #114",
+      "value": "Elite Medical Care Admin",
+      "section": "4. Paneles Administrativos Demo",
+      "multiline": false
+    },
+    "/::#paneles-demo > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(2) > div > p": {
+      "label": "Párrafo #115",
+      "value": "Intranet · Control por Rol",
+      "section": "4. Paneles Administrativos Demo",
+      "multiline": true
+    },
+    "/::#paneles-demo > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(2) > span": {
+      "label": "Texto #116",
+      "value": "Ver Proyecto",
+      "section": "4. Paneles Administrativos Demo",
+      "multiline": false
+    },
+    "/::#paneles-demo > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > p": {
+      "label": "Párrafo #117",
+      "value": "Back-Office · Recepción",
+      "section": "4. Paneles Administrativos Demo",
+      "multiline": true
+    },
+    "/::#paneles-demo > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > h4": {
+      "label": "Título (H4) #118",
+      "value": "Hotel Nativa Admin",
+      "section": "4. Paneles Administrativos Demo",
+      "multiline": false
+    },
+    "/::#paneles-demo > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(1) > div > div > div:nth-of-type(1) > span": {
+      "label": "Texto #119",
+      "value": "PANEL ADMIN DEMO",
+      "section": "4. Paneles Administrativos Demo",
+      "multiline": false
+    },
+    "/::#paneles-demo > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > p:nth-of-type(1)": {
+      "label": "Párrafo #120",
+      "value": "Control de reservas, ocupación y disponibilidad de suites",
+      "section": "4. Paneles Administrativos Demo",
+      "multiline": true
+    },
+    "/::#paneles-demo > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > p:nth-of-type(2)": {
+      "label": "Párrafo #121",
+      "value": "Panel administrativo hotelero para perfiles Administrador y Recepcionista, enfocado en el seguimiento de ocupación, check-ins diarios, reservas activas y estado de suites.",
+      "section": "4. Paneles Administrativos Demo",
+      "multiline": true
+    },
+    "/::#paneles-demo > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > span": {
+      "label": "Texto #122",
+      "value": "Perfiles Admin / Recepción",
+      "section": "4. Paneles Administrativos Demo",
+      "multiline": false
+    },
+    "/::#paneles-demo > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > span": {
+      "label": "Texto #123",
+      "value": "Control de Ocupación",
+      "section": "4. Paneles Administrativos Demo",
+      "multiline": false
+    },
+    "/::#paneles-demo > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > span": {
+      "label": "Texto #124",
+      "value": "Reservas en Tiempo Real",
+      "section": "4. Paneles Administrativos Demo",
+      "multiline": false
+    },
+    "/::#paneles-demo > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(1) > div > div > div:nth-of-type(3) > span:nth-of-type(1) > span": {
+      "label": "Texto #125",
+      "value": "prototipo-hoteles-admin.vercel.app",
+      "section": "4. Paneles Administrativos Demo",
+      "multiline": false
+    },
+    "/::#paneles-demo > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(1) > div > div > div:nth-of-type(3) > span:nth-of-type(2)": {
+      "label": "Texto #126",
+      "value": "Abrir sitio",
+      "section": "4. Paneles Administrativos Demo",
+      "multiline": false
+    },
+    "/::#paneles-demo > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(2) > div > h3": {
+      "label": "Título (H3) #127",
+      "value": "Hotel Nativa Admin",
+      "section": "4. Paneles Administrativos Demo",
+      "multiline": false
+    },
+    "/::#paneles-demo > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(2) > div > p": {
+      "label": "Párrafo #128",
+      "value": "Back-Office · Recepción",
+      "section": "4. Paneles Administrativos Demo",
+      "multiline": true
+    },
+    "/::#paneles-demo > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(2) > span": {
+      "label": "Texto #129",
+      "value": "Ver Proyecto",
+      "section": "4. Paneles Administrativos Demo",
+      "multiline": false
+    },
+    "/::#proyectos > div > div:nth-of-type(1) > div > p": {
+      "label": "Párrafo #130",
+      "value": "[ PROYECTOS O APPS PROPIAS ]",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": true
+    },
+    "/::#proyectos > div > div:nth-of-type(1) > div > h2 > span:nth-of-type(1)": {
+      "label": "Texto #131",
+      "value": "Proyectos o Apps",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": false
+    },
+    "/::#proyectos > div > div:nth-of-type(1) > div > h2 > span:nth-of-type(2)": {
+      "label": "Texto #132",
+      "value": "Propias",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": false
+    },
+    "/::#proyectos > div > div:nth-of-type(1) > p": {
+      "label": "Párrafo #133",
+      "value": "Plataformas y herramientas web reales en producción, diseñadas con foco en utilidad, claridad y experiencia de usuario.",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": true
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > p": {
+      "label": "Párrafo #134",
+      "value": "Cripto · Acciones · Forex",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": true
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > h4": {
+      "label": "Título (H4) #135",
+      "value": "PulsoInversor",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": false
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(1) > div > div > div:nth-of-type(1) > span": {
+      "label": "Texto #136",
+      "value": "PLATAFORMA WEB",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": false
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > p:nth-of-type(1)": {
+      "label": "Párrafo #137",
+      "value": "Señales claras de inversión y simulador en tiempo real",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": true
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > p:nth-of-type(2)": {
+      "label": "Párrafo #138",
+      "value": "Plataforma intuitiva de señales de inversión y análisis para Criptomonedas, Acciones (S&P 500, Nasdaq y Chile Top 50) y Divisas, con modo simple para principiantes, vista técnica avanzada y simulador.",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": true
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > span": {
+      "label": "Texto #139",
+      "value": "Top 100 Cripto",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": false
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > span": {
+      "label": "Texto #140",
+      "value": "Chile Top 50",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": false
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > span": {
+      "label": "Texto #141",
+      "value": "Modo Simple / Pro",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": false
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(1) > div > div > div:nth-of-type(3) > span:nth-of-type(1) > span": {
+      "label": "Texto #142",
+      "value": "signalpulse-trading.vercel.app",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": false
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(1) > div > div > div:nth-of-type(3) > span:nth-of-type(2)": {
+      "label": "Texto #143",
+      "value": "Abrir sitio",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": false
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(2) > div > h3": {
+      "label": "Título (H3) #144",
+      "value": "PulsoInversor",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": false
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(2) > div > p": {
+      "label": "Párrafo #145",
+      "value": "Cripto · Acciones · Forex",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": true
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(2) > span": {
+      "label": "Texto #146",
+      "value": "Ver Proyecto",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": false
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > p": {
+      "label": "Párrafo #147",
+      "value": "Buscador Multi-tienda CL",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": true
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > h4": {
+      "label": "Título (H4) #148",
+      "value": "RegalaCL",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": false
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(1) > div > div > div:nth-of-type(1) > span": {
+      "label": "Texto #149",
+      "value": "BUSCADOR INTELIGENTE",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": false
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > p:nth-of-type(1)": {
+      "label": "Párrafo #150",
+      "value": "Encuentra el regalo perfecto en minutos",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": true
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > p:nth-of-type(2)": {
+      "label": "Párrafo #151",
+      "value": "Recomendador multi-tienda en Chile que compara opciones en vivo en Falabella, Ripley, Paris, Abcdin, Jumbo y Santa Isabel, generando un Top 3 personalizado según intereses, ocasión y presupuesto en CLP.",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": true
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > span": {
+      "label": "Texto #152",
+      "value": "10+ Tiendas de Chile",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": false
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > span": {
+      "label": "Texto #153",
+      "value": "Presupuesto CLP",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": false
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > span": {
+      "label": "Texto #154",
+      "value": "Top 3 por Categoría",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": false
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(1) > div > div > div:nth-of-type(3) > span:nth-of-type(1) > span": {
+      "label": "Texto #155",
+      "value": "recomendador-de-regalos.vercel.app",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": false
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(1) > div > div > div:nth-of-type(3) > span:nth-of-type(2)": {
+      "label": "Texto #156",
+      "value": "Abrir sitio",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": false
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(2) > div > h3": {
+      "label": "Título (H3) #157",
+      "value": "RegalaCL",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": false
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(2) > div > p": {
+      "label": "Párrafo #158",
+      "value": "Buscador Multi-tienda CL",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": true
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(2) > span": {
+      "label": "Texto #159",
+      "value": "Ver Proyecto",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": false
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(3) > a > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > p": {
+      "label": "Párrafo #160",
+      "value": "Peajes + Combustible CNE",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": true
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(3) > a > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > h4": {
+      "label": "Título (H4) #161",
+      "value": "Calculador de Viajes Chile",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": false
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(3) > a > div:nth-of-type(1) > div > div > div:nth-of-type(1) > span": {
+      "label": "Texto #162",
+      "value": "HERRAMIENTA INTERACTIVA",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": false
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(3) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > p:nth-of-type(1)": {
+      "label": "Párrafo #163",
+      "value": "Calcula el costo real de viajar por carretera en Chile",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": true
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(3) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > p:nth-of-type(2)": {
+      "label": "Párrafo #164",
+      "value": "Planificador de rutas por carretera en Chile con mapa interactivo, cálculo de peajes en horario normal y punta, cruce Canal de Chacao, paradas óptimas con precios oficiales de la CNE y división por pasajero.",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": true
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(3) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > span": {
+      "label": "Texto #165",
+      "value": "Peajes Normal / Punta",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": false
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(3) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > span": {
+      "label": "Texto #166",
+      "value": "Canal de Chacao",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": false
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(3) > a > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > span": {
+      "label": "Texto #167",
+      "value": "Paradas Óptimas CNE",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": false
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(3) > a > div:nth-of-type(1) > div > div > div:nth-of-type(3) > span:nth-of-type(1) > span": {
+      "label": "Texto #168",
+      "value": "planificador-mu-pied.vercel.app",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": false
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(3) > a > div:nth-of-type(1) > div > div > div:nth-of-type(3) > span:nth-of-type(2)": {
+      "label": "Texto #169",
+      "value": "Abrir sitio",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": false
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(3) > a > div:nth-of-type(2) > div > h3": {
+      "label": "Título (H3) #170",
+      "value": "Calculador de Viajes Chile",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": false
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(3) > a > div:nth-of-type(2) > div > p": {
+      "label": "Párrafo #171",
+      "value": "Peajes + Combustible CNE",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": true
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(3) > a > div:nth-of-type(2) > span": {
+      "label": "Texto #172",
+      "value": "Ver Proyecto",
+      "section": "5. Proyectos o Apps Propias",
+      "multiline": false
+    },
+    "/::#servicios > div > div:nth-of-type(1) > div:nth-of-type(1) > p": {
+      "label": "Párrafo #173",
+      "value": "[ SERVICIOS ]",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": true
+    },
+    "/::#servicios > div > div:nth-of-type(1) > div:nth-of-type(1) > h2": {
+      "label": "Subtítulo (H2) #174",
+      "value": "Servicios Digitales que Impulsan",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": false
+    },
+    "/::#servicios > div > div:nth-of-type(1) > div:nth-of-type(1) > h2 > span": {
+      "label": "Texto #175",
+      "value": "tus Resultados",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": false
+    },
+    "/::#servicios > div > div:nth-of-type(1) > div:nth-of-type(2) > p": {
+      "label": "Párrafo #176",
+      "value": "Construyo sitios web y plataformas pensadas para representar tu marca y mejorar tu presencia en internet.",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": true
+    },
+    "/::#servicios > div > div:nth-of-type(1) > div:nth-of-type(2) > a > span:nth-of-type(1) > span:nth-of-type(1)": {
+      "label": "Texto #177",
+      "value": "Cotizar proyecto",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": false
+    },
+    "/::#servicios > div > div:nth-of-type(1) > div:nth-of-type(2) > a > span:nth-of-type(1) > span:nth-of-type(2)": {
+      "label": "Texto #178",
+      "value": "Cotizar proyecto",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": false
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(1) > div > button:nth-of-type(1) > div:nth-of-type(2) > h3": {
+      "label": "Título (H3) #179",
+      "value": "Sitios Web",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": false
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(1) > div > button:nth-of-type(1) > div:nth-of-type(2) > h3 > span": {
+      "label": "Texto #180",
+      "value": "WordPress",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": false
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(1) > div > button:nth-of-type(1) > div:nth-of-type(2) > p": {
+      "label": "Párrafo #181",
+      "value": "Sitios corporativos y landing pages autogestionables, rápidos y fieles a la identidad de tu marca.",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": true
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(1) > div > button:nth-of-type(2) > div:nth-of-type(2) > h3": {
+      "label": "Título (H3) #182",
+      "value": "Sistemas y Apps",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": false
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(1) > div > button:nth-of-type(2) > div:nth-of-type(2) > h3 > span": {
+      "label": "Texto #183",
+      "value": "a Medida",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": false
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(1) > div > button:nth-of-type(2) > div:nth-of-type(2) > p": {
+      "label": "Párrafo #184",
+      "value": "Plataformas interactivas, buscadores, calculadoras y herramientas diseñadas para necesidades concretas.",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": true
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(1) > div > button:nth-of-type(3) > div:nth-of-type(2) > h3": {
+      "label": "Título (H3) #185",
+      "value": "Cuidado de",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": false
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(1) > div > button:nth-of-type(3) > div:nth-of-type(2) > h3 > span": {
+      "label": "Texto #186",
+      "value": "Marca & UX",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": false
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(1) > div > button:nth-of-type(3) > div:nth-of-type(2) > p": {
+      "label": "Párrafo #187",
+      "value": "Diseño visual coherente que transmite profesionalismo, orden y confianza desde el primer segundo.",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": true
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(1) > div > button:nth-of-type(4) > div:nth-of-type(2) > h3": {
+      "label": "Título (H3) #188",
+      "value": "Presencia",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": false
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(1) > div > button:nth-of-type(4) > div:nth-of-type(2) > h3 > span": {
+      "label": "Texto #189",
+      "value": "en Internet",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": false
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(1) > div > button:nth-of-type(4) > div:nth-of-type(2) > p": {
+      "label": "Párrafo #190",
+      "value": "Optimización técnica, estructura SEO y rendimiento para que tus clientes te encuentren y confíen.",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": true
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(1) > div > button:nth-of-type(5) > div:nth-of-type(2) > h3": {
+      "label": "Título (H3) #191",
+      "value": "Análisis e",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": false
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(1) > div > button:nth-of-type(5) > div:nth-of-type(2) > h3 > span": {
+      "label": "Texto #192",
+      "value": "Integraciones",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": false
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(1) > div > button:nth-of-type(5) > div:nth-of-type(2) > p": {
+      "label": "Párrafo #193",
+      "value": "Evaluación técnica de tu idea para definir alcance, arquitectura y las mejores herramientas para lograrlo.",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": true
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)": {
+      "label": "Texto #194",
+      "value": "01 / WORDPRESS",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": false
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2)": {
+      "label": "Texto #195",
+      "value": "yerko.dev",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": false
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)": {
+      "label": "Párrafo #196",
+      "value": "Presencia sólida y fácil de administrar",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": true
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(2)": {
+      "label": "Párrafo #197",
+      "value": "Estructura ordenada, diseño adaptable a móviles y optimización de velocidad para que puedas actualizar tu contenido sin fricción.",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": true
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(3) > a > span:nth-of-type(1) > span:nth-of-type(1)": {
+      "label": "Texto #198",
+      "value": "Consultar este servicio",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": false
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(3) > a > span:nth-of-type(1) > span:nth-of-type(2)": {
+      "label": "Texto #199",
+      "value": "Consultar este servicio",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": false
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)": {
+      "label": "Texto #200",
+      "value": "02 / SISTEMAS WEB",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": false
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)": {
+      "label": "Texto #201",
+      "value": "yerko.dev",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": false
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > p:nth-of-type(1)": {
+      "label": "Párrafo #202",
+      "value": "Software pensado para resolver problemas reales",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": true
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > p:nth-of-type(2)": {
+      "label": "Párrafo #203",
+      "value": "Arquitectura clara, integración con datos externos y experiencias fluidas listas para operar en la nube.",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": true
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(3) > a > span:nth-of-type(1) > span:nth-of-type(1)": {
+      "label": "Texto #204",
+      "value": "Consultar este servicio",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": false
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(3) > a > span:nth-of-type(1) > span:nth-of-type(2)": {
+      "label": "Texto #205",
+      "value": "Consultar este servicio",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": false
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)": {
+      "label": "Texto #206",
+      "value": "03 / MARCA & UX",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": false
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(2)": {
+      "label": "Texto #207",
+      "value": "yerko.dev",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": false
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(2) > p:nth-of-type(1)": {
+      "label": "Párrafo #208",
+      "value": "Estética alineada con la personalidad de tu negocio",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": true
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(2) > p:nth-of-type(2)": {
+      "label": "Párrafo #209",
+      "value": "Jerarquía tipográfica cuidada, navegación intuitiva y foco en que tus visitantes entiendan tu propuesta al instante.",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": true
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(3) > a > span:nth-of-type(1) > span:nth-of-type(1)": {
+      "label": "Texto #210",
+      "value": "Consultar este servicio",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": false
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(3) > a > span:nth-of-type(1) > span:nth-of-type(2)": {
+      "label": "Texto #211",
+      "value": "Consultar este servicio",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": false
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(1)": {
+      "label": "Texto #212",
+      "value": "04 / PRESENCIA DIGITAL",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": false
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(2)": {
+      "label": "Texto #213",
+      "value": "yerko.dev",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": false
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(4) > div:nth-of-type(2) > p:nth-of-type(1)": {
+      "label": "Párrafo #214",
+      "value": "Tu sitio como canal real de crecimiento",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": true
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(4) > div:nth-of-type(2) > p:nth-of-type(2)": {
+      "label": "Párrafo #215",
+      "value": "Buenas prácticas de carga, metadatos claros, formularios efectivos y acompañamiento en la publicación.",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": true
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(4) > div:nth-of-type(3) > a > span:nth-of-type(1) > span:nth-of-type(1)": {
+      "label": "Texto #216",
+      "value": "Consultar este servicio",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": false
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(4) > div:nth-of-type(3) > a > span:nth-of-type(1) > span:nth-of-type(2)": {
+      "label": "Texto #217",
+      "value": "Consultar este servicio",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": false
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(5) > div:nth-of-type(1) > span:nth-of-type(1)": {
+      "label": "Texto #218",
+      "value": "05 / ANÁLISIS TÉCNICO",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": false
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(5) > div:nth-of-type(1) > span:nth-of-type(2)": {
+      "label": "Texto #219",
+      "value": "yerko.dev",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": false
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(5) > div:nth-of-type(2) > p:nth-of-type(1)": {
+      "label": "Párrafo #220",
+      "value": "Criterio de Analista Programador en cada etapa",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": true
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(5) > div:nth-of-type(2) > p:nth-of-type(2)": {
+      "label": "Párrafo #221",
+      "value": "Traduzco objetivos comerciales en soluciones viables, evitando complejidad innecesaria y cuidando la calidad final.",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": true
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(5) > div:nth-of-type(3) > a > span:nth-of-type(1) > span:nth-of-type(1)": {
+      "label": "Texto #222",
+      "value": "Consultar este servicio",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": false
+    },
+    "/::#servicios > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(5) > div:nth-of-type(3) > a > span:nth-of-type(1) > span:nth-of-type(2)": {
+      "label": "Texto #223",
+      "value": "Consultar este servicio",
+      "section": "6. Servicios Digitales que Impuls…",
+      "multiline": false
+    },
+    "/::#sobre-mi > div > div:nth-of-type(1) > p": {
+      "label": "Párrafo #224",
+      "value": "[ SOBRE MÍ ]",
+      "section": "7. Soy Analista Programador dedic…",
+      "multiline": true
+    },
+    "/::#sobre-mi > div > div:nth-of-type(1) > h2": {
+      "label": "Subtítulo (H2) #225",
+      "value": "Soy Analista Programador dedicado a ayudar a marcas y negocios a crecer mediante",
+      "section": "7. Soy Analista Programador dedic…",
+      "multiline": true
+    },
+    "/::#sobre-mi > div > div:nth-of-type(1) > h2 > span": {
+      "label": "Texto #226",
+      "value": "criterio técnico, diseño y soluciones a medida.",
+      "section": "7. Soy Analista Programador dedic…",
+      "multiline": false
+    },
+    "/::#sobre-mi > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div > p:nth-of-type(1)": {
+      "label": "Párrafo #227",
+      "value": "100%",
+      "section": "7. Soy Analista Programador dedic…",
+      "multiline": true
+    },
+    "/::#sobre-mi > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div > p:nth-of-type(2)": {
+      "label": "Párrafo #228",
+      "value": "Enfoque a la Medida",
+      "section": "7. Soy Analista Programador dedic…",
+      "multiline": true
+    },
+    "/::#sobre-mi > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div > p:nth-of-type(1)": {
+      "label": "Párrafo #229",
+      "value": "WP+",
+      "section": "7. Soy Analista Programador dedic…",
+      "multiline": true
+    },
+    "/::#sobre-mi > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div > p:nth-of-type(2)": {
+      "label": "Párrafo #230",
+      "value": "WordPress y Sistemas",
+      "section": "7. Soy Analista Programador dedic…",
+      "multiline": true
+    },
+    "/::#sobre-mi > div > div:nth-of-type(2) > div:nth-of-type(2) > div > p": {
+      "label": "Párrafo #231",
+      "value": "[ PERFIL PROFESIONAL ]",
+      "section": "7. Soy Analista Programador dedic…",
+      "multiline": true
+    },
+    "/::#sobre-mi > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(1) > p:nth-of-type(1)": {
+      "label": "Párrafo #232",
+      "value": "He desarrollado sitios web en WordPress y actualmente construyo sistemas y plataformas web a medida adaptadas a cada cliente.",
+      "section": "7. Soy Analista Programador dedic…",
+      "multiline": true
+    },
+    "/::#sobre-mi > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(1) > p:nth-of-type(2)": {
+      "label": "Párrafo #233",
+      "value": "Elijo las herramientas más adecuadas para cada desafío, integrando flujos modernos de desarrollo ágil bajo supervisión técnica para cuidar siempre tu marca y la calidad del resultado.",
+      "section": "7. Soy Analista Programador dedic…",
+      "multiline": true
+    },
+    "/::#sobre-mi > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(2) > span:nth-of-type(1)": {
+      "label": "Texto #234",
+      "value": "Analista Programador",
+      "section": "7. Soy Analista Programador dedic…",
+      "multiline": false
+    },
+    "/::#sobre-mi > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(2) > span:nth-of-type(2)": {
+      "label": "Texto #235",
+      "value": "Chile · Remoto",
+      "section": "7. Soy Analista Programador dedic…",
+      "multiline": false
+    },
+    "/::#sobre-mi > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > div > p:nth-of-type(1)": {
+      "label": "Párrafo #236",
+      "value": "360°",
+      "section": "7. Soy Analista Programador dedic…",
+      "multiline": true
+    },
+    "/::#sobre-mi > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > div > p:nth-of-type(2)": {
+      "label": "Párrafo #237",
+      "value": "De la Idea a Producción",
+      "section": "7. Soy Analista Programador dedic…",
+      "multiline": true
+    },
+    "/::#sobre-mi > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > div > p:nth-of-type(1)": {
+      "label": "Párrafo #238",
+      "value": "24/7",
+      "section": "7. Soy Analista Programador dedic…",
+      "multiline": true
+    },
+    "/::#sobre-mi > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > div > p:nth-of-type(2)": {
+      "label": "Párrafo #239",
+      "value": "Presencia en Internet",
+      "section": "7. Soy Analista Programador dedic…",
+      "multiline": true
+    },
+    "/::#sobre-mi > div > div:nth-of-type(3) > div:nth-of-type(1) > div > h3": {
+      "label": "Título (H3) #240",
+      "value": "Enfoque",
+      "section": "7. Soy Analista Programador dedic…",
+      "multiline": false
+    },
+    "/::#sobre-mi > div > div:nth-of-type(3) > div:nth-of-type(1) > div > h3 > span": {
+      "label": "Texto #241",
+      "value": "a Medida",
+      "section": "7. Soy Analista Programador dedic…",
+      "multiline": false
+    },
+    "/::#sobre-mi > div > div:nth-of-type(3) > div:nth-of-type(1) > div > p": {
+      "label": "Párrafo #242",
+      "value": "Cada negocio es distinto. No aplico plantillas genéricas sin sentido: escucho tus objetivos y diseño una solución pensada específicamente para tus clientes y tu rubro.",
+      "section": "7. Soy Analista Programador dedic…",
+      "multiline": true
+    },
+    "/::#sobre-mi > div > div:nth-of-type(3) > div:nth-of-type(2) > div > h3": {
+      "label": "Título (H3) #243",
+      "value": "Criterio",
+      "section": "7. Soy Analista Programador dedic…",
+      "multiline": false
+    },
+    "/::#sobre-mi > div > div:nth-of-type(3) > div:nth-of-type(2) > div > h3 > span": {
+      "label": "Texto #244",
+      "value": "Técnico",
+      "section": "7. Soy Analista Programador dedic…",
+      "multiline": false
+    },
+    "/::#sobre-mi > div > div:nth-of-type(3) > div:nth-of-type(2) > div > p": {
+      "label": "Párrafo #245",
+      "value": "Como Analista Programador entiendo la lógica, la arquitectura y los datos detrás de cada sitio o sistema, eligiendo la tecnología que mejor resuelve tu necesidad.",
+      "section": "7. Soy Analista Programador dedic…",
+      "multiline": true
+    },
+    "/::#sobre-mi > div > div:nth-of-type(3) > div:nth-of-type(3) > div > h3": {
+      "label": "Título (H3) #246",
+      "value": "Cuidado",
+      "section": "7. Soy Analista Programador dedic…",
+      "multiline": false
+    },
+    "/::#sobre-mi > div > div:nth-of-type(3) > div:nth-of-type(3) > div > h3 > span": {
+      "label": "Texto #247",
+      "value": "de Marca",
+      "section": "7. Soy Analista Programador dedic…",
+      "multiline": false
+    },
+    "/::#sobre-mi > div > div:nth-of-type(3) > div:nth-of-type(3) > div > p": {
+      "label": "Párrafo #248",
+      "value": "Cuido la estética, el tono y la legibilidad de cada pantalla para proyectar una imagen profesional que genere confianza inmediata en internet.",
+      "section": "7. Soy Analista Programador dedic…",
+      "multiline": true
+    },
+    "/::#sobre-mi > div > div:nth-of-type(3) > div:nth-of-type(4) > div > h3": {
+      "label": "Título (H3) #249",
+      "value": "Entregas",
+      "section": "7. Soy Analista Programador dedic…",
+      "multiline": false
+    },
+    "/::#sobre-mi > div > div:nth-of-type(3) > div:nth-of-type(4) > div > h3 > span": {
+      "label": "Texto #250",
+      "value": "Ágiles",
+      "section": "7. Soy Analista Programador dedic…",
+      "multiline": false
+    },
+    "/::#sobre-mi > div > div:nth-of-type(3) > div:nth-of-type(4) > div > p": {
+      "label": "Párrafo #251",
+      "value": "Integro flujos modernos de desarrollo que permiten iterar rápido, validar avances contigo en cada etapa y publicar sin demoras innecesarias.",
+      "section": "7. Soy Analista Programador dedic…",
+      "multiline": true
+    },
+    "/::#proceso > div > div:nth-of-type(1) > p": {
+      "label": "Párrafo #252",
+      "value": "[ PROCESO ]",
+      "section": "8. Un Camino Claro del Concepto a…",
+      "multiline": true
+    },
+    "/::#proceso > div > div:nth-of-type(1) > h2": {
+      "label": "Subtítulo (H2) #253",
+      "value": "Un Camino Claro del",
+      "section": "8. Un Camino Claro del Concepto a…",
+      "multiline": false
+    },
+    "/::#proceso > div > div:nth-of-type(1) > h2 > span": {
+      "label": "Texto #254",
+      "value": "Concepto a la Creación",
+      "section": "8. Un Camino Claro del Concepto a…",
+      "multiline": false
+    },
+    "/::#proceso > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div:nth-of-type(2) > h3": {
+      "label": "Título (H3) #255",
+      "value": "Descubrir",
+      "section": "8. Un Camino Claro del Concepto a…",
+      "multiline": false
+    },
+    "/::#proceso > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div:nth-of-type(2) > p": {
+      "label": "Párrafo #256",
+      "value": "Comenzamos entendiendo tu marca, tu público y tus objetivos. Analizo qué necesita realmente tu negocio para definir el mejor enfoque.",
+      "section": "8. Un Camino Claro del Concepto a…",
+      "multiline": true
+    },
+    "/::#proceso > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(2) > h3": {
+      "label": "Título (H3) #257",
+      "value": "Planificar",
+      "section": "8. Un Camino Claro del Concepto a…",
+      "multiline": false
+    },
+    "/::#proceso > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(2) > p": {
+      "label": "Párrafo #258",
+      "value": "Con una visión clara, estructuro la arquitectura del sitio o sistema, las secciones clave y la experiencia de navegación paso a paso.",
+      "section": "8. Un Camino Claro del Concepto a…",
+      "multiline": true
+    },
+    "/::#proceso > div > div:nth-of-type(2) > div:nth-of-type(3) > div > div:nth-of-type(2) > h3": {
+      "label": "Título (H3) #259",
+      "value": "Diseñar y Construir",
+      "section": "8. Un Camino Claro del Concepto a…",
+      "multiline": false
+    },
+    "/::#proceso > div > div:nth-of-type(2) > div:nth-of-type(3) > div > div:nth-of-type(2) > p": {
+      "label": "Párrafo #260",
+      "value": "Desarrollo la solución cuidando tu identidad visual, el rendimiento y la claridad en todos los dispositivos, validando avances contigo.",
+      "section": "8. Un Camino Claro del Concepto a…",
+      "multiline": true
+    },
+    "/::#proceso > div > div:nth-of-type(2) > div:nth-of-type(4) > div > div:nth-of-type(2) > h3": {
+      "label": "Título (H3) #261",
+      "value": "Lanzar y Crecer",
+      "section": "8. Un Camino Claro del Concepto a…",
+      "multiline": false
+    },
+    "/::#proceso > div > div:nth-of-type(2) > div:nth-of-type(4) > div > div:nth-of-type(2) > p": {
+      "label": "Párrafo #262",
+      "value": "Publico tu proyecto optimizado en internet, listo para recibir clientes y evolucionar con mejoras continuas según tus necesidades.",
+      "section": "8. Un Camino Claro del Concepto a…",
+      "multiline": true
+    },
+    "/::#contacto > div > div > div:nth-of-type(1) > p:nth-of-type(1)": {
+      "label": "Párrafo #263",
+      "value": "[ CONTACTO ]",
+      "section": "9. ¿Buscas Colaborar?Envía un Men…",
+      "multiline": true
+    },
+    "/::#contacto > div > div > div:nth-of-type(1) > h2 > span:nth-of-type(1)": {
+      "label": "Texto #264",
+      "value": "¿Buscas Colaborar?",
+      "section": "9. ¿Buscas Colaborar?Envía un Men…",
+      "multiline": false
+    },
+    "/::#contacto > div > div > div:nth-of-type(1) > h2 > span:nth-of-type(2)": {
+      "label": "Texto #265",
+      "value": "Envía un Mensaje",
+      "section": "9. ¿Buscas Colaborar?Envía un Men…",
+      "multiline": false
+    },
+    "/::#contacto > div > div > div:nth-of-type(1) > p:nth-of-type(2)": {
+      "label": "Párrafo #266",
+      "value": "Cuéntame sobre tu proyecto, sitio en WordPress o sistema a medida. Me encantará conocer tu idea y ayudarte a llevarla a internet.",
+      "section": "9. ¿Buscas Colaborar?Envía un Men…",
+      "multiline": true
+    },
+    "/::#contacto > div > div > div:nth-of-type(2) > form > div > button > span:nth-of-type(1) > span:nth-of-type(1)": {
+      "label": "Texto #267",
+      "value": "Enviar mensaje",
+      "section": "9. ¿Buscas Colaborar?Envía un Men…",
+      "multiline": false
+    },
+    "/::#contacto > div > div > div:nth-of-type(2) > form > div > button > span:nth-of-type(1) > span:nth-of-type(2)": {
+      "label": "Texto #268",
+      "value": "Enviar mensaje",
+      "section": "9. ¿Buscas Colaborar?Envía un Men…",
+      "multiline": false
+    },
+    "/::div:nth-of-type(2) > footer > div > div:nth-of-type(1) > div:nth-of-type(1) > a > span": {
+      "label": "Texto #269",
+      "value": "Yerko",
+      "section": "10. Pie de página",
+      "multiline": false
+    },
+    "/::div:nth-of-type(2) > footer > div > div:nth-of-type(1) > div:nth-of-type(1) > p": {
+      "label": "Párrafo #270",
+      "value": "Analista Programador. Sitios web en WordPress y sistemas a medida diseñados para cuidar tu marca y fortalecer tu presencia en internet.",
+      "section": "10. Pie de página",
+      "multiline": true
+    },
+    "/::div:nth-of-type(2) > footer > div > div:nth-of-type(1) > div:nth-of-type(1) > div > div > span": {
+      "label": "Texto #271",
+      "value": "hola@yerko.dev",
+      "section": "10. Pie de página",
+      "multiline": false
+    },
+    "/::div:nth-of-type(2) > footer > div > div:nth-of-type(1) > div:nth-of-type(1) > div > button": {
+      "label": "Botón #272",
+      "value": "Copiar",
+      "section": "10. Pie de página",
+      "multiline": false
+    },
+    "/::div:nth-of-type(2) > footer > div > div:nth-of-type(1) > div:nth-of-type(2) > h3": {
+      "label": "Título (H3) #273",
+      "value": "Encuéntrame en ...",
+      "section": "10. Pie de página",
+      "multiline": false
+    },
+    "/::div:nth-of-type(2) > footer > div > div:nth-of-type(1) > div:nth-of-type(2) > div > a:nth-of-type(1) > span": {
+      "label": "Texto #274",
+      "value": "GitHub",
+      "section": "10. Pie de página",
+      "multiline": false
+    },
+    "/::div:nth-of-type(2) > footer > div > div:nth-of-type(1) > div:nth-of-type(2) > div > a:nth-of-type(2) > span": {
+      "label": "Texto #275",
+      "value": "LinkedIn",
+      "section": "10. Pie de página",
+      "multiline": false
+    },
+    "/::div:nth-of-type(2) > footer > div > div:nth-of-type(1) > div:nth-of-type(2) > div > a:nth-of-type(3) > span": {
+      "label": "Texto #276",
+      "value": "WhatsApp",
+      "section": "10. Pie de página",
+      "multiline": false
+    },
+    "/::div:nth-of-type(2) > footer > div > div:nth-of-type(1) > div:nth-of-type(2) > div > a:nth-of-type(4) > span": {
+      "label": "Texto #277",
+      "value": "Instagram",
+      "section": "10. Pie de página",
+      "multiline": false
+    },
+    "/::div:nth-of-type(2) > footer > div > div:nth-of-type(2) > div:nth-of-type(1) > h4": {
+      "label": "Título (H4) #278",
+      "value": "Secciones",
+      "section": "10. Pie de página",
+      "multiline": false
+    },
+    "/::div:nth-of-type(2) > footer > div > div:nth-of-type(2) > div:nth-of-type(1) > div > a:nth-of-type(1)": {
+      "label": "Enlace / Botón #279",
+      "value": "Proyectos",
+      "section": "10. Pie de página",
+      "multiline": false
+    },
+    "/::div:nth-of-type(2) > footer > div > div:nth-of-type(2) > div:nth-of-type(1) > div > a:nth-of-type(2)": {
+      "label": "Enlace / Botón #280",
+      "value": "Servicios",
+      "section": "10. Pie de página",
+      "multiline": false
+    },
+    "/::div:nth-of-type(2) > footer > div > div:nth-of-type(2) > div:nth-of-type(1) > div > a:nth-of-type(3)": {
+      "label": "Enlace / Botón #281",
+      "value": "Sobre mí",
+      "section": "10. Pie de página",
+      "multiline": false
+    },
+    "/::div:nth-of-type(2) > footer > div > div:nth-of-type(2) > div:nth-of-type(1) > div > a:nth-of-type(4)": {
+      "label": "Enlace / Botón #282",
+      "value": "Proceso",
+      "section": "10. Pie de página",
+      "multiline": false
+    },
+    "/::div:nth-of-type(2) > footer > div > div:nth-of-type(2) > div:nth-of-type(2) > h4": {
+      "label": "Título (H4) #283",
+      "value": "Contacto",
+      "section": "10. Pie de página",
+      "multiline": false
+    },
+    "/::div:nth-of-type(2) > footer > div > div:nth-of-type(2) > div:nth-of-type(2) > div > a:nth-of-type(1)": {
+      "label": "Enlace / Botón #284",
+      "value": "hola@yerko.dev",
+      "section": "10. Pie de página",
+      "multiline": false
+    },
+    "/::div:nth-of-type(2) > footer > div > div:nth-of-type(2) > div:nth-of-type(2) > div > a:nth-of-type(2)": {
+      "label": "Enlace / Botón #285",
+      "value": "github.com/yerko33",
+      "section": "10. Pie de página",
+      "multiline": false
+    },
+    "/::div:nth-of-type(2) > footer > div > div:nth-of-type(2) > div:nth-of-type(3) > h4": {
+      "label": "Título (H4) #286",
+      "value": "Ubicación",
+      "section": "10. Pie de página",
+      "multiline": false
+    },
+    "/::div:nth-of-type(2) > footer > div > div:nth-of-type(2) > div:nth-of-type(3) > div > p:nth-of-type(1)": {
+      "label": "Párrafo #287",
+      "value": "Chile · Trabajo Remoto",
+      "section": "10. Pie de página",
+      "multiline": true
+    },
+    "/::div:nth-of-type(2) > footer > div > div:nth-of-type(2) > div:nth-of-type(3) > div > p:nth-of-type(2)": {
+      "label": "Párrafo #288",
+      "value": "Proyectos para clientes en Chile y Latinoamérica",
+      "section": "10. Pie de página",
+      "multiline": true
+    },
+    "/::div:nth-of-type(2) > footer > div > div:nth-of-type(3) > p": {
+      "label": "Párrafo #289",
+      "value": "© 2026 · Analista Programador & Desarrollo Web a Medida.",
+      "section": "10. Pie de página",
+      "multiline": true
+    },
+    "/::div:nth-of-type(2) > footer > div > div:nth-of-type(3) > p > span": {
+      "label": "Texto #290",
+      "value": "Yerko",
+      "section": "10. Pie de página",
+      "multiline": false
+    },
+    "/::div:nth-of-type(2) > footer > div > div:nth-of-type(3) > div > a:nth-of-type(1)": {
+      "label": "Enlace / Botón #291",
+      "value": "Inicio",
+      "section": "10. Pie de página",
+      "multiline": false
+    },
+    "/::div:nth-of-type(2) > footer > div > div:nth-of-type(3) > div > a:nth-of-type(2)": {
+      "label": "Enlace / Botón #292",
+      "value": "Proyectos",
+      "section": "10. Pie de página",
+      "multiline": false
+    },
+    "/::div:nth-of-type(2) > footer > div > div:nth-of-type(3) > div > a:nth-of-type(3)": {
+      "label": "Enlace / Botón #293",
+      "value": "Contacto",
+      "section": "10. Pie de página",
+      "multiline": false
+    }
+  },
+  "colors": {
+    "brand-primary": {
+      "label": "brand primary",
+      "value": "#601e6e",
+      "cssVar": "--brand-primary"
+    },
+    "brand-deep": {
+      "label": "brand deep",
+      "value": "#381343",
+      "cssVar": "--brand-deep"
+    },
+    "brand-mid": {
+      "label": "brand mid",
+      "value": "#824391",
+      "cssVar": "--brand-mid"
+    },
+    "brand-lavender": {
+      "label": "brand lavender",
+      "value": "#b98ac4",
+      "cssVar": "--brand-lavender"
+    },
+    "brand-lavender-pale": {
+      "label": "brand lavender pale",
+      "value": "#f1e8f4",
+      "cssVar": "--brand-lavender-pale"
+    },
+    "brand-light": {
+      "label": "brand light",
+      "value": "#faf8fb",
+      "cssVar": "--brand-light"
+    },
+    "brand-ink": {
+      "label": "brand ink",
+      "value": "#211a24",
+      "cssVar": "--brand-ink"
+    },
+    "brand-muted": {
+      "label": "brand muted",
+      "value": "#746b78",
+      "cssVar": "--brand-muted"
+    },
+    "surface-canvas": {
+      "label": "surface canvas",
+      "value": "#140e18",
+      "cssVar": "--surface-canvas"
+    },
+    "surface-card": {
+      "label": "surface card",
+      "value": "#1d1423",
+      "cssVar": "--surface-card"
+    },
+    "__page_bg": {
+      "label": "Fondo general de la página",
+      "value": "#140e18",
+      "cssVar": "--se-page-bg"
+    },
+    "__page_text": {
+      "label": "Color de texto principal",
+      "value": "#faf8fb",
+      "cssVar": "--se-page-text"
+    }
+  },
+  "images": {
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(1) > img": {
+      "label": "Imagen: Portada del proyecto Elite Medic",
+      "src": "/projects/elite-medical-care.jpg",
+      "alt": "Portada del proyecto Elite Medical Care",
+      "section": "3. Sitios Web Demo"
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(1) > img": {
+      "label": "Imagen: Portada del proyecto Elite Danza",
+      "src": "/projects/elite-danza-academy.jpg",
+      "alt": "Portada del proyecto Elite Danza Academy",
+      "section": "3. Sitios Web Demo"
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(3) > a > div:nth-of-type(1) > img": {
+      "label": "Imagen: Portada del proyecto Hotel Nativ",
+      "src": "/projects/hotel-nativa.jpg",
+      "alt": "Portada del proyecto Hotel Nativa",
+      "section": "3. Sitios Web Demo"
+    },
+    "/::#sitios-demo > div > div:nth-of-type(2) > div:nth-of-type(4) > a > div:nth-of-type(1) > img": {
+      "label": "Imagen: Portada del proyecto Restaurante",
+      "src": "/projects/restaurante-luxe.jpg",
+      "alt": "Portada del proyecto Restaurante Luxe",
+      "section": "3. Sitios Web Demo"
+    },
+    "/::#paneles-demo > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(1) > img": {
+      "label": "Imagen: Portada del proyecto Elite Medic",
+      "src": "/projects/elite-medical-care-admin.jpg",
+      "alt": "Portada del proyecto Elite Medical Care Admin",
+      "section": "4. Paneles Administrativos Demo"
+    },
+    "/::#paneles-demo > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(1) > img": {
+      "label": "Imagen: Portada del proyecto Hotel Nativ",
+      "src": "/projects/prototipo-hoteles-admin.jpg",
+      "alt": "Portada del proyecto Hotel Nativa Admin",
+      "section": "4. Paneles Administrativos Demo"
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(1) > a > div:nth-of-type(1) > img": {
+      "label": "Imagen: Portada del proyecto PulsoInvers",
+      "src": "/projects/pulso-inversor.jpg",
+      "alt": "Portada del proyecto PulsoInversor",
+      "section": "5. Proyectos o Apps Propias"
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(2) > a > div:nth-of-type(1) > img": {
+      "label": "Imagen: Portada del proyecto RegalaCL",
+      "src": "/projects/regala-cl.jpg",
+      "alt": "Portada del proyecto RegalaCL",
+      "section": "5. Proyectos o Apps Propias"
+    },
+    "/::#proyectos > div > div:nth-of-type(2) > div:nth-of-type(3) > a > div:nth-of-type(1) > img": {
+      "label": "Imagen: Portada del proyecto Calculador ",
+      "src": "/projects/calculador-viajes.jpg",
+      "alt": "Portada del proyecto Calculador de Viajes Chile",
+      "section": "5. Proyectos o Apps Propias"
+    }
+  },
+  "ignoredKeys": [],
+  "ignoredSelectors": []
+}
