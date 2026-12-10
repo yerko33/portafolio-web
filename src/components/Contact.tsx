@@ -12,20 +12,53 @@ import {
 export function Contact() {
   const { contact } = portfolioData;
   const [submitted, setSubmitted] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [error, setError] = useState<string | null>(null);
   const [form, setForm] = useState({
     name: "",
     email: "",
     projectType: "",
     message: "",
+    website: "",
   });
 
-  function handleSubmit(e: FormEvent<HTMLFormElement>) {
+  async function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     if (!form.name.trim() || !form.email.trim() || !form.message.trim()) {
       return;
     }
-    setSubmitted(true);
-    setForm({ name: "", email: "", projectType: "", message: "" });
+
+    setSending(true);
+    setError(null);
+
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(form),
+      });
+
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        setError(
+          data?.error || "No se pudo enviar el mensaje. Intenta nuevamente."
+        );
+        return;
+      }
+
+      setSubmitted(true);
+      setForm({
+        name: "",
+        email: "",
+        projectType: "",
+        message: "",
+        website: "",
+      });
+    } catch {
+      setError("Error de conexión al enviar tu mensaje. Intenta nuevamente.");
+    } finally {
+      setSending(false);
+    }
   }
 
   return (
@@ -78,31 +111,48 @@ export function Contact() {
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-4">
+                {/* Hidden honeypot for spam bots */}
+                <input
+                  type="text"
+                  name="website"
+                  tabIndex={-1}
+                  autoComplete="off"
+                  value={form.website}
+                  onChange={(e) =>
+                    setForm((prev) => ({ ...prev, website: e.target.value }))
+                  }
+                  className="hidden"
+                  aria-hidden="true"
+                />
+
                 <input
                   type="text"
                   required
+                  disabled={sending}
                   aria-label="Nombre"
                   placeholder="Nombre"
                   value={form.name}
                   onChange={(e) =>
                     setForm((prev) => ({ ...prev, name: e.target.value }))
                   }
-                  className="h-[52px] w-full rounded-[4px] border border-[#B98AC4]/[0.18] bg-[#1D1423]/80 px-4 text-[15px] text-[#FAF8FB] placeholder:text-[#F1E8F4]/40 transition-[border-color,background-color] duration-200 focus:border-[#B98AC4] focus:bg-[#211A24] focus:outline-none"
+                  className="h-[52px] w-full rounded-[4px] border border-[#B98AC4]/[0.18] bg-[#1D1423]/80 px-4 text-[15px] text-[#FAF8FB] placeholder:text-[#F1E8F4]/40 transition-[border-color,background-color] duration-200 focus:border-[#B98AC4] focus:bg-[#211A24] focus:outline-none disabled:opacity-60"
                 />
 
                 <input
                   type="email"
                   required
+                  disabled={sending}
                   aria-label="Correo electrónico"
                   placeholder="Correo electrónico"
                   value={form.email}
                   onChange={(e) =>
                     setForm((prev) => ({ ...prev, email: e.target.value }))
                   }
-                  className="h-[52px] w-full rounded-[4px] border border-[#B98AC4]/[0.18] bg-[#1D1423]/80 px-4 text-[15px] text-[#FAF8FB] placeholder:text-[#F1E8F4]/40 transition-[border-color,background-color] duration-200 focus:border-[#B98AC4] focus:bg-[#211A24] focus:outline-none"
+                  className="h-[52px] w-full rounded-[4px] border border-[#B98AC4]/[0.18] bg-[#1D1423]/80 px-4 text-[15px] text-[#FAF8FB] placeholder:text-[#F1E8F4]/40 transition-[border-color,background-color] duration-200 focus:border-[#B98AC4] focus:bg-[#211A24] focus:outline-none disabled:opacity-60"
                 />
 
                 <select
+                  disabled={sending}
                   aria-label="Tipo de proyecto"
                   value={form.projectType}
                   onChange={(e) =>
@@ -111,7 +161,7 @@ export function Contact() {
                       projectType: e.target.value,
                     }))
                   }
-                  className="h-[52px] w-full rounded-[4px] border border-[#B98AC4]/[0.18] bg-[#1D1423] px-4 text-[15px] text-[#F1E8F4]/85 transition-[border-color] duration-200 focus:border-[#B98AC4] focus:outline-none"
+                  className="h-[52px] w-full rounded-[4px] border border-[#B98AC4]/[0.18] bg-[#1D1423] px-4 text-[15px] text-[#F1E8F4]/85 transition-[border-color] duration-200 focus:border-[#B98AC4] focus:outline-none disabled:opacity-60"
                 >
                   <option value="">Tipo de proyecto</option>
                   {contact.projectTypes.map((type) => (
@@ -124,20 +174,28 @@ export function Contact() {
                 <textarea
                   rows={4}
                   required
+                  disabled={sending}
                   aria-label="Mensaje"
                   placeholder="Cuéntame sobre tu proyecto, tu marca o lo que necesitas..."
                   value={form.message}
                   onChange={(e) =>
                     setForm((prev) => ({ ...prev, message: e.target.value }))
                   }
-                  className="w-full resize-none rounded-[4px] border border-[#B98AC4]/[0.18] bg-[#1D1423]/80 p-4 text-[15px] text-[#FAF8FB] placeholder:text-[#F1E8F4]/40 transition-[border-color,background-color] duration-200 focus:border-[#B98AC4] focus:bg-[#211A24] focus:outline-none"
+                  className="w-full resize-none rounded-[4px] border border-[#B98AC4]/[0.18] bg-[#1D1423]/80 p-4 text-[15px] text-[#FAF8FB] placeholder:text-[#F1E8F4]/40 transition-[border-color,background-color] duration-200 focus:border-[#B98AC4] focus:bg-[#211A24] focus:outline-none disabled:opacity-60"
                 />
+
+                {error && (
+                  <p className="rounded-[4px] border border-rose-500/35 bg-rose-500/10 px-4 py-2.5 text-sm text-rose-200">
+                    {error}
+                  </p>
+                )}
 
                 <div className="pt-1">
                   <SemssyButton
                     type="submit"
-                    label="Enviar mensaje"
+                    label={sending ? "Enviando..." : "Enviar mensaje"}
                     variant="primary"
+                    className={sending ? "pointer-events-none opacity-70" : ""}
                   />
                 </div>
               </form>
