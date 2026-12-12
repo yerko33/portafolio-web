@@ -16,6 +16,7 @@ const defaultCoverImages: Record<string, string> = {
   "vercel:prj_Sjb6jureniHzLca8veIcrfzQO7SJ": "/projects/elite-medical-care-admin.jpg",
   "vercel:prj_lGKW7U1H40JkhpnReqWoqSEaK7Cv": "/projects/prototipo-hoteles-admin.jpg",
   "vercel:prj_APijv59sF8Gyn65Ku4RjgCWZBwYW": "/projects/restaurante-luxe.jpg",
+  "vercel:prj_gOocVmw9AkwlrRz6iclrVynf6r4K": "/projects/restaurante-luxe-admin.jpg",
 };
 
 const defaultProjectDetails: Record<
@@ -100,6 +101,18 @@ const defaultProjectDetails: Record<
       "Carta de Autor",
       "Reservas de Mesa",
       "Cava Privada & Horarios",
+    ],
+  },
+  "vercel:prj_gOocVmw9AkwlrRz6iclrVynf6r4K": {
+    badges: ["PANEL ADMIN DEMO", "GESTIÓN GASTRONÓMICA"],
+    previewEyebrow: "Back-Office · Reservas",
+    previewTitle: "Control de reservas, ambientes, horarios y mesas",
+    description:
+      "Panel administrativo para restaurantes con acceso por perfil (Administrador y Recepcionista), diseñado para visualizar reservas y gestionar ambientes, horarios y mesas.",
+    previewHighlights: [
+      "Perfiles Admin / Recepción",
+      "Control de Reservas",
+      "Ambientes, Horarios y Mesas",
     ],
   },
 };
