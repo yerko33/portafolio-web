@@ -91,14 +91,9 @@ export function Services() {
                     </div>
 
                     <div className="min-w-0 flex-1">
-                      <div className="flex flex-wrap items-center gap-2">
-                        <span className="rounded-full border border-[#B98AC4]/25 bg-[#601E6E]/30 px-2.5 py-0.5 text-[10px] font-medium tracking-[0.12em] text-[#F1E8F4]/90 uppercase">
-                          {item.badge}
-                        </span>
-                        <span className="text-[11px] font-medium text-[#B98AC4]">
-                          {item.priceHint}
-                        </span>
-                      </div>
+                      <span className="inline-block rounded-full border border-[#B98AC4]/25 bg-[#601E6E]/30 px-2.5 py-0.5 text-[10px] font-medium tracking-[0.12em] text-[#F1E8F4]/90 uppercase">
+                        {item.badge}
+                      </span>
                       <h3 className="mt-2 text-xl font-medium tracking-[-0.02em] text-[#FAF8FB] sm:text-[24px]">
                         {item.titleRegular}{" "}
                         <span className="font-serif font-normal italic tracking-[-0.01em] text-[#B98AC4]">
@@ -144,26 +139,28 @@ export function Services() {
                       <p className="mt-3.5 max-w-[42ch] text-[14.5px] leading-relaxed text-[#F1E8F4]/72">
                         {item.previewDetail}
                       </p>
-                      <ul className="mt-5 space-y-2">
-                        {item.previewHighlights.map((highlight) => (
-                          <li
-                            key={highlight}
-                            className="flex items-center gap-2 text-[13px] text-[#F1E8F4]/88"
-                          >
-                            <Check className="h-3.5 w-3.5 shrink-0 text-[#B98AC4]" />
-                            <span>{highlight}</span>
-                          </li>
-                        ))}
-                      </ul>
+                      <div className="mt-5">
+                        <p className="text-[10.5px] font-medium tracking-[0.14em] text-[#B98AC4] uppercase">
+                          Ideal para
+                        </p>
+                        <ul className="mt-2.5 space-y-2">
+                          {item.idealFor.map((scenario) => (
+                            <li
+                              key={scenario}
+                              className="flex items-start gap-2 text-[13px] leading-snug text-[#F1E8F4]/88"
+                            >
+                              <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#B98AC4]" />
+                              <span>{scenario}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
                     </div>
 
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[#B98AC4]/20 pt-5">
-                      <span className="text-xs font-medium text-[#B98AC4]">
-                        {item.priceHint}
-                      </span>
+                    <div className="border-t border-[#B98AC4]/20 pt-5">
                       <SemssyButton
-                        href="#contacto"
-                        label="Consultar este servicio"
+                        href={item.ctaHref}
+                        label={item.ctaLabel}
                         variant="primary"
                         size="sm"
                       />

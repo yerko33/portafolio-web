@@ -14,13 +14,14 @@ export interface ServiceRow {
   titleRegular: string;
   titleItalic: string;
   badge: string;
-  priceHint: string;
   description: string;
   icon: "globe" | "code" | "layers" | "sparkles" | "compass";
   previewLabel: string;
   previewHeading: string;
   previewDetail: string;
-  previewHighlights: string[];
+  idealFor: string[];
+  ctaLabel: string;
+  ctaHref: string;
   previewAccent: string;
 }
 
@@ -152,86 +153,90 @@ export const portfolioData = {
     headingRegular: "Soluciones Concretas para",
     headingItalic: "cada Etapa de tu Negocio",
     subcopy:
-      "Cada servicio está directamente alineado con nuestros planes y alcances reales. Si necesitas WordPress específicamente, también lo desarrollamos a solicitud.",
+      "Qué construimos y para qué tipo de negocio funciona cada alternativa. Los valores, plazos y entregables exactos los encuentras en Planes.",
     items: [
       {
         id: "landing-presencia",
-        titleRegular: "Landing Pages",
-        titleItalic: "Plan Presencia",
-        badge: "Plan Presencia",
-        priceHint: "Desde $180.000 CLP",
+        titleRegular: "Landing Pages de",
+        titleItalic: "Conversión",
+        badge: "Captación directa",
         description:
-          "Sitios de una sola página continua (3 a 6 bloques) rápidos y optimizados para celular, con botón directo a WhatsApp, formulario, SSL e indexación en Google.",
+          "Una página clara y veloz diseñada para presentar tu oferta sin distracciones y convertir visitas desde el celular en consultas reales.",
         icon: "sparkles",
-        previewLabel: "01 / PLAN PRESENCIA · 5 A 7 DÍAS",
-        previewHeading: "Presencia profesional rápida para empezar a recibir consultas",
+        previewLabel: "01 / LANDING PAGES",
+        previewHeading: "Presencia profesional ágil para empezar a recibir clientes",
         previewDetail:
-          "Ideal para emprendimientos, profesionales independientes y negocios locales que necesitan mostrar sus servicios con claridad y convertir visitas en mensajes por WhatsApp.",
-        previewHighlights: [
-          "1 página continua (3 a 6 bloques)",
-          "Botón a WhatsApp y formulario",
-          "SSL, dominio e indexación en Google",
+          "Enfocada en ordenar tu propuesta de valor en un recorrido limpio, transmitir confianza inmediata y facilitar el contacto directo sin pasos innecesarios.",
+        idealFor: [
+          "Profesionales independientes y oficios",
+          "Emprendimientos que lanzan su primera web",
+          "Negocios locales que venden por WhatsApp",
         ],
+        ctaLabel: "Ver Plan Presencia",
+        ctaHref: "#planes",
         previewAccent: "from-[#233242] via-[#19212c] to-[#15141A]",
       },
       {
         id: "sitios-profesionales",
         titleRegular: "Sitios Multipágina,",
         titleItalic: "Catálogos y Reservas",
-        badge: "Plan Profesional",
-        priceHint: "Desde $350.000 CLP",
+        badge: "Sitio completo",
         description:
-          "Plataformas de hasta 5 páginas internas con catálogo interactivo con filtros o sistema de reservas online, formularios avanzados, SEO On-Page y Analytics.",
+          "Plataformas estructuradas en varias secciones para negocios que necesitan mostrar catálogos filtrables, detallar servicios o recibir agendamientos online.",
         icon: "layers",
-        previewLabel: "02 / PLAN PROFESIONAL · 10 A 14 DÍAS",
-        previewHeading: "Tu sitio completo con catálogo interactivo o agendamiento online",
+        previewLabel: "02 / SITIOS COMPLETOS",
+        previewHeading: "Arquitectura escalable para mostrar tu oferta y automatizar reservas",
         previewDetail:
-          "Pensado para empresas en crecimiento que requieren varias secciones, mostrar productos o servicios con categorías y filtros, o automatizar reservas y cotizaciones.",
-        previewHighlights: [
-          "Hasta 5 páginas internas independientes",
-          "Catálogo con filtros o reservas online",
-          "SEO On-Page, Analytics y video guía",
+          "Pensada para empresas que ya crecieron y necesitan organizar distintas líneas de servicio, filtrar productos con facilidad o recibir cotizaciones y citas sin fricción.",
+        idealFor: [
+          "PyMEs con múltiples servicios o líneas de productos",
+          "Turismo, cabañas, clínicas, talleres y agendamiento",
+          "Empresas que buscan posicionarse mejor en Google",
         ],
+        ctaLabel: "Ver Plan Profesional",
+        ctaHref: "#planes",
         previewAccent: "from-[#3a2a3f] via-[#221b28] to-[#15141A]",
       },
       {
         id: "paneles-sistemas",
         titleRegular: "Paneles Administrativos",
         titleItalic: "y Sistemas a Medida",
-        badge: "Adicional o A medida",
-        priceHint: "Desde +$90.000 CLP",
+        badge: "Autogestión",
         description:
-          "Módulos de autogestión y aplicaciones web en la nube para editar contenidos, gestionar catálogos, revisar mensajes de contacto o controlar operaciones internas.",
+          "Herramientas privadas en la nube para gestionar contenidos, actualizar catálogos, revisar mensajes de contacto o controlar procesos internos de tu negocio.",
         icon: "code",
-        previewLabel: "03 / AUTOGESTIÓN Y SISTEMAS WEB",
-        previewHeading: "Control total de tu sitio o negocio desde un panel propio",
+        previewLabel: "03 / PANELES Y SISTEMAS",
+        previewHeading: "Control total de tu contenido y operación desde cualquier dispositivo",
         previewDetail:
-          "Disponible como adicional para Plan Presencia (+$90.000 CLP) o Plan Profesional (+$150.000 CLP), y también como desarrollo a medida para herramientas y dashboards.",
-        previewHighlights: [
-          "Gestión de textos, fotos y catálogo",
-          "Bandeja de mensajes y control en vivo",
-          "Acceso privado desde cualquier dispositivo",
+          "Se puede sumar como módulo opcional a tu sitio web o desarrollarse como plataforma independiente cuando necesitas flujos y reportes propios.",
+        idealFor: [
+          "Equipos que actualizan precios, fotos o stock seguido",
+          "Negocios que quieren centralizar consultas y solicitudes",
+          "Operaciones que necesitan paneles o herramientas internas",
         ],
+        ctaLabel: "Consultar por un panel",
+        ctaHref: "#contacto",
         previewAccent: "from-[#26353a] via-[#192226] to-[#15141A]",
       },
       {
         id: "mantenimiento-soporte",
         titleRegular: "Mantenimiento y",
-        titleItalic: "Soporte Bajo Demanda",
-        badge: "Sin suscripción fija",
-        priceHint: "Cobro puntual",
+        titleItalic: "Soporte Técnico",
+        badge: "Acompañamiento",
         description:
-          "Actualizaciones de textos y fotografías, ajustes menores, respaldos íntegros y orientación técnica en dominio, hosting y SSL. Pagas solo cuando lo necesitas.",
+          "Cuidado continuo o puntual para mantener tu sitio actualizado, respaldado y operativo, sin amarrarte a contratos mensuales si no los necesitas.",
         icon: "compass",
-        previewLabel: "04 / MANTENIMIENTO · SIN PERMANENCIA",
-        previewHeading: "Acompañamiento técnico real sin contratos mensuales amarrados",
+        previewLabel: "04 / SOPORTE Y MANTENIMIENTO",
+        previewHeading: "Tranquilidad técnica cuando necesites cambios, respaldos o asesoría",
         previewDetail:
-          "Disponible tanto para proyectos desarrollados en Yocis como para sitios ya publicados. Incluye esquemas de respaldo puntual, semanal, quincenal o mensual.",
-        previewHighlights: [
-          "Cambios de textos, fotos y mejoras",
-          "Respaldos íntegros a tu medida",
-          "Apoyo con dominio, hosting y SSL",
+          "Ideal si quieres delegar actualizaciones de contenido, prevenir fallas con respaldos periódicos o recibir guía clara con tu dominio y correo.",
+        idealFor: [
+          "Sitios ya publicados que requieren ajustes periódicos",
+          "Dueños de negocio sin tiempo para tareas técnicas",
+          "Migraciones, renovaciones de dominio y prevención",
         ],
+        ctaLabel: "Ver modalidad en Planes",
+        ctaHref: "#planes",
         previewAccent: "from-[#322e42] via-[#1e1c28] to-[#15141A]",
       },
       {
@@ -239,19 +244,20 @@ export const portfolioData = {
         titleRegular: "Sitios Web en",
         titleItalic: "WordPress",
         badge: "Solo a solicitud",
-        priceHint: "Servicio individual",
         description:
-          "Servicio opcional disponible únicamente si solicitas trabajar específicamente en WordPress: sitios informativos autogestionables, migraciones o mejoras.",
+          "Servicio individual disponible únicamente si solicitas trabajar específicamente en WordPress, ya sea para un sitio nuevo o para mejorar uno existente.",
         icon: "globe",
-        previewLabel: "05 / WORDPRESS · SERVICIO INDIVIDUAL",
-        previewHeading: "Disponible de forma puntual si prefieres el ecosistema WordPress",
+        previewLabel: "05 / WORDPRESS · A SOLICITUD",
+        previewHeading: "Opción puntual si tu equipo ya trabaja o prefiere WordPress",
         previewDetail:
-          "Aunque nuestro estándar principal son las aplicaciones web modernas en la nube por su velocidad y seguridad, también implementamos WordPress cuando tu equipo ya lo utiliza o lo solicita expresamente.",
-        previewHighlights: [
-          "Solo bajo requerimiento del cliente",
-          "Diseño responsive y carga optimizada",
-          "Autogestión clásica y seguridad base",
+          "Nuestro estándar principal son las aplicaciones web modernas en la nube por su velocidad y estabilidad, pero también desarrollamos en WordPress cuando lo requieres expresamente.",
+        idealFor: [
+          "Clientes que ya conocen el panel clásico de WordPress",
+          "Sitios WordPress existentes que necesitan renovación",
+          "Proyectos corporativos con requisito específico de CMS",
         ],
+        ctaLabel: "Solicitar en WordPress",
+        ctaHref: "#contacto",
         previewAccent: "from-[#2c2a44] via-[#1c1b29] to-[#15141A]",
       },
     ] as ServiceRow[],
