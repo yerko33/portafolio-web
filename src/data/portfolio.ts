@@ -182,16 +182,16 @@ export const portfolioData = {
         titleItalic: "Catálogos y Reservas",
         badge: "Sitio completo",
         description:
-          "Plataformas estructuradas en varias secciones para negocios que necesitan mostrar catálogos filtrables, detallar servicios o recibir agendamientos online.",
+          "Plataformas estructuradas en varias secciones con catálogo filtrable o agendamiento online, respaldadas por un panel operativo propio para gestionar reservas, clientes y catálogo.",
         icon: "layers",
         previewLabel: "02 / SITIOS COMPLETOS",
-        previewHeading: "Arquitectura escalable para mostrar tu oferta y automatizar reservas",
+        previewHeading: "Arquitectura escalable con operación diaria integrada",
         previewDetail:
-          "Pensada para empresas que ya crecieron y necesitan organizar distintas líneas de servicio, filtrar productos con facilidad o recibir cotizaciones y citas sin fricción.",
+          "Pensada para empresas que necesitan organizar distintas líneas de servicio, filtrar productos o recibir reservas online, administrando disponibilidad, citas, clientes y pagos desde su propio panel operativo.",
         idealFor: [
           "PyMEs con múltiples servicios o líneas de productos",
           "Turismo, cabañas, clínicas, talleres y agendamiento",
-          "Empresas que buscan posicionarse mejor en Google",
+          "Negocios que gestionan reservas, pagos o catálogo a diario",
         ],
         ctaLabel: "Ver Plan Profesional",
         ctaHref: "#planes",
@@ -199,22 +199,22 @@ export const portfolioData = {
       },
       {
         id: "paneles-sistemas",
-        titleRegular: "Paneles Administrativos",
+        titleRegular: "Autogestión Visual",
         titleItalic: "y Sistemas a Medida",
-        badge: "Autogestión",
+        badge: "Opcional / A medida",
         description:
-          "Herramientas privadas en la nube para gestionar contenidos, actualizar catálogos, revisar mensajes de contacto o controlar procesos internos de tu negocio.",
+          "Panel privado para editar directamente textos, imágenes, colores y tipografías de tu sitio en cualquier plan, o desarrollo de sistemas web internos a medida.",
         icon: "code",
-        previewLabel: "03 / PANELES Y SISTEMAS",
-        previewHeading: "Control total de tu contenido y operación desde cualquier dispositivo",
+        previewLabel: "03 / AUTOGESTIÓN Y SISTEMAS",
+        previewHeading: "Controla la apariencia de tu sitio o construye tu propia herramienta en la nube",
         previewDetail:
-          "Se puede sumar como módulo opcional a tu sitio web o desarrollarse como plataforma independiente cuando necesitas flujos y reportes propios.",
+          "Complementa cualquier sitio con un panel de autogestión visual para cambiar contenidos y estética con autonomía, o desarrolla plataformas y dashboards privados para procesos específicos de tu empresa.",
         idealFor: [
-          "Equipos que actualizan precios, fotos o stock seguido",
-          "Negocios que quieren centralizar consultas y solicitudes",
-          "Operaciones que necesitan paneles o herramientas internas",
+          "Negocios que quieren editar textos, fotos, colores y fuentes sin depender de terceros",
+          "Equipos que buscan complementar su panel operativo con control visual",
+          "Operaciones que requieren herramientas o dashboards internos a medida",
         ],
-        ctaLabel: "Consultar por un panel",
+        ctaLabel: "Consultar esta opción",
         ctaHref: "#contacto",
         previewAccent: "from-[#26353a] via-[#192226] to-[#15141A]",
       },
@@ -270,7 +270,7 @@ export const portfolioData = {
     subcopy:
       "Valores referenciales en pesos chilenos (CLP) para que conozcas desde el inicio qué incluye cada alternativa.",
     footnote:
-      "Forma de pago: 50% de anticipo al iniciar y 50% al aprobar la entrega preliminar. Dominio y hosting siempre a nombre del cliente.",
+      "Forma de pago: 50% de anticipo al iniciar y 50% al aprobar la entrega preliminar. Incluye hasta 2 rondas consolidadas de revisión. Dominio y hosting siempre a nombre del cliente.",
     plans: [
       {
         id: "presencia",
@@ -287,26 +287,29 @@ export const portfolioData = {
           "Certificado SSL, publicación en tu dominio e indexación en Google",
           "Opción Google Maps, Analytics y Search Console (tramo Completo)",
         ],
-        addonNote: "Opcional: Panel Administrativo / Autogestión (+$90.000 CLP)",
+        addonNote:
+          "Opcional: Panel de Autogestión Visual — textos, fotos, colores y tipografías (+$90.000 CLP · pago único)",
         ctaLabel: "Cotizar Plan Presencia",
       },
       {
         id: "profesional",
         name: "Plan Profesional",
-        subtitle: "Sitio multipágina con catálogo interactivo o reservas online.",
+        subtitle:
+          "Sitio multipágina con catálogo o reservas online + panel operativo incluido.",
         priceLabel: "Desde $350.000",
         priceNote: "CLP · Pago único",
         delivery: "Entrega: 10 a 14 días hábiles",
         featured: true,
         tiersSummary: "Base $350.000 · Estándar $450.000 · Completo $550.000",
         features: [
-          "Hasta 5 páginas internas independientes",
+          "Hasta 5 páginas internas independientes (3–4 en tramo Base)",
           "Catálogo con categorías/filtros o sistema de agendamiento online",
-          "Formularios avanzados de cotización y SEO On-Page por página",
-          "Google Analytics, Search Console, SSL y seguridad reforzada",
-          "Video guía de uso (3 min) y apoyo en migración si ya tienes sitio",
+          "Panel administrativo operativo incluido (reservas, citas, catálogo, clientes y pagos)",
+          "Formularios avanzados, SEO On-Page, Google Analytics y Search Console",
+          "SSL, seguridad reforzada, video guía (3 min) y apoyo en migración (tramo Completo)",
         ],
-        addonNote: "Opcional: Panel Administrativo avanzado (+$150.000 CLP)",
+        addonNote:
+          "Opcional: Panel de Autogestión Visual — textos, fotos, colores y tipografías (+$90.000 CLP · pago único)",
         ctaLabel: "Cotizar Plan Profesional",
       },
       {
@@ -503,10 +506,10 @@ export const portfolioData = {
       {
         number: "03",
         title: "Diseñar y Construir",
-        duration: "Días 4–10 · Desarrollo",
+        duration: "Días 4–12 · Desarrollo y revisión",
         description:
-          "Diseño y programo tu solución a medida en un entorno privado de pruebas para que puedas revisar avances reales, ajustar detalles y validar cada pantalla.",
-        deliverables: ["Entorno privado de pruebas", "Rondas de revisión contigo"],
+          "Diseño y programo tu solución a medida en un entorno privado de pruebas para que puedas revisar avances reales y aplicar hasta 2 rondas consolidadas de ajustes.",
+        deliverables: ["Entorno privado de pruebas", "Hasta 2 rondas de revisión"],
         image: "/process/etapa-3-desarrollar.jpg",
         icon: "layers",
       },
