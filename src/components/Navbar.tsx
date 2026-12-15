@@ -9,7 +9,7 @@ const navLinks = [
   { href: "#proyectos", label: "Proyectos" },
   { href: "#servicios", label: "Servicios" },
   { href: "#planes", label: "Planes" },
-  { href: "#sobre-mi", label: "Sobre mí" },
+  { href: "#proceso", label: "Proceso" },
 ];
 
 export function Navbar() {
