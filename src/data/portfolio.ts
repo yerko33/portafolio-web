@@ -13,11 +13,14 @@ export interface ServiceRow {
   id: string;
   titleRegular: string;
   titleItalic: string;
+  badge: string;
+  priceHint: string;
   description: string;
   icon: "globe" | "code" | "layers" | "sparkles" | "compass";
   previewLabel: string;
   previewHeading: string;
   previewDetail: string;
+  previewHighlights: string[];
   previewAccent: string;
 }
 
@@ -146,75 +149,110 @@ export const portfolioData = {
 
   services: {
     eyebrow: "SERVICIOS",
-    headingRegular: "Servicios Digitales que Impulsan",
-    headingItalic: "tus Resultados",
+    headingRegular: "Soluciones Concretas para",
+    headingItalic: "cada Etapa de tu Negocio",
     subcopy:
-      "Combinamos desarrollo web moderno en la nube y experiencia en WordPress para elegir siempre la mejor solución para tu negocio.",
+      "Cada servicio está directamente alineado con nuestros planes y alcances reales. Si necesitas WordPress específicamente, también lo desarrollamos a solicitud.",
     items: [
       {
-        id: "sistemas",
-        titleRegular: "Apps y Sistemas",
-        titleItalic: "Web Modernos",
+        id: "landing-presencia",
+        titleRegular: "Landing Pages",
+        titleItalic: "Plan Presencia",
+        badge: "Plan Presencia",
+        priceHint: "Desde $180.000 CLP",
         description:
-          "Landing pages ultrarrápidas, catálogos con filtros, sistemas de reservas online y paneles administrativos desplegados en la nube.",
-        icon: "code",
-        previewLabel: "01 / APPS Y SISTEMAS WEB",
-        previewHeading: "Plataformas modernas listas para escalar en la nube",
+          "Sitios de una sola página continua (3 a 6 bloques) rápidos y optimizados para celular, con botón directo a WhatsApp, formulario, SSL e indexación en Google.",
+        icon: "sparkles",
+        previewLabel: "01 / PLAN PRESENCIA · 5 A 7 DÍAS",
+        previewHeading: "Presencia profesional rápida para empezar a recibir consultas",
         previewDetail:
-          "El mismo stack moderno que impulsa nuestros proyectos en vivo: interfaces fluidas, velocidad instantánea, paneles de autogestión y flujos pensados para convertir.",
+          "Ideal para emprendimientos, profesionales independientes y negocios locales que necesitan mostrar sus servicios con claridad y convertir visitas en mensajes por WhatsApp.",
+        previewHighlights: [
+          "1 página continua (3 a 6 bloques)",
+          "Botón a WhatsApp y formulario",
+          "SSL, dominio e indexación en Google",
+        ],
         previewAccent: "from-[#233242] via-[#19212c] to-[#15141A]",
       },
       {
-        id: "wordpress",
-        titleRegular: "Sitios Web en",
-        titleItalic: "WordPress",
+        id: "sitios-profesionales",
+        titleRegular: "Sitios Multipágina,",
+        titleItalic: "Catálogos y Reservas",
+        badge: "Plan Profesional",
+        priceHint: "Desde $350.000 CLP",
         description:
-          "Sitios corporativos e informativos en WordPress para negocios que prefieren un gestor de contenidos tradicional y autogestionable.",
-        icon: "globe",
-        previewLabel: "02 / WORDPRESS",
-        previewHeading: "Presencia sólida con gestión clásica de contenidos",
-        previewDetail:
-          "Estructura ordenada, diseño adaptable a móviles, seguridad reforzada y optimización de carga para administrar textos e imágenes con autonomía.",
-        previewAccent: "from-[#2c2a44] via-[#1c1b29] to-[#15141A]",
-      },
-      {
-        id: "marca",
-        titleRegular: "Cuidado de",
-        titleItalic: "Marca & UX",
-        description:
-          "Diseño visual coherente que transmite profesionalismo, orden y confianza desde el primer segundo en cualquier pantalla.",
+          "Plataformas de hasta 5 páginas internas con catálogo interactivo con filtros o sistema de reservas online, formularios avanzados, SEO On-Page y Analytics.",
         icon: "layers",
-        previewLabel: "03 / MARCA & UX",
-        previewHeading: "Estética alineada con la personalidad de tu negocio",
+        previewLabel: "02 / PLAN PROFESIONAL · 10 A 14 DÍAS",
+        previewHeading: "Tu sitio completo con catálogo interactivo o agendamiento online",
         previewDetail:
-          "Jerarquía tipográfica cuidada, navegación intuitiva y foco en que tus visitantes entiendan tu propuesta y te escriban sin vueltas.",
+          "Pensado para empresas en crecimiento que requieren varias secciones, mostrar productos o servicios con categorías y filtros, o automatizar reservas y cotizaciones.",
+        previewHighlights: [
+          "Hasta 5 páginas internas independientes",
+          "Catálogo con filtros o reservas online",
+          "SEO On-Page, Analytics y video guía",
+        ],
         previewAccent: "from-[#3a2a3f] via-[#221b28] to-[#15141A]",
       },
       {
-        id: "presencia",
-        titleRegular: "Presencia",
-        titleItalic: "en Internet",
+        id: "paneles-sistemas",
+        titleRegular: "Paneles Administrativos",
+        titleItalic: "y Sistemas a Medida",
+        badge: "Adicional o A medida",
+        priceHint: "Desde +$90.000 CLP",
         description:
-          "SEO On-Page, Google Business Profile, Analytics y optimización técnica para que tus clientes te encuentren y confíen.",
-        icon: "sparkles",
-        previewLabel: "04 / PRESENCIA DIGITAL",
-        previewHeading: "Tu sitio como canal real de crecimiento",
+          "Módulos de autogestión y aplicaciones web en la nube para editar contenidos, gestionar catálogos, revisar mensajes de contacto o controlar operaciones internas.",
+        icon: "code",
+        previewLabel: "03 / AUTOGESTIÓN Y SISTEMAS WEB",
+        previewHeading: "Control total de tu sitio o negocio desde un panel propio",
         previewDetail:
-          "Indexación en Google, metadatos claros, formularios efectivos, integración con WhatsApp y acompañamiento en tu dominio y SSL.",
+          "Disponible como adicional para Plan Presencia (+$90.000 CLP) o Plan Profesional (+$150.000 CLP), y también como desarrollo a medida para herramientas y dashboards.",
+        previewHighlights: [
+          "Gestión de textos, fotos y catálogo",
+          "Bandeja de mensajes y control en vivo",
+          "Acceso privado desde cualquier dispositivo",
+        ],
         previewAccent: "from-[#26353a] via-[#192226] to-[#15141A]",
       },
       {
-        id: "consultoria",
-        titleRegular: "Análisis e",
-        titleItalic: "Integraciones",
+        id: "mantenimiento-soporte",
+        titleRegular: "Mantenimiento y",
+        titleItalic: "Soporte Bajo Demanda",
+        badge: "Sin suscripción fija",
+        priceHint: "Cobro puntual",
         description:
-          "Evaluación técnica de tu idea para definir alcance, arquitectura y si conviene una app moderna a medida o WordPress.",
+          "Actualizaciones de textos y fotografías, ajustes menores, respaldos íntegros y orientación técnica en dominio, hosting y SSL. Pagas solo cuando lo necesitas.",
         icon: "compass",
-        previewLabel: "05 / ANÁLISIS TÉCNICO",
-        previewHeading: "Criterio de Analista Programador en cada etapa",
+        previewLabel: "04 / MANTENIMIENTO · SIN PERMANENCIA",
+        previewHeading: "Acompañamiento técnico real sin contratos mensuales amarrados",
         previewDetail:
-          "Traduzco objetivos comerciales en soluciones viables, evitando complejidad innecesaria y cuidando la calidad final.",
+          "Disponible tanto para proyectos desarrollados en Yocis como para sitios ya publicados. Incluye esquemas de respaldo puntual, semanal, quincenal o mensual.",
+        previewHighlights: [
+          "Cambios de textos, fotos y mejoras",
+          "Respaldos íntegros a tu medida",
+          "Apoyo con dominio, hosting y SSL",
+        ],
         previewAccent: "from-[#322e42] via-[#1e1c28] to-[#15141A]",
+      },
+      {
+        id: "wordpress-solicitud",
+        titleRegular: "Sitios Web en",
+        titleItalic: "WordPress",
+        badge: "Solo a solicitud",
+        priceHint: "Servicio individual",
+        description:
+          "Servicio opcional disponible únicamente si solicitas trabajar específicamente en WordPress: sitios informativos autogestionables, migraciones o mejoras.",
+        icon: "globe",
+        previewLabel: "05 / WORDPRESS · SERVICIO INDIVIDUAL",
+        previewHeading: "Disponible de forma puntual si prefieres el ecosistema WordPress",
+        previewDetail:
+          "Aunque nuestro estándar principal son las aplicaciones web modernas en la nube por su velocidad y seguridad, también implementamos WordPress cuando tu equipo ya lo utiliza o lo solicita expresamente.",
+        previewHighlights: [
+          "Solo bajo requerimiento del cliente",
+          "Diseño responsive y carga optimizada",
+          "Autogestión clásica y seguridad base",
+        ],
+        previewAccent: "from-[#2c2a44] via-[#1c1b29] to-[#15141A]",
       },
     ] as ServiceRow[],
   },
@@ -490,7 +528,7 @@ export const portfolioData = {
       "Plan Profesional (desde $350.000 CLP)",
       "Mantenimiento / Soporte bajo demanda",
       "Sistema o App Web a Medida",
-      "Sitio Web en WordPress",
+      "Sitio Web en WordPress (a solicitud)",
       "Consulta / Otro Proyecto",
     ],
   },

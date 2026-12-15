@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Code2, Compass, Globe, Layers, Sparkles } from "lucide-react";
+import { Check, Code2, Compass, Globe, Layers, Sparkles } from "lucide-react";
 import { portfolioData, type ServiceRow } from "@/data/portfolio";
 import {
   BracketEyebrow,
@@ -32,7 +32,7 @@ export function Services() {
   return (
     <section
       id="servicios"
-      className="relative border-t border-[#B98AC4]/[0.12] py-24 lg:py-28"
+      className="relative scroll-mt-[76px] border-t border-[#B98AC4]/[0.12] py-24 lg:py-28"
     >
       <div className="mx-auto max-w-[1240px] px-6 lg:px-10">
         {/* Header Row */}
@@ -90,8 +90,16 @@ export function Services() {
                       <Icon className="h-4.5 w-4.5 stroke-[1.6]" />
                     </div>
 
-                    <div>
-                      <h3 className="text-xl font-medium tracking-[-0.02em] text-[#FAF8FB] sm:text-[24px]">
+                    <div className="min-w-0 flex-1">
+                      <div className="flex flex-wrap items-center gap-2">
+                        <span className="rounded-full border border-[#B98AC4]/25 bg-[#601E6E]/30 px-2.5 py-0.5 text-[10px] font-medium tracking-[0.12em] text-[#F1E8F4]/90 uppercase">
+                          {item.badge}
+                        </span>
+                        <span className="text-[11px] font-medium text-[#B98AC4]">
+                          {item.priceHint}
+                        </span>
+                      </div>
+                      <h3 className="mt-2 text-xl font-medium tracking-[-0.02em] text-[#FAF8FB] sm:text-[24px]">
                         {item.titleRegular}{" "}
                         <span className="font-serif font-normal italic tracking-[-0.01em] text-[#B98AC4]">
                           {item.titleItalic}
@@ -109,7 +117,7 @@ export function Services() {
 
           {/* Right: Tall Dynamic Visual Preview Frame */}
           <div className="lg:col-span-5">
-            <div className="sticky top-24 h-[400px] w-full overflow-hidden rounded-[12px] border border-[#B98AC4]/20 bg-[#1D1423] lg:h-full lg:min-h-[480px]">
+            <div className="sticky top-24 h-[460px] w-full overflow-hidden rounded-[12px] border border-[#B98AC4]/20 bg-[#1D1423] lg:h-full lg:min-h-[520px]">
               {services.items.map((item: ServiceRow, idx: number) => {
                 const isActive = activeIndex === idx;
                 return (
@@ -129,16 +137,30 @@ export function Services() {
                       <span>Yocis · por Yerko</span>
                     </div>
 
-                    <div className="my-auto py-6">
-                      <p className="font-serif text-3xl leading-[1.18] italic text-[#FAF8FB] sm:text-[34px]">
+                    <div className="my-auto py-5">
+                      <p className="font-serif text-[28px] leading-[1.18] italic text-[#FAF8FB] sm:text-[32px]">
                         {item.previewHeading}
                       </p>
-                      <p className="mt-4 max-w-[42ch] text-[15px] leading-relaxed text-[#F1E8F4]/72">
+                      <p className="mt-3.5 max-w-[42ch] text-[14.5px] leading-relaxed text-[#F1E8F4]/72">
                         {item.previewDetail}
                       </p>
+                      <ul className="mt-5 space-y-2">
+                        {item.previewHighlights.map((highlight) => (
+                          <li
+                            key={highlight}
+                            className="flex items-center gap-2 text-[13px] text-[#F1E8F4]/88"
+                          >
+                            <Check className="h-3.5 w-3.5 shrink-0 text-[#B98AC4]" />
+                            <span>{highlight}</span>
+                          </li>
+                        ))}
+                      </ul>
                     </div>
 
-                    <div className="border-t border-[#B98AC4]/20 pt-5">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[#B98AC4]/20 pt-5">
+                      <span className="text-xs font-medium text-[#B98AC4]">
+                        {item.priceHint}
+                      </span>
                       <SemssyButton
                         href="#contacto"
                         label="Consultar este servicio"
