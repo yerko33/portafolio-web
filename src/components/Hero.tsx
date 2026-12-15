@@ -32,7 +32,7 @@ export function Hero() {
         <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-12">
           {/* Left Copy */}
           <div className="lg:col-span-7">
-            <BracketEyebrow label="ANALISTA PROGRAMADOR · CHILE" />
+            <BracketEyebrow label="YOCIS · POR YERKO · ANALISTA PROGRAMADOR" />
 
             <h1 className="mt-5 text-[40px] leading-[1.08] font-medium tracking-[-0.03em] text-[#FAF8FB] sm:text-[52px] lg:text-[60px]">
               <span className="block">{hero.titleRegular}</span>

@@ -8,8 +8,8 @@ import { SemssyButton, StarburstLogo } from "@/components/SemssyPrimitives";
 const navLinks = [
   { href: "#proyectos", label: "Proyectos" },
   { href: "#servicios", label: "Servicios" },
+  { href: "#planes", label: "Planes" },
   { href: "#sobre-mi", label: "Sobre mí" },
-  { href: "#proceso", label: "Proceso" },
 ];
 
 export function Navbar() {
@@ -21,10 +21,15 @@ export function Navbar() {
         {/* Brand */}
         <a
           href="#inicio"
-          className="inline-flex items-center gap-2.5 text-[19px] font-medium tracking-[-0.025em] text-[#FAF8FB]"
+          className="inline-flex items-center gap-2.5 text-[18px] font-medium tracking-[-0.025em] text-[#FAF8FB]"
         >
           <StarburstLogo className="h-6 w-6" />
-          <span>{portfolioData.personal.brand}</span>
+          <span>
+            {portfolioData.personal.brand}{" "}
+            <span className="font-serif text-[16px] font-normal italic text-[#B98AC4]">
+              · {portfolioData.personal.brandSub}
+            </span>
+          </span>
         </a>
 
         {/* Center dot-separated nav */}

@@ -52,8 +52,8 @@ export function Services() {
               {services.subcopy}
             </p>
             <SemssyButton
-              href="#contacto"
-              label="Cotizar proyecto"
+              href="#planes"
+              label="Ver Planes y Valores"
               variant="secondary"
               size="sm"
             />
@@ -126,7 +126,7 @@ export function Services() {
                   >
                     <div className="flex items-center justify-between border-b border-[#B98AC4]/20 pb-3.5 text-[11px] uppercase tracking-[0.14em] text-[#B98AC4]">
                       <span>{item.previewLabel}</span>
-                      <span>yerko.dev</span>
+                      <span>Yocis · por Yerko</span>
                     </div>
 
                     <div className="my-auto py-6">

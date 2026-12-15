@@ -55,21 +55,36 @@ export interface ProcessStep {
   icon: "globe" | "lightbulb" | "layers" | "rocket";
 }
 
+export interface PricingTier {
+  id: string;
+  name: string;
+  subtitle: string;
+  priceLabel: string;
+  priceNote: string;
+  delivery: string;
+  featured?: boolean;
+  tiersSummary?: string;
+  features: string[];
+  addonNote?: string;
+  ctaLabel: string;
+}
+
 /**
  * Edita este archivo para personalizar todo el contenido de tu portafolio.
  */
 export const portfolioData = {
   personal: {
-    name: "Yerko",
-    brand: "Yerko",
-    role: "Analista Programador · Soluciones Web a Medida",
-    location: "Chile · Trabajo Remoto",
-    email: "hola@yerko.dev",
+    name: "Yocis · por Yerko",
+    brand: "Yocis",
+    brandSub: "por Yerko",
+    role: "Analista Programador · Aplicaciones Web, Sistemas a Medida y WordPress",
+    location: "Desde Chiloé para todo Chile · Remoto",
+    whatsappDisplay: "+56 9 9743 5523",
     socials: {
       github: "https://github.com/yerko33",
       linkedin: "https://www.linkedin.com/in/yerko-guerra-soporte-ti/",
       whatsapp: "https://wa.me/56997435523",
-      instagram: "",
+      instagram: "https://www.instagram.com/yocis.2026/",
     },
   },
 
@@ -77,7 +92,7 @@ export const portfolioData = {
     titleRegular: "Soluciones Web",
     titleItalic: "a Medida de tu Marca",
     subheadline:
-      "Soy Analista Programador. Diseño y desarrollo sitios web en WordPress y sistemas a medida que fortalecen tu presencia en internet con criterio técnico, claridad visual y resultados reales.",
+      "En Yocis —por Yerko, Analista Programador— diseñamos y desarrollamos aplicaciones web modernas en la nube, paneles administrativos, sistemas a medida y sitios en WordPress que ordenan tu propuesta y convierten visitas en clientes.",
     slides: [
       {
         id: "design",
@@ -86,20 +101,20 @@ export const portfolioData = {
         title: "Interfaces claras que",
         italicTitle: "representan tu negocio",
         description:
-          "Cada proyecto refleja la identidad visual de tu marca, cuidando tipografía, orden y experiencia en celulares.",
+          "Cada proyecto refleja la identidad visual de tu marca, pensado para verse impecable y cargar rápido desde el celular.",
         accent: "from-[#3b335c]/70 via-[#221e33]/80 to-[#15141A]",
         meta: "Diseño Responsivo · UX/UI",
       },
       {
         id: "strategy",
         tag: "ESTRATEGIA",
-        eyebrow: "Analista Programador",
-        title: "La herramienta exacta",
-        italicTitle: "para cada objetivo",
+        eyebrow: "Dos Frentes Claros",
+        title: "Apps modernas o WordPress",
+        italicTitle: "según lo que necesites",
         description:
-          "Desde sitios autogestionables en WordPress hasta sistemas web a medida, eligiendo siempre la arquitectura adecuada.",
+          "Construimos aplicaciones web rápidas, catálogos, reservas y paneles a medida en la nube, y también sitios corporativos en WordPress.",
         accent: "from-[#2d3b4e]/70 via-[#1d2230]/80 to-[#15141A]",
-        meta: "WordPress · Sistemas Web",
+        meta: "Apps Web · Paneles · WordPress",
       },
       {
         id: "results",
@@ -108,21 +123,21 @@ export const portfolioData = {
         title: "De la idea inicial",
         italicTitle: "a producción ágil",
         description:
-          "Combino fundamentos técnicos con flujos modernos de desarrollo para lanzar soluciones rápidas, estables y escalables.",
+          "Entrega llave en mano con SSL, SEO inicial y contacto directo por WhatsApp para que empieces a recibir consultas sin fricciones.",
         accent: "from-[#44314a]/70 via-[#251d2b]/80 to-[#15141A]",
         meta: "Velocidad · SEO · Nube",
       },
     ] as HeroSlide[],
-    bottomLabelRegular: "Enfoque",
-    bottomLabelItalic: "a Medida",
-    bottomSubtext: "Analista Programador · Chile",
+    bottomLabelRegular: "Yocis",
+    bottomLabelItalic: "por Yerko",
+    bottomSubtext: "Analista Programador · Chiloé, Chile",
     tickerItems: [
-      "WordPress",
-      "Sistemas a Medida",
-      "Identidad de Marca",
-      "Presencia Digital",
       "Aplicaciones Web",
-      "Diseño UX / UI",
+      "Sistemas a Medida",
+      "Paneles Admin",
+      "Catálogos & Reservas",
+      "Sitios WordPress",
+      "Identidad de Marca",
     ],
   },
 
@@ -131,45 +146,45 @@ export const portfolioData = {
     headingRegular: "Servicios Digitales que Impulsan",
     headingItalic: "tus Resultados",
     subcopy:
-      "Construyo sitios web y plataformas pensadas para representar tu marca y mejorar tu presencia en internet.",
+      "Combinamos desarrollo web moderno en la nube y experiencia en WordPress para elegir siempre la mejor solución para tu negocio.",
     items: [
       {
-        id: "wordpress",
-        titleRegular: "Sitios Web",
-        titleItalic: "WordPress",
+        id: "sistemas",
+        titleRegular: "Apps y Sistemas",
+        titleItalic: "Web Modernos",
         description:
-          "Sitios corporativos y landing pages autogestionables, rápidos y fieles a la identidad de tu marca.",
-        icon: "globe",
-        previewLabel: "01 / WORDPRESS",
-        previewHeading: "Presencia sólida y fácil de administrar",
+          "Landing pages ultrarrápidas, catálogos con filtros, sistemas de reservas online y paneles administrativos desplegados en la nube.",
+        icon: "code",
+        previewLabel: "01 / APPS Y SISTEMAS WEB",
+        previewHeading: "Plataformas modernas listas para escalar en la nube",
         previewDetail:
-          "Estructura ordenada, diseño adaptable a móviles y optimización de velocidad para que puedas actualizar tu contenido sin fricción.",
-        previewAccent: "from-[#2c2a44] via-[#1c1b29] to-[#15141A]",
+          "El mismo stack moderno que impulsa nuestros proyectos en vivo: interfaces fluidas, velocidad instantánea, paneles de autogestión y flujos pensados para convertir.",
+        previewAccent: "from-[#233242] via-[#19212c] to-[#15141A]",
       },
       {
-        id: "sistemas",
-        titleRegular: "Sistemas y Apps",
-        titleItalic: "a Medida",
+        id: "wordpress",
+        titleRegular: "Sitios Web en",
+        titleItalic: "WordPress",
         description:
-          "Plataformas interactivas, buscadores, calculadoras y herramientas diseñadas para necesidades concretas.",
-        icon: "code",
-        previewLabel: "02 / SISTEMAS WEB",
-        previewHeading: "Software pensado para resolver problemas reales",
+          "Sitios corporativos e informativos en WordPress para negocios que prefieren un gestor de contenidos tradicional y autogestionable.",
+        icon: "globe",
+        previewLabel: "02 / WORDPRESS",
+        previewHeading: "Presencia sólida con gestión clásica de contenidos",
         previewDetail:
-          "Arquitectura clara, integración con datos externos y experiencias fluidas listas para operar en la nube.",
-        previewAccent: "from-[#233242] via-[#19212c] to-[#15141A]",
+          "Estructura ordenada, diseño adaptable a móviles, seguridad reforzada y optimización de carga para administrar textos e imágenes con autonomía.",
+        previewAccent: "from-[#2c2a44] via-[#1c1b29] to-[#15141A]",
       },
       {
         id: "marca",
         titleRegular: "Cuidado de",
         titleItalic: "Marca & UX",
         description:
-          "Diseño visual coherente que transmite profesionalismo, orden y confianza desde el primer segundo.",
+          "Diseño visual coherente que transmite profesionalismo, orden y confianza desde el primer segundo en cualquier pantalla.",
         icon: "layers",
         previewLabel: "03 / MARCA & UX",
         previewHeading: "Estética alineada con la personalidad de tu negocio",
         previewDetail:
-          "Jerarquía tipográfica cuidada, navegación intuitiva y foco en que tus visitantes entiendan tu propuesta al instante.",
+          "Jerarquía tipográfica cuidada, navegación intuitiva y foco en que tus visitantes entiendan tu propuesta y te escriban sin vueltas.",
         previewAccent: "from-[#3a2a3f] via-[#221b28] to-[#15141A]",
       },
       {
@@ -177,12 +192,12 @@ export const portfolioData = {
         titleRegular: "Presencia",
         titleItalic: "en Internet",
         description:
-          "Optimización técnica, estructura SEO y rendimiento para que tus clientes te encuentren y confíen.",
+          "SEO On-Page, Google Business Profile, Analytics y optimización técnica para que tus clientes te encuentren y confíen.",
         icon: "sparkles",
         previewLabel: "04 / PRESENCIA DIGITAL",
         previewHeading: "Tu sitio como canal real de crecimiento",
         previewDetail:
-          "Buenas prácticas de carga, metadatos claros, formularios efectivos y acompañamiento en la publicación.",
+          "Indexación en Google, metadatos claros, formularios efectivos, integración con WhatsApp y acompañamiento en tu dominio y SSL.",
         previewAccent: "from-[#26353a] via-[#192226] to-[#15141A]",
       },
       {
@@ -190,7 +205,7 @@ export const portfolioData = {
         titleRegular: "Análisis e",
         titleItalic: "Integraciones",
         description:
-          "Evaluación técnica de tu idea para definir alcance, arquitectura y las mejores herramientas para lograrlo.",
+          "Evaluación técnica de tu idea para definir alcance, arquitectura y si conviene una app moderna a medida o WordPress.",
         icon: "compass",
         previewLabel: "05 / ANÁLISIS TÉCNICO",
         previewHeading: "Criterio de Analista Programador en cada etapa",
@@ -201,22 +216,88 @@ export const portfolioData = {
     ] as ServiceRow[],
   },
 
+  pricing: {
+    eyebrow: "PLANES Y VALORES",
+    headingRegular: "Inversión Clara,",
+    headingItalic: "Alcance Transparente",
+    subcopy:
+      "Valores referenciales en pesos chilenos (CLP) para que conozcas desde el inicio qué incluye cada alternativa.",
+    footnote:
+      "Forma de pago: 50% de anticipo al iniciar y 50% al aprobar la entrega preliminar. Dominio y hosting siempre a nombre del cliente.",
+    plans: [
+      {
+        id: "presencia",
+        name: "Plan Presencia",
+        subtitle: "Landing Page clara y rápida para recibir consultas directas.",
+        priceLabel: "Desde $180.000",
+        priceNote: "CLP · Pago único",
+        delivery: "Entrega: 5 a 7 días hábiles",
+        tiersSummary: "Base $180.000 · Estándar $220.000 · Completo $250.000",
+        features: [
+          "1 página continua (3 a 6 bloques: inicio, servicios, FAQ y contacto)",
+          "Diseño responsive optimizado para celular",
+          "Botón directo a WhatsApp y formulario de contacto",
+          "Certificado SSL, publicación en tu dominio e indexación en Google",
+          "Opción Google Maps, Analytics y Search Console (tramo Completo)",
+        ],
+        addonNote: "Opcional: Panel Administrativo / Autogestión (+$90.000 CLP)",
+        ctaLabel: "Cotizar Plan Presencia",
+      },
+      {
+        id: "profesional",
+        name: "Plan Profesional",
+        subtitle: "Sitio multipágina con catálogo interactivo o reservas online.",
+        priceLabel: "Desde $350.000",
+        priceNote: "CLP · Pago único",
+        delivery: "Entrega: 10 a 14 días hábiles",
+        featured: true,
+        tiersSummary: "Base $350.000 · Estándar $450.000 · Completo $550.000",
+        features: [
+          "Hasta 5 páginas internas independientes",
+          "Catálogo con categorías/filtros o sistema de agendamiento online",
+          "Formularios avanzados de cotización y SEO On-Page por página",
+          "Google Analytics, Search Console, SSL y seguridad reforzada",
+          "Video guía de uso (3 min) y apoyo en migración si ya tienes sitio",
+        ],
+        addonNote: "Opcional: Panel Administrativo avanzado (+$150.000 CLP)",
+        ctaLabel: "Cotizar Plan Profesional",
+      },
+      {
+        id: "mantenimiento",
+        name: "Mantenimiento",
+        subtitle: "Soporte y mejoras bajo demanda, sin contratos de permanencia.",
+        priceLabel: "Bajo demanda",
+        priceNote: "Sin suscripción fija",
+        delivery: "Cobro puntual por requerimiento",
+        tiersSummary: "Respaldos a medida: puntual, semanal, quincenal o mensual",
+        features: [
+          "Actualizaciones de textos, fotografías y ajustes menores",
+          "Respaldos íntegros de sitio, bases de datos y verificación preventiva",
+          "Orientación técnica para contratar o renovar dominio, hosting y SSL",
+          "Pagas solo cuando necesitas un cambio o mejora",
+        ],
+        addonNote: "También disponible para sitios ya publicados",
+        ctaLabel: "Consultar Soporte",
+      },
+    ] as PricingTier[],
+  },
+
   about: {
     eyebrow: "SOBRE MÍ",
     statementRegular:
-      "Soy Analista Programador dedicado a ayudar a marcas y negocios a crecer mediante",
+      "Detrás de Yocis estoy yo, Yerko — Analista Programador enfocado en potenciar negocios con",
     statementItalic: "criterio técnico, diseño y soluciones a medida.",
-    centerEyebrow: "PERFIL PROFESIONAL",
+    centerEyebrow: "YOCIS · POR YERKO",
     centerParagraph1:
-      "He desarrollado sitios web en WordPress y actualmente construyo sistemas y plataformas web a medida adaptadas a cada cliente.",
+      "Construyo aplicaciones web modernas en la nube —como sitios interactivos, catálogos, reservas y paneles administrativos— y también desarrollo sitios corporativos en WordPress según lo que mejor se adapte a cada cliente.",
     centerParagraph2:
-      "Elijo las herramientas más adecuadas para cada desafío, integrando flujos modernos de desarrollo ágil bajo supervisión técnica para cuidar siempre tu marca y la calidad del resultado.",
+      "Trabajo desde Chiloé para todo Chile, combinando fundamentos técnicos con entregas ágiles llave en mano para cuidar tu marca y tu presencia en internet.",
     leftStats: [
-      { value: "100%", label: "Enfoque a la Medida" },
-      { value: "WP+", label: "WordPress y Sistemas" },
+      { value: "100%", label: "Llave en Mano" },
+      { value: "2 Frentes", label: "Apps Web & WordPress" },
     ],
     rightStats: [
-      { value: "360°", label: "De la Idea a Producción" },
+      { value: "5–14d", label: "Plazos Claros" },
       { value: "24/7", label: "Presencia en Internet" },
     ],
   },
@@ -386,11 +467,13 @@ export const portfolioData = {
     headingLine2: "Colaborar?",
     headingItalic: "Envía un Mensaje",
     subcopy:
-      "Cuéntame sobre tu proyecto, sitio en WordPress o sistema a medida. Me encantará conocer tu idea y ayudarte a llevarla a internet.",
+      "Cuéntame qué plan te interesa o qué necesita tu negocio. Respondemos directo desde Yocis para ayudarte a lanzar tu sitio o sistema web.",
     projectTypes: [
+      "Plan Presencia (desde $180.000 CLP)",
+      "Plan Profesional (desde $350.000 CLP)",
+      "Mantenimiento / Soporte bajo demanda",
+      "Sistema o App Web a Medida",
       "Sitio Web en WordPress",
-      "Sistema o Plataforma Web a Medida",
-      "Rediseño y Presencia Digital",
       "Consulta / Otro Proyecto",
     ],
   },
