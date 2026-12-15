@@ -51,7 +51,10 @@ export interface WhyTab {
 export interface ProcessStep {
   number: string;
   title: string;
+  duration: string;
   description: string;
+  deliverables: string[];
+  image: string;
   icon: "globe" | "lightbulb" | "layers" | "rocket";
 }
 
@@ -430,33 +433,47 @@ export const portfolioData = {
     eyebrow: "PROCESO",
     headingRegular: "Un Camino Claro del",
     headingItalic: "Concepto a la Creación",
+    subcopy:
+      "Cuatro etapas definidas con plazos transparentes, avances visibles y acompañamiento directo de principio a fin.",
     steps: [
       {
-        number: "1",
+        number: "01",
         title: "Descubrir",
+        duration: "Día 1 · Inicio",
         description:
-          "Comenzamos entendiendo tu marca, tu público y tus objetivos. Analizo qué necesita realmente tu negocio para definir el mejor enfoque.",
+          "Comenzamos entendiendo tu marca, tu público y tus objetivos. Definimos el alcance real, recopilamos tu logotipo, textos y fotos para trazar el mejor enfoque.",
+        deliverables: ["Alcance y objetivos claros", "Brief de marca y contenidos"],
+        image: "/process/etapa-1-descubrir.jpg",
         icon: "globe",
       },
       {
-        number: "2",
+        number: "02",
         title: "Planificar",
+        duration: "Días 2–3 · Estructura",
         description:
-          "Con una visión clara, estructuro la arquitectura del sitio o sistema, las secciones clave y la experiencia de navegación paso a paso.",
+          "Estructuro la arquitectura del sitio o sistema, las secciones clave y el recorrido del visitante, priorizando velocidad y conversión desde el celular.",
+        deliverables: ["Mapa de secciones y UX", "Enfoque mobile-first"],
+        image: "/process/etapa-2-planificar.jpg",
         icon: "lightbulb",
       },
       {
-        number: "3",
+        number: "03",
         title: "Diseñar y Construir",
+        duration: "Días 4–10 · Desarrollo",
         description:
-          "Desarrollo la solución cuidando tu identidad visual, el rendimiento y la claridad en todos los dispositivos, validando avances contigo.",
+          "Diseño y programo tu solución a medida en un entorno privado de pruebas para que puedas revisar avances reales, ajustar detalles y validar cada pantalla.",
+        deliverables: ["Entorno privado de pruebas", "Rondas de revisión contigo"],
+        image: "/process/etapa-3-desarrollar.jpg",
         icon: "layers",
       },
       {
-        number: "4",
+        number: "04",
         title: "Lanzar y Crecer",
+        duration: "Día 7 / 14 · Entrega",
         description:
-          "Publico tu proyecto optimizado en internet, listo para recibir clientes y evolucionar con mejoras continuas según tus necesidades.",
+          "Publico tu proyecto llave en mano en tu dominio con certificado SSL, indexación inicial en Google, video guía de uso y soporte bajo demanda cuando lo necesites.",
+        deliverables: ["Dominio, SSL y SEO inicial", "Video guía y soporte a medida"],
+        image: "/process/etapa-4-lanzar.jpg",
         icon: "rocket",
       },
     ] as ProcessStep[],
